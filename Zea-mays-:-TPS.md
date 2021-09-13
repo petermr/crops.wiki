@@ -22,3 +22,8 @@ On 06/09/21
 7.Creating dictionary [eo-gene ](C:\Users\gggs1\gene\eo_Gene.xml) 10/09/21
 (error--dictionary not linked)
 
+********Metadata analysis********
+Install metadata_analysis with the help of Prathmesh.
+
+Installed bs4 and scispacy based on the requirements.txt
+
