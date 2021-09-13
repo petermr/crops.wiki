@@ -11,5 +11,7 @@ On 06/09/21
 5.Done with a .xml sheet and save the file in .txt format. -07/09/21
 [TPS](https://github.com/petermr/crops/blob/main/Zea%20mays/tps%20names%20of%20zea%20mays.xlsx%20%20%201111.txt%20save.txt)
 
-6.python3.6, pycharm and anaconda
+6.I collected 117 TPS removing duplicates. -08/09/21
+
+7.Created dictionary [eo-gene ](C:\Users\gggs1\gene\eo_Gene.xml) 10/09/21
 
