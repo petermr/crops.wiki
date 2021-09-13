@@ -19,8 +19,8 @@ On 06/09/21
 
 6.I collected 117 TPS removing duplicates. -08/09/21
 
-7.Creating dictionary [eo-gene ](C:\Users\gggs1\gene\eo_Gene.xml) 10/09/21
-(error--dictionary not linked)
+7.Creating dictionary [eo- Zea gene ](https://github.com/petermr/crops/blob/main/Zea%20mays/eo_Gene.xml) 10/09/21
+
 
 ********Metadata analysis********
 
