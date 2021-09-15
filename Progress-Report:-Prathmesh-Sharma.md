@@ -22,19 +22,6 @@ We decided to go ahead with VSCode as a package-manager-cum-text-editor.
 2) Troubleshooted ami3 installation with Sagar (ongoing)
 
 
-RESEARCH PAPERS:
-Sagar provided me with a research paper titled "autoBioSeqpy: A Deep Learning Tool for the Classification of Biological Sequences," which I went through. AutoBioSeqpy is a tool to classify deep learning sequences and it is available on GitHub.
-To use it, the process is described below:
-1) Pip install the requirements and the dependencies
-2) Navigate to the directory and run 
-           python running.py --help
-3) Specify parameters using the paraparser module.
-4) Biological sequences get encoded into model readable sequences using the dataProcess module.
-5) Import the module moduleRead to load and initialize the module. 
-
-What do I plan to do with this research paper?
-Perform an analysis on plant data using AutoBioSeqpy. 
-
 PROJECT IDEA:
 Problem Statement:
 The research papers that are returned by pygetpapers by querying the Europe PMC database may not be relevant to what the user is trying to find. Hence, it is necessary to assign a relevance score so that the user does not have to go through all the research papers queried. 
