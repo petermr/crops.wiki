@@ -55,7 +55,29 @@ Installed ami3, python3.9 and maven - 02/09/2021
 
 ## METADATA_ANALYSIS
 
-1. 
-2. 
+**Maintained by Prachi Singh and Prathmesh Sharma**
+
+The steps we took for installation were as follows:
+
+1. Download the repository for metadata_analysis from github from [metadata analysis](https://github.com/petermr/crops/tree/main/metadata_analysis)
+
+2. Navigate to ...\crops\metadata_analysis and open metadata_analysis.py using VSCode.
+
+3. We tried to run it directly and as expected, it threw an error. So, we created a new python environment using the command:
+             ` python -m venv myenv`
+
+4. We activated this virtual environment using the command:
+              `.\env\Scripts\activate`
+
+5. This took us to the python virtual environment. We decided to install the dependencies directly from `requirements.txt`. Upon doing so and running the program, the program threw an error.
+
+6. We thought that this might be due to scispacy error, so we commented the line out to check whether the rest of the program was running or not (python runs a sequential manner, and scispacy error was listed on the top, so we didn't know if bs4 was actually being installed). As it turned out, none of the dependencies were being installed, because the program threw an error that said that bs4 wasn't being installed.
+
+7. As a result, within this environment, we manually installed bs4, yake, and scispacy (using pip install)[scispacy error](https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.4.0/en_ner_bionlp13cg_md-0.4.0.tar.gz)
+
+8. Then we ran metadata_analysis again, and it began to run without throwing any errors.
+
+
+
 
 
