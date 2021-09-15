@@ -26,12 +26,12 @@ Installed ami3, python3.9 and maven - 02/09/2021
 ## **PYGETPAPERS**
 
 1. Download pygetpapers by run this command  `-q "terpene synthase volatile Zea mays AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o ZeaTPS -x -p  `
-On 05/09/2021
+ -05/09/2021
 
 2. Collecting volatiles of Terpene synthases, TPS etc. of Zea mays from the pygetpapers. -06/07/21
 
 3. Download supplementary pygetpapers by run this command `-q "terpene synthase volatile Zea mays AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o ZeaTPS -x -p -s `
-On 06/09/21
+ -06/09/21
 
 4. Done with a .xml sheet and save the file in .txt format. -07/09/21
 [TPS](https://github.com/petermr/crops/blob/main/Zea%20mays/tps%20names%20of%20zea%20mays.xlsx%20%20%201111.txt%20save.txt)
@@ -56,5 +56,6 @@ On 06/09/21
 ## METADATA_ANALYSIS
 
 1. 
+2. 
 
 
