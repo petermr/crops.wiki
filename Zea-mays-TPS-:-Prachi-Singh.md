@@ -64,7 +64,7 @@ The steps we took for installation were as follows:
 2. Navigate to ...\crops\metadata_analysis and open metadata_analysis.py using VSCode.
 
 3. We tried to run it directly and as expected, it threw an error. So, we created a new python environment using the command:
-             ` python -m venv myenv`
+              `python -m venv myenv1`
 
 4. We activated this virtual environment using the command:
               `.\env\Scripts\activate`
