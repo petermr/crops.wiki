@@ -1,6 +1,21 @@
 ## INTRODUCTION 
 
-TPS (Terpene synthases) is an enzyme that causes synthesis or formation of more complex molecules. Terpene synthases are therefore the chemicals that catalyze the creation of certain terpenes. Identifying terpene synthases and their effects; may help plant geneticists and breeders develop chemotypes with desired terpene profiles. Terpenes synthases have a role in producing important molecules in metabolism, these molecules are part of a large group called terpenoids
+TPS (Terpene synthases) is an enzyme that causes synthesis or formation of more complex molecules. Terpene synthases are therefore the chemicals that catalyze the creation of certain terpenes. Identifying terpene synthases and their effects; may help plant geneticists and breeders develop chemotypes with desired terpene profiles. Terpenes synthases have a role in producing important molecules in metabolism, these molecules are part of a large group called terpenoids.
+
+## SYSTEM SPECIFICATIONS
+	
+Processor	- Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz   1.80 GHz
+
+Installed RAM	- 8.00 GB
+
+System type	- 64-bit operating system, x64-based processor
+
+Windows 10 Home Single Language
+
+Version	20H2
+
+
+
 
 
 ## ********INSTALLATIONS********
@@ -10,12 +25,12 @@ TPS (Terpene synthases) is an enzyme that causes synthesis or formation of more 
 
 ## **PYGETPAPERS**
 
-2.Done with downloading pygetpapers by using this command  -q "terpene synthase volatile Zea mays AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o ZeaTPS -x -p  
+2. Download pygetpapers by run this command  `-q "terpene synthase volatile Zea mays AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o ZeaTPS -x -p  `
 On 05/09/2021
 
-3.Collecting volatiles of Terpene synthases ,TPS etc.of Zea mays from the pygetpapers. -06/07/21
+3.Collecting volatiles of Terpene synthases, TPS etc. of Zea mays from the pygetpapers. -06/07/21
 
-4.Downloading supplementary pygetpapers by this command -q "terpene synthase volatile Zea mays AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o ZeaTPS -x -p -s 
+4.Download supplementary pygetpapers by run this command `-q "terpene synthase volatile Zea mays AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o ZeaTPS -x -p -s `
 On 06/09/21
 
 5.Done with a .xml sheet and save the file in .txt format. -07/09/21
@@ -29,10 +44,11 @@ On 06/09/21
 
 7.Creating dictionary [eo- Zea gene ](https://github.com/petermr/crops/blob/main/Zea%20mays/eo_Gene.xml) 10/09/21
 
-8.Firstly I do the sections with this command  ami -p "TPSvolatile" section and by this sectioning is done. - 13/09/21
+8.Firstly do the sections by running this command  `ami -p "TPSvolatile" section` and by this sectioning is done. - 13/09/21
 
-9.Secondly by this command ami -p "TPSvolatile" search --dictionary eo_Gene.xml 
-- I found an error java.lang.NullPointerException -13/09/21
+9.Secondly by running this command ``ami -p "TPSvolatile" search --dictionary eo_Gene.xml ``
+
+- I found an error `java.lang.NullPointerException` -13/09/21
 
 
 
