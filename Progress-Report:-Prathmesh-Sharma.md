@@ -7,16 +7,16 @@ We followed the steps provided in the documentation but they didn't seem to work
 However, since Prachi had very less storage space on her device, it didn't make sense to install anaconda as it is a 10 GB installation. We needed something lighter as a package manager for her 256 GB SSD.
 We decided to go ahead with VSCode as a package-manager-cum-text-editor.
 The steps we took for installation were as follows:
-     i) Download the repository for metadata_analysis from github from https://github.com/petermr/crops.git
-     ii) Navigate to ...\crops\metadata_analysis and open metadata_analysis.py using VSCode
-     iii) We tried to run it directly and as expected, it threw an error. So, we created a new python environment using the command:
+1.1) Download the repository for metadata_analysis from github from https://github.com/petermr/crops.git
+1.2) Navigate to ...\crops\metadata_analysis and open metadata_analysis.py using VSCode
+1.3) We tried to run it directly and as expected, it threw an error. So, we created a new python environment using the command:
               python -m venv myenv1
-     iv) We activated this virtual environment using the command:
+1.4) We activated this virtual environment using the command:
               .\env\Scripts\activate
-     v) This took us to the python virtual environment. We decided to install the dependencies directly from requirements.txt. Upon doing so and running theb program, the program threw an error.
-     vi) We thought that this might be due to scispacy, so we commented the line out to check whether the rest of the program was running or not (python runs a sequential manner, and scispacy was listed on the top, so we didn't know if bs4 was actually being installed). As it turned out, none of the dependencies were being installed, because the program threw an error that said that bs4 wasn't being installed. 
-     vii) As a result, within this environment, we manually installed bs4, yake, and scispacy (using pip install https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.4.0/en_ner_bionlp13cg_md-0.4.0.tar.gz)
-     viii) Then we ran metadata_analysis again, and it began to run without throwing any errors. 
+1.5) This took us to the python virtual environment. We decided to install the dependencies directly from requirements.txt. Upon doing so and running the program, the program threw an error.
+1.6) We thought that this might be due to scispacy, so we commented the line out to check whether the rest of the program was running or not (python runs a sequential manner, and scispacy was listed on the top, so we didn't know if bs4 was actually being installed). As it turned out, none of the dependencies were being installed, because the program threw an error that said that bs4 wasn't being installed. 
+1.7) As a result, within this environment, we manually installed bs4, yake, and scispacy (using pip install https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.4.0/en_ner_bionlp13cg_md-0.4.0.tar.gz)
+1.8) Then we ran metadata_analysis again, and it began to run without throwing any errors. 
 
 2) Troubleshooted ami3 installation with Sagar (ongoing)
 
