@@ -57,6 +57,10 @@ Installed ami3, python3.9 and maven - 02/09/2021
 
 **Maintained by Prachi Singh and Prathmesh Sharma**
 
+
+Taking help from Prathmesh in installing metadata_analysis: We followed the steps provided in the documentation but they didn't seem to work out for us, so Sagar advised us to install anaconda and pycharm in my device. However, I had very less storage space on my device, it didn't make sense to install anaconda as it is a 10 GB installation. We needed something lighter as a package manager for 256 GB SSD. We decided to go ahead with VSCode as a package-manager-cum-text-editor.
+
+
 The steps we took for installation were as follows:
 
 1. Download the repository for metadata_analysis from github from [metadata analysis](https://github.com/petermr/crops/tree/main/metadata_analysis)
