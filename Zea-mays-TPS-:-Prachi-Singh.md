@@ -42,11 +42,17 @@ Installed ami3, python3.9 and maven - 02/09/2021
 
 - I used following commands to create an dictionary
 
+``amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml``
+
+- Create corpus using this command ``pygetpapers -q "terpene synthase TPS plant volatile" -o TPSvolatile -x -p -k <number of papers>``
+
 2. Creating dictionary [eo- Zea gene ](https://github.com/petermr/crops/blob/main/Zea%20mays/eo_Gene.xml) 10/09/21
 
-3. Firstly do the sections by running this command  `ami -p "TPSvolatile" section` and by this sectioning is done. - 13/09/21
+**TESTING DICTIONARY**
 
-4. Secondly by running this command ``ami -p "TPSvolatile" search --dictionary eo_Gene.xml ``
+3. Now do the sections by running this command  `ami -p "TPSvolatile" section` and by this sectioning is done. - 13/09/21
+
+4. By running this command ``ami -p "TPSvolatile" search --dictionary eo_Gene.xml ``
 
 - I found an error `java.lang.NullPointerException` -13/09/21
 
