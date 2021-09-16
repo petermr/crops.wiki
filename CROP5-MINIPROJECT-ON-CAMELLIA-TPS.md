@@ -29,7 +29,7 @@
 
 * Read and reciprocate the instructions given in the above link to create a Dictionary and test it. (9/9/2021)
 * 16/9/2021
-* Make a `wikipage`.
+* Make a `wikipage` (Make sure you have a Github Account log in).
 * After receiving the Github repositories invitation for the specific repository
 * Go to `wiki`
 * Create new page option will be seen.
