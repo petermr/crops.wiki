@@ -32,7 +32,7 @@
 * Make a `wikipage` (Make sure you have a Github Account log in).
 * After receiving the Github repositories invitation for the specific repository
 * Go to `wiki`
-* Create new page option will be seen.
+* Create `New Page` option will be seen.
 * Click on that and get started with your content.
 
 
