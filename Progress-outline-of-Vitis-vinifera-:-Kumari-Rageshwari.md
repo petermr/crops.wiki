@@ -1,0 +1,67 @@
+SYSTEM SPECIFICATIONS
+
+•Processor – AMD Athlon(tm) X2 Dual-Core QL-64  2.10 GHz
+
+•Installed RAM – 4.00 GB
+
+•System type - 64-bit operating system
+
+•Windows 7 Home Single Language
+
+
+INSTALLATIONS
+
+•Installed system compatible versions of python3 (I had 3.6.0), git (I had "2.33.0.windows.2"), java (I had "1.8.0_301") and maven from the following page (it contains all the detailed instructions and necessary links for above mentioned installations) -
+          [Documentation of Getpapers and ami](https://github.com/petermr/openVirus/wiki/Documentation-of-getpapers-&-ami)– (01/09/2021)
+
+•Path setting and installation of ami3 – (02/09/2021)
+
+•Faced some issues in installation of pygetpapers by using the command –
+           pip install pygetpapers 
+           as command prompt was throwing an error –
+           pip is not recognized as an internal or external command
+
+•Installed pygetpapers by using this instead (as my system was facing some issues in installing pip)– 
+           python –m pip install pygetpapers – (03/09/2021)
+
+
+PYGETPAPERS
+Instructions in detail onto this page - [crop5 - petermr](https://github.com/petermr/CEVOpen/wiki/crop5)
+
+1.Downloaded papers by running this command –
+          -q "terpene synthase volatile Vitis vinifera AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o VitisTPS -x -p
+ (-05/09/2021)
+
+2.Collected volatiles of Terpene synthases, TPS etc. of Vitis vinifera from papers. (-06/07/21)
+
+3.Downloaded supplementary papers by running this command (folder name is changed here, it’s ViTPS instead of VitisTPS after facing issues due to similar named folder’s presence)–
+
+           -q "terpene synthase volatile Vitis vinifera AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o ViTPS -x -p -s
+ (-06/09/21)
+
+4.Completed and refined the .xml sheet and saved it in .txt format. (- 12/09/21)  
+
+
+DICTIONARY CREATION
+Exemplified on this page - [crop5 - petermr](https://github.com/petermr/CEVOpen/wiki/crop5)
+
+1.Collected 680 TPS removed duplicates. (- 14/09/21)
+•Used following commands to create a dictionary –
+           amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml
+•Created corpus using command –
+           pygetpapers -q "terpene synthase TPS plant volatile" -o TPSvolatile -x -p -k <number of papers>
+
+2.Created dictionary – (15/09/21)
+
+3.Now did sections by running the command –
+           ami -p "TPSvolatile" section 
+ (- 15/09/21)
+
+
+TESTING DICTIONARY
+
+4.Tested the dictionary using command -
+           ami -p "TPSvolatile" search --dictionary eo_Gene.xml (- 15/09/21)
+
+
+WIKI PAGE CREATION – (16/09/2021)
