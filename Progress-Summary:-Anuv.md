@@ -14,12 +14,20 @@
     - [Creating a virtual environment](#creating-a-virtual-environment)
     - [Activating virtual environment](#activating-virtual-environment)
     - [Deactivating virtual environment](#deactivating-virtual-environment)
+- [Running scilitanalysis](#running-scilitanalysis)
+
 
 # Software Installation 
 
 ## System Information
-- Operating System: Ubuntu 20.04
-- `python3 --version`: 3.9
+### Hardware
+- Asus X406UA Laptop
+- Processor: Intel(R) Core(TM) i3-7100U CPU @ 2.40GHz
+- RAM: 8GB
+### Software
+- Operating System: Ubuntu 20.04 (Windows 10 WSL2)
+- Instruction set architecture: x86_64
+- `python3 --version`: 3.8.10
 - `pip --version`: 20.0.2
 
 ## pygetpapers
@@ -73,7 +81,7 @@ Create a `requirements` file with the following data:
 ```
 yake
 scispacy
-spacy
+spacy==3.0.1
 pygetpapers
 bs4
 https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.4.0/en_ner_bionlp13cg_md-0.4.0.tar.gz
@@ -176,3 +184,18 @@ deactivate
 ```
 
 ***
+**20210920**
+## Running scilitanalysis 
+- Activate virtual environment for the current project, and navigate to scilitanalysis/scilitanalysis/. 
+- Open `analysis.py` with your file editor, and navigate to the end of the file. Set the query parameters as per your requirement.
+
+In `scoping_analysis` 
+- Uncomment(remove preceding #) the line `self.querying_pygetpapers_sectioning(QUERY,HITS,CPROJECT)`
+- Change the following lines as per your requirement:
+```
+self.look_for_a_word(SECTION, metadata_dictionary=metadata_dictionary,  search_for="C.")
+self.look_for_a_word(SECTION, metadata_dictionary=metadata_dictionary, search_for='Citrus')
+```
+- Run the script with `python3 analysis.py`
+
+The output of the script would show up as the `.csv` format file in the current working directory.
