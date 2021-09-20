@@ -35,6 +35,22 @@
 * Create `New Page` option will be seen.
 * Click on that and get started with your content.
 
+***
+* 19\09\2021
+* ### **Running Metadata Analysis Script**
+* First of all install `Code Editor` which redefined and optimized for building and debugging modern web and cloud applications.
+* I downloaded [Code Editor](https://code.visualstudio.com/)
+* After `Installation` of `code editor`
+* Make Sure you have Python, open VS code go to **EXTENSIONS** or type Ctrl+Shift+X. If you already have Python installed, To verify it's installed, create a new terminal (Ctrl + Shift + `) and try running the following command(In the code editor):
+
+* `python --version`
+
+* You should see something similar to the following:
+
+* `Python 3.9.5`
+* Now install **Excel Viewer**. using same Mechanism.
+
+
 
 
 
