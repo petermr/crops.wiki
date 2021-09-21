@@ -2,6 +2,9 @@
 
 ## 20210921
 **Software Meeting Tuesday  (0900BST == 1330 IST)** 
+
+> "Everybody has something to contribute!" -PMR
+
 ### Agenda 
 - pygetpapers manuscript
 - docanalysis
@@ -16,8 +19,6 @@
   - reaction pathways for terpene biosynthesis
 ALL WELCOME - this will be primarily code development but could be useful for people to watch and learn (edited) 
 This is a voluntary meeting. You can join to watch and learn how programming workflow is managed internally. 
-
-> You can be assured that someone will mess up the CProject. - PMR
 
 #### Attendees
 - PMR
