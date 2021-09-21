@@ -40,3 +40,8 @@ General discussion of turning the functional code into clean excellent code:
 - Exits should be handled gracefully.
 - Hardcoded configuration of archives apis may break if the apis change
 - Cleaning TODOs @Ayush
+
+#### Resources
+- [How to avoid elif or switch](https://www.youtube.com/watch?v=iCE1bDoit9Q&ab_channel=ArjanCodes)
+- [Clean code - Bob Martin](https://gist.github.com/wojteklu/73c6914cc446146b8b533c0988cf8d29)
+- [Generating cli man pages for python tools](https://stackoverflow.com/questions/7176560/generating-python-cli-man-page)
