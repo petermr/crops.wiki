@@ -64,7 +64,7 @@ Tool for sectioning a fulltext CProject into its different sections. This is the
 
 ### imageanalysis
 **Current status: Idea**
-- TODO: Identify 10 images for working on a proof of concept
+- TODO: Identify a corpus of 10 papers containing simple reaction pathway images for working on a proof of concept (@Sagar, @Anuv)
 - Discussion on using caption analysis of images
 - Discussion on using various image analysis tools for resolving chemical compounds, compound names and overlapped text and arrows
 - Discussion on making a dictionary of labels found in an image
