@@ -15,11 +15,28 @@
 * 31/8/2021
 
 * ### **INSTALLATIONS**
+* OS-Windows 8.1 6.3 amd64
+* JAVA-6.0.2
+* APACHE MAVEN-3.8.2
+* GIT-2.33.0 
+* PYTHON-3.9.5
+
 * [ami and getpapers installation](https://github.com/petermr/openVirus/wiki/Documentation-of-getpapers-&-ami)
 * By using the above link `ami` and `getpapers` installations can be done in Windows 10 which is very helpful.
 * For path setup go to: Control Panel\System and Security\System  
 * System properties will get open in advanced go to Environment variable 
-* Add new path by putting software name in variable name, variable value will be the directory to the bin folder of the respective software or Application.
+* Add new path by putting software name in variable name, variable value will be the directory to the bin folder of the respective software or Application (in my case i.e. as below)
+* AMI- C:\Windows\System32\ami3\target\appassembler\bin
+* CMD- C:\windows\system32
+* GIT- C:\Program Files\Git\cmd
+* JAVA- C:\Program Files\Java\jre1.8.0_301\bin
+* JAVA_HOME- C:\Program Files\Java\jdk-16.0.2
+* MAVEN- C:\Users\kash\Downloads\apache-maven-3.8.2-bin\apache-maven-3.8.2\bin
+* PYGETPAPERS- C:\Users\kash\AppData\Local\Programs\Python\Python39\Scripts
+* In my case path of NVM, python and java was created by me machine 
+
+
+***
 
 * 2/9/2021
 *  ### **Pygetpapers**
@@ -37,7 +54,8 @@
 
 ***
 * 19\09\2021
-* ### **Running Metadata Analysis Script**
+
+* ### **Scilitanalysis Script**
 * First of all install `Code Editor` which redefined and optimized for building and debugging modern web and cloud applications.
 * I downloaded [Code Editor](https://code.visualstudio.com/)
 * After `Installation` of `code editor`
@@ -48,7 +66,39 @@
 * You should see something similar to the following:
 
 * `Python 3.9.5`
+
 * Now install **Excel Viewer**. using same Mechanism.
+
+***
+* 21\09\2021
+
+* Using VS Code in the New Extension(Ctrl+Shift+X) Install:
+* `Scispacy`
+*    Using `pip install scispacy`
+*    Got the Error:
+*    `Installing collected packages: nmslib, conllu, scispacy
+    Running setup.py install for nmslib ... error
+    ERROR: Command errored out with exit status 1:
+     command: 'C:\Users\Kash\AppData\Local\Programs\python\python39\python.exe' -u -c 'import io, os, sys, setuptools, tokenize; sys.argv[0] = '"'"'C:\\Users\\kash\\AppData\\Local\\Temp\\pip-install-r8541oln\\nmslib_1bb3287db71641a59d5a808f19482206\\setup.py'"'"'; __file__='"'"'C:\\Users\\kash\\AppData\\Local\\Temp\\pip-install-r8541oln\\nmslib_1bb3287db71641a59d5a808f19482206\\setup.py'"'"';f = getattr(tokenize, '"'"'open'"'"', open)(__file__) if os.path.exists(__file__) else io.StringIO('"'"'from setuptools import setup; setup()'"'"');code = f.read().replace('"'"'\r\n'"'"', '"'"'\n'"'"');f.close();exec(compile(code, __file__, '"'"'exec'"'"'))' install --record 'C:\Users\kash\AppData\Local\Temp\pip-record-o4xzbd_5\install-record.txt' --single-version-externally-managed --compile --install-headers 'C:\Users\Kash\AppData\Local\Programs\python\python39\Include\nmslib'
+         cwd: C:\Users\kash\AppData\Local\Temp\pip-install-r8541oln\nmslib_1bb3287db71641a59d5a808f19482206\
+    Complete output (9 lines):
+    Dependence list: ['pybind11<2.6.2', 'psutil', "numpy>=1.10.0,<1.17 ; python_version=='2.7'", "numpy>=1.10.0 ; python_version>='3.5'"]
+    C:\Users\Kash\AppData\Local\Programs\python\python39\lib\site-packages\setuptools\dist.py:717: UserWarning: Usage of dash-separated 'description-file' will not be supported in future versions. Please use the underscore name 'description_file' instead
+      warnings.warn(
+    running install
+    running build
+    running build_ext
+    Extra compilation arguments: ['/EHsc', '/openmp', '/O2', '/DVERSION_INFO=\\"2.1.1\\"']
+    building 'nmslib' extension
+    error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+    ----------------------------------------
+ERROR: Command errored out with exit status 1: 'C:\Users\Kash\AppData\Local\Programs\python\python39\python.exe' -u -c 'import io, os, sys, setuptools, tokenize; sys.argv[0] = '"'"'C:\\Users\\kash\\AppData\\Local\\Temp\\pip-install-r8541oln\\nmslib_1bb3287db71641a59d5a808f19482206\\setup.py'"'"'; __file__='"'"'C:\\Users\\kash\\AppData\\Local\\Temp\\pip-install-r8541oln\\nmslib_1bb3287db71641a59d5a808f19482206\\setup.py'"'"';f = getattr(tokenize, '"'"'open'"'"', open)(__file__) if os.path.exists(__file__) else io.StringIO('"'"'from setuptools import setup; setup()'"'"');code = f.read().replace('"'"'\r\n'"'"', '"'"'\n'"'"');f.close();exec(compile(code, __file__, '"'"'exec'"'"'))' install --record 'C:\Users\kash\AppData\Local\Temp\pip-record-o4xzbd_5\install-record.txt' --single-version-externally-managed --compile --install-headers 'C:\Users\Kash\AppData\Local\Programs\python\python39\Include\nmslib' Check the logs for full command output.`
+
+* `Yake`
+*    Using `pip install yake`
+
+* `BS4`
+*    Using `pip install bs4`
 
 
 
