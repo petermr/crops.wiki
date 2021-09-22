@@ -76,9 +76,9 @@
 * `Scispacy`
 *    Using `pip install scispacy`
 *    Got the Error:
-*    `Installing collected packages: nmslib, conllu, scispacy
+*    Installing collected packages: nmslib, conllu, scispacy
     Running setup.py install for nmslib ... error
-    ERROR: Command errored out with exit status 1:
+    `ERROR: Command errored out with exit status 1:
      command: 'C:\Users\Kash\AppData\Local\Programs\python\python39\python.exe' -u -c 'import io, os, sys, setuptools, tokenize; sys.argv[0] = '"'"'C:\\Users\\kash\\AppData\\Local\\Temp\\pip-install-r8541oln\\nmslib_1bb3287db71641a59d5a808f19482206\\setup.py'"'"'; __file__='"'"'C:\\Users\\kash\\AppData\\Local\\Temp\\pip-install-r8541oln\\nmslib_1bb3287db71641a59d5a808f19482206\\setup.py'"'"';f = getattr(tokenize, '"'"'open'"'"', open)(__file__) if os.path.exists(__file__) else io.StringIO('"'"'from setuptools import setup; setup()'"'"');code = f.read().replace('"'"'\r\n'"'"', '"'"'\n'"'"');f.close();exec(compile(code, __file__, '"'"'exec'"'"'))' install --record 'C:\Users\kash\AppData\Local\Temp\pip-record-o4xzbd_5\install-record.txt' --single-version-externally-managed --compile --install-headers 'C:\Users\Kash\AppData\Local\Programs\python\python39\Include\nmslib'
          cwd: C:\Users\kash\AppData\Local\Temp\pip-install-r8541oln\nmslib_1bb3287db71641a59d5a808f19482206\
     Complete output (9 lines):
