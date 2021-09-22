@@ -33,7 +33,7 @@
 * JAVA_HOME- C:\Program Files\Java\jdk-16.0.2
 * MAVEN- C:\Users\kash\Downloads\apache-maven-3.8.2-bin\apache-maven-3.8.2\bin
 * PYGETPAPERS- C:\Users\kash\AppData\Local\Programs\Python\Python39\Scripts
-* In my case path of NVM, python and java was created by me machine 
+* In my case path of NVM, python and java was created by my machine during Installation. 
 
 
 ***
