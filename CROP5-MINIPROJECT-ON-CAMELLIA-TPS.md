@@ -25,7 +25,7 @@
 * By using the above link `ami` and `getpapers` installations can be done in Windows 10 which is very helpful.
 * For path setup go to: Control Panel\System and Security\System  
 * System properties will get open in advanced go to Environment variable 
-* Add new path by putting software name in variable name, variable value will be the directory to the bin folder of the respective software or Application (in my case i.e. as below)
+* Add new path by putting software name in variable name, variable value will be the directory to the bin folder of the respective software or Application (in my case i.e. as below modify it accordingly)
 * AMI- C:\Windows\System32\ami3\target\appassembler\bin
 * CMD- C:\windows\system32
 * GIT- C:\Program Files\Git\cmd
@@ -33,6 +33,9 @@
 * JAVA_HOME- C:\Program Files\Java\jdk-16.0.2
 * MAVEN- C:\Users\kash\Downloads\apache-maven-3.8.2-bin\apache-maven-3.8.2\bin
 * PYGETPAPERS- C:\Users\kash\AppData\Local\Programs\Python\Python39\Scripts
+* Path- C:\Users\kash\AppData\Local\Programs\Python\Python39\Scripts\;C:\Users\kash\AppData\Local\Programs\Python\Python39\;%NVM_HOME%;%NYM_SYMLINK%;
+%JAVA%;%JAVA_HOME%;%MAVEN%;%GIT%;%AMI%;%CONTENTMINE%;%CMD%;%PYGETPAPERS%;C:\Users\kash\AppData\Local\Programs\Microsoft VS Code\bin
+
 * In my case path of NVM, python and java was created by my machine during Installation. 
 
 
@@ -50,7 +53,7 @@
 * After receiving the Github repositories invitation for the specific repository
 * Go to `wiki`
 * Create `New Page` option will be seen.
-* Click on that and get started with your content.
+* Click on that and get started with your content.[Markdown Guide](https://guides.github.com/features/mastering-markdown/)
 
 ***
 * 19\09\2021
