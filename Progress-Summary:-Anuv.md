@@ -4,18 +4,15 @@
   * [pygetpapers](#pygetpapers)
   * [ami3](#ami3)
   * [scilitanalysis](#scilitanalysis)
-- [Project Idea](#project-idea)
-      - [Why it would be useful:](#why-it-would-be-useful-)
-    + [Goal:](#goal-)
-    + [Initial Plan (Plan 0):](#initial-plan--plan-0--)
-    + [Proposed usage:](#proposed-usage-)
-    + [Related projects:](#related-projects-)
 - [Working with a virtual environment](#working-with-a-virtual-environment)
     - [Creating a virtual environment](#creating-a-virtual-environment)
     - [Activating virtual environment](#activating-virtual-environment)
     - [Deactivating virtual environment](#deactivating-virtual-environment)
 - [Running scilitanalysis](#running-scilitanalysis)
-
+- [Project Idea](#project-idea)
+      - [Why it would be useful:](#why-it-would-be-useful-)
+    + [Goal:](#goal-)
+    + [Proposed usage:](#proposed-usage-)
 
 # Software Installation 
 
@@ -92,66 +89,6 @@ Install the requirements with `pip install -r requirements`
 ***
 
 
-**20210914**
-# Project Idea
-
-
-A common representation of chemical reactions in scientific literature is in a paragraph format. Reaction information encoded in unstructured paragraph could be potentially useful in a machine-readable structured format. Chemical Markup Language (CML) is an application of XML which provides a tagset for encoding chemical information which might be useful for representing reactions found in the literature. Machines cannot simply read and understand a paragraph of plaintext the way humans do. But with NLP we might be able to identify important and chemical relevant information in paragraphs and parse the information as CML.
-
-#### Why it would be useful:
-There is a vast repository of chemical information locked away in paragraphs of reaction description in scientific literature. The information can be easily deciphered by a chemist, but such a process cannot scale in time and cost when analysing large amounts of scientific literature. Having such information in CML would make analysis and use of chemistry and biochemistry literature scalable.
-
-### Goal:
-**To identify the components of a paragraph rich in chemical reaction information and correctly encode the information in CML.** 
- 
-### Initial Plan (Plan 0):
-* We can get a sense of the structure of a reaction by looking for certain words or word groups. 
-    - Look for words such as ‘reacts with’, ‘undergoes reaction’, ‘undergoes elimination’ ‘combusts’, etc. These words or phrases might indicate the presence of a chemical reaction and also tell us about the products and the type of reaction. 
-    - 0.5M; number followed by M indicated concentration 
-    - ‘Catalysed by’, ‘in presence of’ indicate catalysts and reaction conditions
-    - ‘At <number>K’ and ‘atm’, ‘temperature’, ‘pressure’, ‘NTP’, etc. indicate reaction conditions.
-    - ‘Gives’, ‘to form’ is usually followed by the reaction product.
-* We can match words against a dictionary of chemical names to check if it is a valid compound or element or not.
-
-### Proposed usage:
-
-#### Text: 
-> Phenol reacts with NaOH and CO2 at 400K and 2-7atm to give Sodium Salicylate.
-
-#### XML(just a representation, not actual CML):
-```
-<reaction>
-   <reactant>
-       <formula>C6 H6 O</formula>
-   <name>Phenol</name>
-   </reactant>
-   <reactant>
-      <formula>Na O H</formula>
-      <name>Sodium Hydroxide</name>
-   </reactant>
-   <reactant>
-      <formula>C O2</formula>
-      <name>Carbon Dioxide</name>
-   </reactant>
-   <product>
-    <formula>C7  H5 Na O3</formula>
-    <name>Sodium Salicylate</name>
-   </product>
-   <reaction-conditions>
-      <temperature>400K</temperature>
-      <pressure>4-7atm</pressure>
-   </reaction-conditions>
-</reaction>
-```
-
-### Related projects:
-* Identify passages containing description of a chemical reaction 
-* Convert molecules descriptions into CML
-* Identify images depicting chemical molecules and reactions 
-* Convert chemical molecules or reactions presented as images into CML
-* Encoding metabolic pathways as XML
-
-***
 **20210915**
 
 ## Working with a virtual environment
@@ -199,3 +136,25 @@ self.look_for_a_word(SECTION, metadata_dictionary=metadata_dictionary, search_fo
 - Run the script with `python3 analysis.py`
 
 The output of the script would show up as the `.csv` format file in the current working directory.
+
+# Project Idea
+
+
+A common representation of reaction pathways in scientific literature is in the form of diagrams in an image. Reaction information encoded in unstructured image could be potentially useful in a machine-readable structured format. Chemical Markup Language (CML) is an application of XML which provides a tagset for encoding chemical information which might be useful for representing reaction pathways found in the literature. Machines cannot simply read and understand an image the way humans do. But with carefully processing the information rich images we may be able toidentify important and chemical relevant information and parse it as CML.
+
+#### Why it would be useful:
+There is a vast repository of organic reaction pathway information locked away in images in scientific literature. The information can be easily deciphered by a chemist, but such a process cannot scale in time and cost when analyzing large amounts of scientific literature. Having such information in CML would make analysis and use of chemistry and biochemistry literature scalable.
+
+### Goal:
+**To identify the components of an image containing reaction pathways and encode the information in CML.** 
+ 
+### Proposed usage:
+
+#### Image: 
+![](https://www.researchgate.net/publication/331678890/figure/fig2/AS:735639465127939@1552401524535/Pathway-of-terpene-synthesis.png)
+
+#### Extracted information:
+We should be able to distinguish different parts of the image showing different pathways. The product at each step is to be identified, the arrows showing the direction of the reaction along with the enzyme carrying out the reaction is to be identified.
+
+All of this information is to be encoded in a structured data format such as CML.  
+
