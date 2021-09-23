@@ -25,7 +25,9 @@ Successfully installed ami3 with the help of Anuv- 19/09/2021
 3.	Then did the sections by running this command <ami -p "TPSvolatile"> section and by this sectioning is done. - 19/09/21
 4.	By running this command <ami -p "TPSvolatile" search --dictionary eo_Gene.xml>
 •	Successfully tested dictionary 
-### Second crop: ## Citrus
-Working on citrus with Anuv
+### Scilitanalysis
+scilitanalysis will automate the process of term extraction from papers 
+# PROCEDURE EMPLOYED FOR DOWNLOADING 
+
 
 ********
