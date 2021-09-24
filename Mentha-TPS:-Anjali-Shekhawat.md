@@ -11,9 +11,9 @@ Installed python3.8 and apache-maven 3.8.2 – 06/09/2021
 Faced problem installing ami3 due to installation of wrong java version,
 Successfully installed ami3 with the help of Anuv- 19/09/2021
 ### PYGETPAPERS
-1.	Downloaded pygetpapers by running this command <-q "terpene synthase volatile Zea mays AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o ZeaTPS -x -p> -06/09/2021
+1.	Downloaded pygetpapers by running this command `-q "terpene synthase volatile mentha AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o menthaTPS -x -p` -06/09/2021
 2.	Collecting volatiles of Terpene synthases, TPS etc. of Mentha from the pygetpapers. -06/09/2021
-3.	Downloaded supplementary pygetpapers by run this command <-q "terpene synthase volatile mentha AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o menthaTPS -x -p -s> -06/09/21
+3.	Downloaded supplementary pygetpapers by run this command `-q "terpene synthase volatile mentha AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o menthaTPS -x -p -s `-06/09/21
 4.	Done with a .xml sheet and save the file in .txt format. -11/09/21 TPS
 ### CREATING DICTIONARY
 1.	I collected 234 TPS removing duplicates. -11/09/21
