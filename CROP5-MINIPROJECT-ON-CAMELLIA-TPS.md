@@ -103,7 +103,14 @@ ERROR: Command errored out with exit status 1: 'C:\Users\Kash\AppData\Local\Prog
 * `BS4`
 *    Using `pip install bs4`
 
+***
 
+* ## **SCOPING FOR _S.lycopersicum_**
+
+* Download the pygetpapers for _S.lycopersicum_ using the following command: `pygetpapers -q "terpene synthase volatile Solanum lycopersicum AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o TomatoTPS -x -p -s`
+* It will show the Result showing: `Final query is terpene synthase volatile Solanum lycopersicum AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))`
+* Total hits found out to be 129.
+* It will create a folder "TomatoTPS" containing papers.
 
 
 
