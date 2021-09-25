@@ -80,3 +80,18 @@ Exemplified on this page - [crop5 - petermr](https://github.com/petermr/CEVOpen/
 
 
 ## **WIKI PAGE CREATION **– (16/09/2021)
+## Started work on installing related softwares for metadata analysis script with Utkarsha Pande.
+   - Installed visual studio. Added extensions - python, prettiercode, excel to csv. -(17-09-2021) 
+   - `python -m pip install yake`
+   - `python -m pip install bs4`
+   - `python -m pip install pandas`
+   - `python -m pip install scispacy` -(18-09-2021)
+   - `python -m pip install https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.4.0/en_ner_bionlp13cg_md-0.4.0.tar.gz` -(24-09-2021)
+### Problems faced -
+    Python version 3.6.0 which created ImportError name Deque -(19-09-2021)
+    - `python -m pip install websockets` - to solve the import error problem but it did not work. 
+    Python version upgraded to 3.6.7 -(24-09-2021)
+
+## Generated the csv file for result section on Vitis vinifera. -(24-09-2021)
+
+## Uploaded the dictionary files and the csv files in crop repository and updated the wiki page. -(25-09-2021)
