@@ -1,15 +1,15 @@
-# **SYSTEM SPECIFICATIONS**
+##  *SYSTEM SPECIFICATIONS*
 
-## •_Processor_ – AMD Athlon(tm) X2 Dual-Core QL-64  2.10 GHz
+### •_Processor_ – AMD Athlon(tm) X2 Dual-Core QL-64  2.10 GHz
 
-## •_Installed RAM_ – 4.00 GB
+### •_Installed RAM_ – 4.00 GB
 
-## •_System type_ - 64-bit operating system
+### •_System type_ - 64-bit operating system
 
 •Windows 7 Home Single Language
 
 
-# **INSTALLATIONS**
+## **INSTALLATIONS**
 
 •Installed system compatible versions of python3 (I had 3.6.0), git (I had "2.33.0.windows.2"), java (I had "1.8.0_301") and maven from the following page (it contains all the detailed instructions and necessary links for above mentioned installations) -
           [Documentation of Getpapers and ami](https://github.com/petermr/openVirus/wiki/Documentation-of-getpapers-&-ami)– (01/09/2021)
@@ -31,7 +31,7 @@
  – (03/09/2021)
 
 
-# **SCOPING OF LITERATURE AFTER DOWNLOADING FROM PYGETPAPERS**
+## **SCOPING OF LITERATURE AFTER DOWNLOADING FROM PYGETPAPERS**
 Instructions in detail onto this page - [crop5 - petermr](https://github.com/petermr/CEVOpen/wiki/crop5)
 
 ### 1.Downloaded papers by running this command –
@@ -51,7 +51,7 @@ Instructions in detail onto this page - [crop5 - petermr](https://github.com/pet
 4.Completed and refined the .xml sheet and saved it in .txt format. (- 12/09/21)  
 
 
-# **DICTIONARY CREATION**
+## *DICTIONARY CREATION*
 Exemplified on this page - [crop5 - petermr](https://github.com/petermr/CEVOpen/wiki/crop5)
 
 1.Collected 680 TPS removed duplicates. (- 14/09/21)
@@ -72,11 +72,11 @@ Exemplified on this page - [crop5 - petermr](https://github.com/petermr/CEVOpen/
  (- 15/09/21)
 
 
-# **TESTING DICTIONARY**
+## **TESTING DICTIONARY**
 
 ## 4.Tested the dictionary using command -
            
            `ami -p "TPSvolatile" search --dictionary eo_Gene.xml` (- 15/09/21)
 
 
-# **WIKI PAGE CREATION **– (16/09/2021)
+## **WIKI PAGE CREATION **– (16/09/2021)
