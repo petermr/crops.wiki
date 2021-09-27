@@ -1,5 +1,5 @@
 ## 20210923
-**Biweekly Meeting Thursday (0900 BST = 0800 UTC = 1330 IST)**
+**Biweekly Meeting: Thursday (0900 BST = 0800 UTC = 1330 IST)**
   
 > "You can't be passionate unless you are optimistic." -PMR
 
@@ -44,7 +44,7 @@ We'll include:
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Citrus  | sinensis  | CsTPS01  | CISIN_1g021595mg  | caryophyllene synthase  | Monoterpene synthase  |
 
-### pyami
+### `pyami`
 **Current status: pre-Alpha**
 - General discussion on sections
 - Troubleshooting Shweata's py4ami installation (pip cache error)
@@ -54,3 +54,66 @@ We'll include:
 - Review tesseract unit test results by @Anuv
 - Discussion on strategies of handling complex images
  
+
+***
+
+## 20210927
+**Biweekly Meeting: Monday (0900 BST = 0800 UTC = 1330 IST)**
+
+### Agenda 
+
+- availability of week (PM-R has visitors - may have limited times)
+- attendance and standup review ✓
+- corpora ✓
+    - @Anam Anjum Camellia + Tomato 
+    - @Anjali Shekhawat Mentha + Citrus
+    - @Prachi Singh Zea
+    - @Rageshwari Singh Vitis
+- docanalysis ✓
+- dictionaries
+- `pyami`
+    - brief update
+        - implementation of cproject and ctree
+        - sections , written to disk
+        - TODO searching within sections
+        - plant to release new version TUESDAY
+- `pygetpapers`
+    - brief update of any new features
+    - plan for code meeting (maybe Tuesday)
+- `imageanalysis` (probably very brief at this stage)
+- outreach: PMR is talking in 8 days about ontologies. Would like slides on:
+    - docanalysis => dictionaries including multilinguality
+    - ami3 => fullDataTable
+- CODE REVIEW TUESDAY 2021-09-29 0900 BST == 0800 UTC == 1330 IST
+
+#### Attendees
+- PMR
+- Gita
+- Sagar
+- Ayush 
+- Shweata
+- Anuv (NIPGR)
+- Ankit (NIPGR)
+- Utkarsha (NIPGR)
+- Rageshwari (KARYA)
+- Anjali (KARYA)
+- Prachi (KARYA)
+- Anam (KARYA)
+
+### corpora
+- @Anam Anjum Camellia + Tomato: review of dictionary by Anam for Camellia sinensis 
+- @Anjali Shekhawat Mentha + Citrus: Internet connection issues; reviewed wikipage and dictionary
+- @Prachi Singh Zea mays: review of dictionary by Prachi for Zea Mays.
+- @Rageshwari Singh Vitis vinifera: Internet connection issues; reviewed wikipage and dictionary
+
+### dictionary
+- 1 dictionary per crop TPS
+- **create a communal enzyme name wiki**
+
+### `docanalysis`
+- @Ankit to join @Shweata in developing `docanalysis`
+- Alpha testing by @Ankit
+- New channel created on Slack: #docanalysis to cater to its development
+
+### `ami3` 
+- debugging of `java.lang.NullPointerException` error  
