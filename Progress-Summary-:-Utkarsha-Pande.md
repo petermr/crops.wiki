@@ -1,4 +1,17 @@
 Maintained by : Utkarsha Pande 
+
+# Table of Contents
+- [System specifications :](#system-specifications--)
+- [Installations](#installations)
+  * [`pygetpapers`](#-pygetpapers-)
+    + [Installing `pygetpapers`](#installing--pygetpapers-)
+    + [Usage of `pygetpapers`](#usage-of--pygetpapers-)
+  * [`ami3`](#-ami3-)
+    + [Installing `ami3`](#installing--ami3-)
+- [Project Ideas](#project-ideas-)
+
+Reference : <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## System specifications : 
 * MacBook Air (13-inch, 2017)
 * Processor: 1.8 GHz Dual-Core Intel Core i5
@@ -103,6 +116,12 @@ cd ami3
 mvn install -Dmaven.test.skip=true
 ```
 * Check `ami3` installation by typing `ami --help`. It should open the help message.
+
+*  ###  Usage of `ami3` 
+1. Go through each paper to manually scop for TPS related to a crop.
+2. Collect gene (names) terms such as CsTPS, MonoTPS and so on. Put those terms into excel file as a list and save excel file as gene.txt file and save it in the same directory as the `ami3`.
+3. Enter your query on terminal : `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`.
+4. Generates a XML file with eo_gene dictionary.
 
 Date- 13/09/2021
 * Ran metadata analysis on Tomato corpus and generated csv file for 'result' and 'abstract' section.
