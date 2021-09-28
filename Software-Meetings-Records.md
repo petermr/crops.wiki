@@ -74,3 +74,74 @@ Tool for sectioning a fulltext CProject into its different sections. This is the
 [Mining scientific images](https://www.slideshare.net/petermurrayrust/mining-scientific-images)  
 [Mining scientific diagrams for facts](https://www.slideshare.net/petermurrayrust/mining-scientific-diagrams-for-facts)
 
+***
+## 20210928
+**Software Meeting Tuesday  (0900BST == 1330 IST)** 
+
+### Agenda
+- pygetpapers
+- pyami install
+- docanalysis (alpha testing author -> local community - expect problems and correct (OS, compliance of input, standardisation of output)
+  - Overview
+  - getting started - requirements
+  - tutorial (text and screenshots)
+  - testing in community
+  - TODO - commandline
+- DICTIONARIES
+  - creator pyamidict
+  - python validator
+  - test-driven development (TDD)
+  - requirements (EVERYBODY) - Priorities!!
+  - github repo + wiki
+  - commandline
+- alternatives to Excel in Python
+- TestDrivenDevelopment (TDD)  (probably just overview today)
+  - use this for pyamidict - start from scratch
+  - need requirements (everyone)
+    - what operations do we need?
+    - example data
+  - maybe need a python TDD framework, maybe can do it with PyCharm
+  - probably need some tutorials to help
+ALL WELCOME - this will be primarily code development but could be useful for people to watch and learn (edited) 
+This is a voluntary meeting. You can join to watch and learn how programming workflow is managed internally. 
+
+#### Attendees
+- PMR
+- Sagar
+- Ayush
+- Shweata
+- Anuv
+
+### Dictionaries
+- Short discussion on developing dictionaries via test driven development TDD 
+  - Everybody should be able to contribute tests
+    - Start with developing tests (This is as per requirements)
+    - The test should fail at first (signifying that the module does not exist)
+    - Develop code to pass the test
+    - Move on to the next test
+
+### `pygetpapers`
+**Current status: Code cleaning and JOSS guidelines conforming**
+- Cleaning code:
+  - Raising exceptions instead of sys.exit()
+    - Replaced all sys.exit() from CLI interface
+    - Added exception class `PygetpapersError`
+  - Dealing with long else-ifs via subclasses
+
+### `pyami`
+**Current status: pre-Alpha**
+- Discussion regarding setting up tests for continuous integration
+  - What is 'continuous integration'?
+  - Since python does not test the programs we need to ensure that the integrity the code ourselves. So it makes sense to run a series of tests that would check the integrity of the program before committing, so it does not commit anything to the code base that might break the program.
+  - Use xml_lib.py when reading xml. Avoid rewriting code that is already written.
+  - Debugging pyami examples.py
+
+### Test Driven Development (TDD)
+- Tried out TDD in a live coding session to see how the workflow would work
+
+**Resources**  
+- [Test Driven Development wiki](https://en.wikipedia.org/wiki/Test-driven_development)
+
+### Misc
+- Considered csv as an alternative to xlsx for storing data files
+- Debugging ami3 error > it now works
