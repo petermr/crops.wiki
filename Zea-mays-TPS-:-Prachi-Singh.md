@@ -33,11 +33,13 @@ Installed ami3, python3.9 and maven - 02/09/2021
 3. Download supplementary pygetpapers by run this command `-q "terpene synthase volatile Zea mays AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o ZeaTPS -x -p -s `
  -06/09/21
 
-4. Done with a .xml sheet and save the file in .txt format.[Zeamays TPS](https://github.com/petermr/crops/blob/main/Zea%20mays/zea%20mays%20TPS.xlsx) -26/09/21
+4. Done with a .xml sheet and save the file in .txt format [TPS NAMES.xml](https://github.com/petermr/crops/blob/main/Zea%20mays/tps%20names%20of%20zea%20mays.xlsx%20%20%201111.xlsx) -08/09/21
+
+5. Done with a .xml sheet and save the file in .txt format.[Zeamays TPS](https://github.com/petermr/crops/blob/main/Zea%20mays/zea%20mays%20TPS.xlsx) -26/09/21
 
 # **********CREATING DICTIONARY**********
 
-1. I collected 30 TPS after removing duplicates it contains only 25. -27/09/21
+1. I found 70 TPS after removing duplicates. 08/09/21
 
 - I used following commands to create an dictionary
 
@@ -45,7 +47,11 @@ Installed ami3, python3.9 and maven - 02/09/2021
 
 - Create corpus using this command ``pygetpapers -q "terpene synthase TPS plant volatile" -o TPSvolatile -x -p -k <number of papers>``
 
-2. Creating dictionary [eo- Zea gene ](https://github.com/petermr/crops/blob/main/Zea%20mays/eo_Gene.xml) 27/09/21
+2. Creating dictionary [eo-ZeaTPS ](https://github.com/petermr/crops/blob/main/Zea%20mays/eo_ZeaTPS.xml) 08/09/21
+
+3. Next I found 24 TPS of Zea mays with the gene id's and their functional annotaion.
+
+4. Created a other dictionary for the Zea mays TPS.[ZeaTPS gene](https://github.com/petermr/crops/blob/main/Zea%20mays/eo_Gene.xml)
 
 **TESTING DICTIONARY**
 
