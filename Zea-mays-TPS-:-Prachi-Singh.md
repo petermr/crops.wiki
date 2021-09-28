@@ -51,7 +51,7 @@ Installed ami3, python3.9 and maven - 02/09/2021
 
 3. Next I found 24 TPS of Zea mays with the gene id's and their functional annotaion.
 
-4. Created a other dictionary for the Zea mays TPS.[ZeaTPS gene](https://github.com/petermr/crops/blob/main/Zea%20mays/eo_Gene.xml)
+4. Created another dictionary for the Zea mays TPS.[ZeaTPS gene](https://github.com/petermr/crops/blob/main/Zea%20mays/eo_Gene.xml)
 
 **TESTING DICTIONARY**
 
