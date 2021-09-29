@@ -13,7 +13,7 @@
       - [Why it would be useful:](#why-it-would-be-useful-)
     + [Goal:](#goal-)
     + [Proposed usage:](#proposed-usage-)
-
+- [Setting up git with Github](#setting-up-git-with-github)
 # Software Installation 
 
 ## System Information
@@ -158,3 +158,54 @@ We should be able to distinguish different parts of the image showing different 
 
 All of this information is to be encoded in a structured data format such as CML.  
 
+***
+**20210929**
+## Setting up `git` with Github
+`git` is a version control program that runs locally on your PC. Github is an online repository that also implements git style version control. It is often useful to integrate git with Github so that you can _push_ changes to the online repository for everyone to _pull_ directly from the command line.
+
+Q: What is _push_ and _pull_?
+_push_ - to copy the local changes that you've made in your local _clone_ of the repository to the global repository.  
+_pull_ - to get download the latest changes in the global repository to your local _clone_   
+
+### Pulling changes 
+To pull latest changes to the repository you simply need to
+1. Navigate to the repository with `cd <repository>`
+2. Update your local repository with 
+```
+git pull
+```
+
+But to make changes to the global repository, you need to 
+1. Have the permission to make changes to the repository by the author of the repo
+2. Supply the correct credentials to git, to allow it to make changes to the global repo.
+
+Assuming you are using Github to host the global repo, you need to create a Personal Access Token.
+
+### Creating personal access tokens in Github
+To create a personal access token:
+1. Login to your Github account
+2. Go to [Settings > Developer settings > Personal access tokens](https://github.com/settings/tokens) and generate a new token.
+3. Add a note, set an expiry for the token and check the repo tickbox then generate the token.
+4. **Copy the generated token**, and keep it somewhere secure. 
+
+### Pushing changes to Github
+Now to push changes to a repository on Github:
+1. Clone the directory to your local machine. (Skip this step if you've already cloned the directory)
+```
+git clone <repository-url>
+```
+2. Navigate to the cloned directory `cd <repository>`
+3. Make required changes to the repository
+4. If you've added any files or directory you need to notify git with
+```
+git add <directory> or <file>
+```
+5. Commit the changes to your local copy of the repository, specify what changes you've made using the -m tag, like this
+```
+git commit -m "I've changed ... in the ... files"
+```
+6. Push the changes you've committed to Github with
+```
+git push
+```
+7. If asked, supply your Github username in the username field and the personal access token you had copied in the password field
