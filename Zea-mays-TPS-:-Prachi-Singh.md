@@ -59,9 +59,9 @@ Installed ami3, python3.9 and maven - 02/09/2021
 
 4. By running this command ``ami -p "TPSvolatile" search --dictionary eo_Gene.xml ``
 
-5. I just found an error "java.lang.NullPointerexception"
 
 
+``https://drive.google.com/file/d/1SbAFsEUteujKE8JFrlb1IZL-LeA7CsJk/view?usp=sharing``
 
 ## METADATA_ANALYSIS
 
