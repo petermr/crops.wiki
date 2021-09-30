@@ -59,9 +59,28 @@ Installed ami3, python3.9 and maven - 02/09/2021
 
 4. By running this command ``ami -p "TPSvolatile" search --dictionary eo_Gene.xml ``
 
+5. We get an error`` java.lang.NullPointerException``
+
+![java error](https://github.com/petermr/crops/blob/main/assets/java%20error.png)
+
+6. So, for the following error we have to run some commands on command prompt:-
+
+- `cd ami3`
+- `git pull`
+- `mvn clean install -Dmaven.test.skip=true`
+
+7. Now you run the testing command` ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
+
+(Change the name as per your dictionary and corpus)
 
 
-``https://drive.google.com/file/d/1SbAFsEUteujKE8JFrlb1IZL-LeA7CsJk/view?usp=sharing``
+8. Successfully tested the dictionary - 28/09/21
+
+- As i shown below:-
+
+![output of dictonary](https://github.com/petermr/crops/blob/main/assets/2.png)
+
+
 
 ## METADATA_ANALYSIS
 
