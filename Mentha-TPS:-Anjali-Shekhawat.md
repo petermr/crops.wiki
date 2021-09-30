@@ -25,6 +25,14 @@ Successfully installed ami3 with the help of Anuv- 19/09/2021
 3.	Then did the sections by running this command `ami -p "TPSvolatile"` section and by this sectioning is done. - 19/09/21
 4.	By running this command `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
 •	Came across this error `java.lang.NullPointerException`
+TO overcome this error I followed the following commands in command prompt
+1. `cd ami3`
+2. `git pull`
+3. `mvn clean install -Dmaven.test.skip=true`
+Now run the dictionary testing command `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
+one can edit the name as per their corpus and dictionary.
+* Successfully tested the dictionary without error
+
 ## CITRUS TPS 
 Downloaded pygetpapers for citrus using the same command as of mentha, just edit the mentha with citrus.
 
