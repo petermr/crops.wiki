@@ -63,11 +63,13 @@ Installed ami3, python3.9 and maven - 02/09/2021
 
 ![java error](https://github.com/petermr/crops/blob/main/assets/java%20error.png)
 
-6. So, for the following error we have to run some commands on command prompt:-
+- So, we have to fix it with the latest version of ami3
 
-- `cd ami3`
-- `git pull`
-- `mvn clean install -Dmaven.test.skip=true`
+6. To update your ami installation, follow these steps:
+
+Navigate to your ami3 directory: `cd ami3`
+- Copy latest changes: `git pull`
+- rebuild the ami3: `mvn clean install -Dmaven.test.skip=true`
 
 7. Now you run the testing command` ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
 
