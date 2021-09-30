@@ -24,7 +24,11 @@ Successfully installed ami3 with the help of Anuv- 19/09/2021
 ### TESTING DICTIONARY
 3.	Then did the sections by running this command `ami -p "TPSvolatile"` section and by this sectioning is done. - 19/09/21
 4.	By running this command `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
-•	Came across this error `java.lang.NullPointerException` 
+•	Came across this error `java.lang.NullPointerException`
+## CITRUS TPS 
+Downloaded pygetpapers for citrus using the same command as of mentha, just edit the mentha with citrus.
+
+Collected volatiles of terpene synthases or TPS, made XML file with columns of Genus, Species, Gene IDs, TPS names, functional annotation and tps classification. 
 ### Scilitanalysis
 scilitanalysis will automate the process of term extraction from papers 
 # PROCEDURE EMPLOYED FOR DOWNLOADING 
