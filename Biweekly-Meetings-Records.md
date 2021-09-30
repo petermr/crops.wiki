@@ -117,3 +117,60 @@ We'll include:
 
 ### `ami3` 
 - debugging of `java.lang.NullPointerException` error  
+
+***
+
+## 20210930
+**Biweekly Meeting: Thursday (0900 BST = 0800 UTC = 1330 IST)**
+
+### Agenda 
+Not in order:
+- review of standups (@Sagar) and future commitments (PMR fragmented next week)
+- any MAJOR communal blockers (e.g. recent ami3 fail (@Sagar)
+- replacement KARYA (@GY)
+- review of corpora and plantTPS dictionaries (@Sagar Jadhav and dictionary owners) @Anam @Anjali @Prachi @Rageshwari and any examples of searches.
+  - Camellia sinsensis
+  - Tomato
+  - Zea mays
+  - Mentha
+  - Citrus
+  - Vitis
+- review of non-plant dictionaries:
+  - TPS prefixes e.g. zm
+  - enzyme names (e.g. linalool snthase). Possible synonyms
+- `pygetpapers plugins (@Ayush) (brief, 10 mins)
+- pyamidict TestDrivenDevelopment review (@PMR) (< 10 mins)
+- pyami brief update (@PMR)
+- docanalysis (@Shweata and @Ankit)
+  - what happens with the microcorpus<pyami>/py4ami/resources/projects/liion4
+
+
+#### Attendees
+- PMR
+- Gita
+- Sagar
+- Shweata
+- Ankit (NIPGR)
+- Anuv (NIPGR)
+- Utkarsha (NIPGR)
+- Anam (KARYA)
+- Anjali (KARYA)
+- Prachi (KARYA)
+- Rageshwari (KARYA)
+
+### Ontology Talk
+- PMR talked about his plans for the upcoming ontology talk at the [Workshop on Ontologies for Materials-Databases Interoperability(OMDI2021)](https://liu.se/en/research/omdi2021)
+- Quick review of the work being done at [schema.org](https://schema.org/)
+
+### TDD
+- PMR demonstrated the use of TDD workflow
+
+### Review of plantTPS dictionaries
+- Karya interns presented their progress with scoping exercise
+- Sagar cleared doubts that some of the karya interns were facing regarding
+- General discussion regarding progress and planning
+- We reviewed some non plant dictionaries
+
+### replacement KARYA intern
+- Gita confirmed that we would NOT have a replacement intern, and we would proceed with 4 KARYA interns.
+ 
