@@ -82,6 +82,15 @@ Navigate to your ami3 directory: `cd ami3`
 
 ![output of dictonary](https://github.com/petermr/crops/blob/main/assets/2.png)
 
+9. eo_ZeaTPS dictionary
+
+[full data table.html](https://github.com/petermr/crops/blob/main/Zea%20mays/full.dataTables.html)
+
+- Full data table as shown below:-
+
+![eo_ZeaTPS](https://github.com/petermr/crops/blob/main/assets/Screenshot%20(95).png)
+![OTHER](https://github.com/petermr/crops/blob/main/assets/Screenshot%20(96).png)
+
 
 
 
