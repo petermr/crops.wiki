@@ -1,6 +1,6 @@
 Maintained by : Utkarsha Pande 
 
-- [Table of Contents](#table-of-contents)
+## Table of Contents
   * [System specifications :](#system-specifications--)
   * [`pygetpapers`](#-pygetpapers-)
     + [Installing `pygetpapers`](#installing--pygetpapers-)
@@ -149,9 +149,7 @@ Date- 17-09/2021 - 25/09/2021
 
 * Vitis dictionary by Ragheshwari - <small><i><a href='https://github.com/petermr/crops/blob/main/Vitis%20vinifera/eo_Gene.xml'> eo_Gene.xml </a></i></small>
 
-* Helped Ragheshwari with metadata analysis script for Vitis vinifera. 
-
-<small><i><a href='href='https://github.com/petermr/crops/blob/main/Vitis%20vinifera/vitis_result_metadata_script.csv'> Vitis metadata script CSV file </a></i></small>
+* Helped Ragheshwari with metadata analysis script for Vitis vinifera - <small><i><a href ='https://github.com/petermr/crops/blob/main/Vitis%20vinifera/vitis_result_metadata_script.csv'> Vitis metadata script CSV file </a></i></small>
 
 Problems faced :
 * ImportError cannot import name Deque - so tried solving it using `pip install websockets` but `Deque` is not available for python versions 3.6.0 and below.
@@ -165,10 +163,10 @@ Date - 26/09/2021
 * identifying the most common TPS enzymes that are specific for each crop species.
     * Making a common dictionary containing the most common TPS enzymes from each crop species. The dictionary would contain the synonyms, typical enzymatic reactions, structure, classification, amino acid sequence in each crop, and other useful details.
 * prediction of enzyme activity from its amino acid sequence.
-    * If an amino acid sequence is provided, then it can predict if that sequence will produce any terpene synthase and what will be its enymatic activity.
+    * If an amino acid sequence is provided, then it can predict if that sequence will produce any terpene synthase and what will be its enzymatic activity.
 * develop machine learning algorithms for predicting the chemical structures produced by a specific class of plant metabolic enzymes, terpene synthases. 
     * If a novel terpene synthase is provided then what can be the expected chemical structure of the product. Prediction using machine learning algorithms.
 
 2. Phylogenetic tree of terpene synthases and annotation using ontologies to find the functional diversity among terpene synthases.
-* Charaterizing of the identified terpene synthases from all the selected crops to trace back the evolution of various TPS. The phylogenetic trees can be made using ontologies. 
-* Ontologies can be further annotated with functioncal diversity of various TPS to find the evolutionary most significant TPS function. 
+* Characterizing of the identified terpene synthases from all the selected crops to trace back the evolution of various TPS. The phylogenetic trees can be made using ontologies. 
+* Ontologies can be further annotated with functional diversity of various TPS to find the evolutionary most significant TPS function. 
