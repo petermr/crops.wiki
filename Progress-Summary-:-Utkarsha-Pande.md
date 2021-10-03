@@ -1,16 +1,17 @@
 Maintained by : Utkarsha Pande 
 
-# Table of Contents
-- [System specifications :](#system-specifications--)
-- [Installations](#installations)
+- [Table of Contents](#table-of-contents)
+  * [System specifications :](#system-specifications--)
   * [`pygetpapers`](#-pygetpapers-)
     + [Installing `pygetpapers`](#installing--pygetpapers-)
     + [Usage of `pygetpapers`](#usage-of--pygetpapers-)
   * [`ami3`](#-ami3-)
     + [Installing `ami3`](#installing--ami3-)
-- [Project Ideas](#project-ideas-)
+    + [Usage of `ami3`](#usage-of--ami3-)
+  * [Running Metadata analysis script developed by Shweata Hegde](#running-metadata-analysis-script-developed-by-shweata-hegde)
+  * [Project Ideas](#project-ideas-)
 
-Reference : <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## System specifications : 
 * MacBook Air (13-inch, 2017)
@@ -124,23 +125,50 @@ mvn install -Dmaven.test.skip=true
 4. Generates a XML file with eo_gene dictionary.
 
 Date- 13/09/2021
-* Ran metadata analysis on Tomato corpus and generated csv file for 'result' and 'abstract' section.
+* Ran metadata analysis on Tomato corpus and generated CSV file for 'result' and 'abstract' section.
+
+## Running Metadata analysis script developed by Shweata Hegde
+To know further: <small><i><a href='https://github.com/petermr/crops/tree/main/metadata_analysis'> Metadata analysis Wikipage </a></i></small>
+* Install Visual Studio on the system and added the following extensions python, prettiercode, excel-to-csv.
+
+```
+pip install pandas 
+pip install yake
+pip install scispacy
+pip install bs4
+pip install https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.4.0/en_ner_bionlp13cg_md-0.4.0.tar.gz
+
+```
+
+* Copy paste the metadata script on a new python file in Visual Studio  <small><i><a href='https://github.com/petermr/crops/blob/main/metadata_analysis/metadata_analysis.py'>Metadata_analysis.py</a></i></small>
+* Uncomment this line `#querying_pygetpapers_sectioning("('terpene synthase') AND ('volatile') AND ('Citrus') AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:'Review')))",'200',CPROJECT)` and edit the code with your crop of interest.
+* Run the code in the same environment in which all the requirements stated above have been pip-installed.
+* Generates a tps_corpus and a CSV file for the crop containing all the tps gene names and ids from a particular section. 
 
 Date- 17-09/2021 - 25/09/2021
 
-Helped Ragheshwari with metadata analysis script for Vitis vinifera. 
+* Vitis dictionary by Ragheshwari - <small><i><a href='https://github.com/petermr/crops/blob/main/Vitis%20vinifera/eo_Gene.xml'> eo_Gene.xml </a></i></small>
+
+* Helped Ragheshwari with metadata analysis script for Vitis vinifera. 
+
+<small><i><a href='href='https://github.com/petermr/crops/blob/main/Vitis%20vinifera/vitis_result_metadata_script.csv'> Vitis metadata script CSV file </a></i></small>
 
 Problems faced :
 * ImportError cannot import name Deque - so tried solving it using `pip install websockets` but `Deque` is not available for python versions 3.6.0 and below.
 * Updated python version to 3.6.7 in Ragheshwari's system.
-* Re-ran metadata analysis script for Vitis and generated csv file with TPS names in 'result' secion.
+* Re-ran metadata analysis script for Vitis and generated CSV file with TPS names in 'result' section.
 
 Date - 26/09/2021
 
-## Project Ideas - 
-1. Identifying the most common/species-specific terpene synthase in each of the 5 crops and then predicting the terpene synthase activity using machine learning algorithms.
+## Project Ideas 
+1. Identifying the most common/species-specific terpene synthase from each of the 5 crops and then predicting the terpene synthase activity using machine learning algorithms.
 * identifying the most common TPS enzymes that are specific for each crop species.
-* prediction of enzyme activity from its amino acid sequence using computational approaches.
-* develop machine learning platforms for predicting the chemical structures produced by a specific class of plant metabolic enzymes, terpene synthases. 
+    * Making a common dictionary containing the most common TPS enzymes from each crop species. The dictionary would contain the synonyms, typical enzymatic reactions, structure, classification, amino acid sequence in each crop, and other useful details.
+* prediction of enzyme activity from its amino acid sequence.
+    * If an amino acid sequence is provided, then it can predict if that sequence will produce any terpene synthase and what will be its enymatic activity.
+* develop machine learning algorithms for predicting the chemical structures produced by a specific class of plant metabolic enzymes, terpene synthases. 
+    * If a novel terpene synthase is provided then what can be the expected chemical structure of the product. Prediction using machine learning algorithms.
 
 2. Phylogenetic tree of terpene synthases and annotation using ontologies to find the functional diversity among terpene synthases.
+* Charaterizing of the identified terpene synthases from all the selected crops to trace back the evolution of various TPS. The phylogenetic trees can be made using ontologies. 
+* Ontologies can be further annotated with functioncal diversity of various TPS to find the evolutionary most significant TPS function. 
