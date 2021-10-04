@@ -55,6 +55,17 @@
 * Convert the `XLSX Worksheet` into `.TXT`, rename it as `gene.txt` or replace the file name with `gene.txt` in command. locate the file into user directory.
 * For Dictionary Creation use the command `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
 * It will create a Dictionary in the user directory named `eo_gene`.
+
+* TESTING DICTIONARY
+
+* Now do the sections by running this command ami -p "TPSvolatile" section and by this sectioning is done. 
+
+* By running this command `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
+
+* We get an error java.lang.NullPointerException
+
+***
+
 * 16/9/2021
 * Make a `wikipage` (Make sure you have a Github Account log in).
 * After receiving the Github repositories invitation for the specific repository
