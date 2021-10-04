@@ -162,10 +162,10 @@ Date - 26/09/2021
 1. Identifying the most common terpene synthase from each of the 5 crops and then predicting the terpene synthase activity using machine learning algorithms.
 * identifying the most common TPS enzymes that are specific for each crop species.
     * Making a common dictionary containing the most common TPS enzymes from each crop species. The dictionary would contain the synonyms, typical enzymatic reactions, structure, classification, amino acid sequence in each crop, and other useful details.
+* develop machine learning algorithms for predicting the chemical structures produced by a specific class of plant terpene synthases (monoterpenes, sesquiterpenes etc)
+    * If a novel terpene synthase is provided then what can be the expected chemical structure of the product. Prediction using machine learning algorithms using the common dictionary.
 * prediction of enzyme activity from its amino acid sequence.
     * If an amino acid sequence is provided, then it can predict if that sequence will produce any terpene synthase and what will be its enzymatic activity.
-* develop machine learning algorithms for predicting the chemical structures produced by a specific class of plant metabolic enzymes, terpene synthases. 
-    * If a novel terpene synthase is provided then what can be the expected chemical structure of the product. Prediction using machine learning algorithms.
 
 2. Phylogenetic tree of terpene synthases and annotation using ontologies to find the functional diversity among terpene synthases.
 * Characterizing of the identified terpene synthases from all the selected crops to trace back the evolution of various TPS. The phylogenetic trees can be made using ontologies. 
