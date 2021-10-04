@@ -55,15 +55,13 @@
 * Convert the `XLSX Worksheet` into `.TXT`, rename it as `gene.txt` or replace the file name with `gene.txt` in command. locate the file into user directory.
 * For Dictionary Creation use the command `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
 * It will create a Dictionary in the user directory named `eo_gene`.
+* Use this link for [dictionary Creation](https://github.com/petermr/CEVOpen/wiki/crop5)
 
-* TESTING DICTIONARY
-
-* Now do the sections by running this command ami -p "TPSvolatile" section and by this sectioning is done. 
-
-* By running this command `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
-
-* We get an error java.lang.NullPointerException
-
+* An error appeared while testing the dictionary `java.lang.NullPointerException`. Which is resolved using following codes:
+* To update your ami installation, follow these steps:
+     1. Navigate to your ami3 directory: `cd ami3`
+     2. Copy latest changes: `git pull` 
+     3. Rebuild ami3: `mvn clean install -Dmaven.test.skip=true`
 ***
 
 * 16/9/2021
