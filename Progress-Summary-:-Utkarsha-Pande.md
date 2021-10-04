@@ -159,7 +159,7 @@ Problems faced :
 Date - 26/09/2021
 
 ## Project Ideas 
-1. Identifying the most common/species-specific terpene synthase from each of the 5 crops and then predicting the terpene synthase activity using machine learning algorithms.
+1. Identifying the most common terpene synthase from each of the 5 crops and then predicting the terpene synthase activity using machine learning algorithms.
 * identifying the most common TPS enzymes that are specific for each crop species.
     * Making a common dictionary containing the most common TPS enzymes from each crop species. The dictionary would contain the synonyms, typical enzymatic reactions, structure, classification, amino acid sequence in each crop, and other useful details.
 * prediction of enzyme activity from its amino acid sequence.
