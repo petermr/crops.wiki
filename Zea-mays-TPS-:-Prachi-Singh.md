@@ -35,7 +35,6 @@ Installed ami3, python3.9 and maven - 02/09/2021
 
 4. Done with a .xml sheet and save the file in .txt format [TPS NAMES.xml](https://github.com/petermr/crops/blob/main/Zea%20mays/tps%20names%20of%20zea%20mays.xlsx%20%20%201111.xlsx) -08/09/21
 
-5. Done with a .xml sheet and save the file in .txt format.[Zeamays TPS](https://github.com/petermr/crops/blob/main/Zea%20mays/zea%20mays%20TPS.xlsx) -26/09/21
 
 # **********CREATING DICTIONARY**********
 
@@ -43,15 +42,13 @@ Installed ami3, python3.9 and maven - 02/09/2021
 
 - I used following commands to create an dictionary
 
-``amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml``
+`amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
+
+
 
 - Create corpus using this command ``pygetpapers -q "terpene synthase TPS plant volatile" -o TPSvolatile -x -p -k <number of papers>``
 
-2. Creating dictionary [eo-ZeaTPS ](https://github.com/petermr/crops/blob/main/Zea%20mays/eo_ZeaTPS.xml) 08/09/21
-
-3. Next I found 24 TPS of Zea mays with the gene id's and their functional annotaion.
-
-4. Created another dictionary for the Zea mays TPS.[ZeaTPS gene](https://github.com/petermr/crops/blob/main/Zea%20mays/eo_Gene.xml)
+2. Created dictionary [eo-ZeaTPS ](https://github.com/petermr/crops/blob/main/Zea%20mays/eo_ZeaTPS.xml) 08/09/21
 
 **TESTING DICTIONARY**
 
@@ -91,6 +88,8 @@ Navigate to your ami3 directory: `cd ami3`
 ![eo_ZeaTPS](https://github.com/petermr/crops/blob/main/assets/Screenshot%20(95).png)
 ![OTHER](https://github.com/petermr/crops/blob/main/assets/Screenshot%20(96).png)
 
+****DIFFICULTIES****
+1. Not able to get term count for the dictionary terms but only for the word frequencies.
 
 
 
