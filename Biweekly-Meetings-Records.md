@@ -174,3 +174,83 @@ Not in order:
 ### replacement KARYA intern
 - Gita confirmed that we would NOT have a replacement intern, and we would proceed with 4 KARYA interns.
  
+
+***
+
+## 20211004
+**Biweekly Meeting: Monday (0900 BST = 0800 UTC = 1330 IST)**
+
+### Agenda 
+- PeterMR has a presentation on Tuesday on Ontologies and would like to present some of our work. I'm looking for:
+  - a simple TPS dictionary with Wikidata links. Don't mind which. The message is that it is easy to create this for each project
+  - a demo of phrase extraction for a dictionary
+  - any searches done with TPS dictionaries
+- management
+  - attendance problems
+  - standups and any general problems
+- welcome to NIPGR interns:
+  - @Anuv is working on image analysis.
+  - @Ankit Lade is working on ... NLP
+  - @Utkarsha Pande - to be discussed
+- If any of these have Wikipages please report them.
+- TPS dictionaries (I would like to show a working one). @Sagar Jadhav to review
+  - @Anam Anjum
+  - @Anjali Shekhawat
+  - @Prachi Singh
+  - @Rageshwari Singh
+- non-plant dictionaries
+  - enzyme names
+  - plant prefixes
+- pygetpapers @Ayush Garg overview of plugins and issues (not coding details)
+- pyamidict @Peter Murray-Rust Test-Driven-Development overview and relevance for:
+  - code
+  - dictionary creation/editing
+  - dictionary validation
+  - corpus validation
+- docanalysis @Shweata @Ankit
+  - generation of terms
+
+#### Attendees
+- PMR
+- Gita
+- Sagar
+- Ayush
+- Shweata
+- Ankit (NIPGR)
+- Anuv (NIPGR)
+- Utkarsha (NIPGR)
+- Anam (KARYA)
+- Anjali (KARYA)
+- Prachi (KARYA)
+- Rageshwari (KARYA)
+
+
+### Management 
+- It is crucial to provide daily stand-ups as it keeps everybody on the same page - that's how we effectively collaborate online.
+- In the semi-publicly available standup spreadsheet add your daily work in the following format:
+
+| What I've done  | What I'm planning to do | What's blocking me  |
+| ------------- | ------------- | ------------- |
+| Created a dictionary of Zea Mays TPS Genes  | Adding the dictionary to `crops` repository  | lack of understanding of how git works  |
+- The first entry, "What I've done" lets everybody in the team know the current status of a project
+- The second entry, "What I'm planning to do" lets everybody know what is being worked on, so there is no work clashes
+- The third entry, "What's blocking me" allows the entire team to know what is blocking someone, so someone who knows about the issue can help solve it
+- There seems to be a problem with `ami3` dictionary search. More testing required! @Anuv @Ankit 
+
+### `pygetpapers`
+- **EuPMC seems to have restructured the format of XMLs which has broken some parts of pygetpapers. @Peter, @Ayush currently working on it.**
+- Complete modularization of APIs in `pygetpapers` using **APIPuggler** class
+- Now its possible for third party to add new APIs without changing the main piece of code, by simply configuring it in `config.ini`
+
+### TDD
+- Demonstration of TDD workflow by PMR to test code, dictionaries and corpus 
+- To make changes to a repository, create a `branch` and make edits in there, so as to not break code from the main branch.
+
+### Crops dictionary review
+- Review of progress of creation of dictionary by each KARYA intern 
+
+### `docanalysis`
+- @Shweata and @Ankt discussed together some issues with running `demo.py`
+
+### Welcoming of NIPGR interns
+- Project discussion for each of the NIPGR interns with @PMR and @Gita
