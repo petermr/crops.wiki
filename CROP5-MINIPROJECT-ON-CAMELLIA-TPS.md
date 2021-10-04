@@ -47,7 +47,14 @@
 * [Python and Pygetpapers Installation](https://github.com/petermr/pygetpapers)
 * Download the Pygetpapers which contains Camellia TPS by running this Command on Command Prompt-    `pygetpapers -q "terpene synthase volatile Camellia AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o CamelliaTPS -x -p -s`
 
-* Read and reciprocate the instructions given in the above link to create a Dictionary and test it. (9/9/2021)
+
+* (9/9/2021)
+* ## Dictionary Creation
+* This dictionary creation contain 635 TPS and Synthase which is not well defined.
+* After the creation of XLSX worksheet with all the TPS and Synthase from the papers(pygetpapers).
+* Convert the `XLSX Worksheet` into `.TXT`, rename it as `gene.txt` or replace the file name with `gene.txt` in command. locate the file into user directory.
+* For Dictionary Creation use the command `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
+* It will create a Dictionary in the user directory named `eo_gene`.
 * 16/9/2021
 * Make a `wikipage` (Make sure you have a Github Account log in).
 * After receiving the Github repositories invitation for the specific repository
