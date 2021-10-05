@@ -1,4 +1,4 @@
-__* Managed by Anam Anjum
+##  Managed by Anam Anjum
 
 ***
 
@@ -7,68 +7,71 @@ __* Managed by Anam Anjum
 *     Windows 8.1 single language.
 
 * **System:**
-*    processor:       Intel(R)Core(TM)i5-4200u CPU @1.60 GHz
-*    Installed RAM:   4.00 GB
-*    System Type:     64-bit Operating System, x64-based processor
+    *    processor:       Intel(R)Core(TM)i5-4200u CPU @1.60 GHz
+    *    Installed RAM:   4.00 GB
+    *   System Type:     64-bit Operating System, x64-based processor
 
 ***
-* 31/8/2021
+* **31/8/2021**
 
 * ### **INSTALLATIONS**
-* OS-Windows 8.1 6.3 amd64
-* JAVA-6.0.2
-* APACHE MAVEN-3.8.2
-* GIT-2.33.0 
-* PYTHON-3.9.5
+  *   OS-Windows 8.1 6.3 amd64
+  *   JAVA-6.0.2
+  *   APACHE MAVEN-3.8.2
+  *   GIT-2.33.0 
+  *   PYTHON-3.9.5
 
 * [ami and getpapers installation](https://github.com/petermr/openVirus/wiki/Documentation-of-getpapers-&-ami)
-* By using the above link `ami` and `getpapers` installations can be done in Windows 10 which is very helpful.
-* For path setup go to: Control Panel\System and Security\System  
-* System properties will get open in advanced go to Environment variable 
-* Add new path by putting software name in variable name, variable value will be the directory to the bin folder of the respective software or Application (in my case i.e. as below modify it accordingly)
-* AMI- C:\Windows\System32\ami3\target\appassembler\bin
-* CMD- C:\windows\system32
-* GIT- C:\Program Files\Git\cmd
-* JAVA- C:\Program Files\Java\jre1.8.0_301\bin
-* JAVA_HOME- C:\Program Files\Java\jdk-16.0.2
-* MAVEN- C:\Users\kash\Downloads\apache-maven-3.8.2-bin\apache-maven-3.8.2\bin
-* PYGETPAPERS- C:\Users\kash\AppData\Local\Programs\Python\Python39\Scripts
-* Path- C:\Users\kash\AppData\Local\Programs\Python\Python39\Scripts\;C:\Users\kash\AppData\Local\Programs\Python\Python39\;%NVM_HOME%;%NYM_SYMLINK%;
-%JAVA%;%JAVA_HOME%;%MAVEN%;%GIT%;%AMI%;%CONTENTMINE%;%CMD%;%PYGETPAPERS%;C:\Users\kash\AppData\Local\Programs\Microsoft VS Code\bin
+    * By using the above link `ami` and `getpapers` installations can be done in Windows 10 which is very helpful.
+
+* For path setup go to: Control Panel\System and Security\System. 
+   * System properties will get open in advanced go to Environment variable 
+   * Add new path by putting software name in variable name, variable value will be the directory to the bin folder of the respective software or Application (in my case i.e. as below modify it accordingly)
+   1. AMI- C:\Windows\System32\ami3\target\appassembler\bin
+   2. CMD- C:\windows\system32
+   3. GIT- C:\Program Files\Git\cmd
+   4. JAVA- C:\Program Files\Java\jre1.8.0_301\bin
+   5. JAVA_HOME- C:\Program Files\Java\jdk-16.0.2
+   6. MAVEN- C:\Users\kash\Downloads\apache-maven-3.8.2-bin\apache-maven-3.8.2\bin
+   7. PYGETPAPERS- C:\Users\kash\AppData\Local\Programs\Python\Python39\Scripts
+   8. Path- C:\Users\kash\AppData\Local\Programs\Python\Python39\Scripts\;C:\Users\kash\AppData\Local\Programs\Python\Python39\
+;%NVM_HOME%;%NYM_SYMLINK%;%JAVA%;%JAVA_HOME%;%MAVEN%;%GIT%;%AMI%;%CONTENTMINE%;%CMD%;%PYGETPAPERS%;C:\Users\kash\AppData\Local\Programs
+\Microsoft VS Code\bin
 
 * In my case path of NVM, python and java was created by my machine during Installation. 
 
 
 ***
 
-* 2/9/2021
+* **2/9/2021**
 *  ### **Pygetpapers**
-* for `pygetpapers` `PYTHON` is a necessity which can easily available in the link below:
-* [Python and Pygetpapers Installation](https://github.com/petermr/pygetpapers)
-* Download the Pygetpapers which contains Camellia TPS by running this Command on Command Prompt-    `pygetpapers -q "terpene synthase volatile Camellia AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o CamelliaTPS -x -p -s`
+   * for `pygetpapers` `PYTHON` is a necessity which can easily available in the link below:
+   * [Python and Pygetpapers Installation](https://github.com/petermr/pygetpapers)
+   * Download the Pygetpapers which contains Camellia TPS by running this Command on Command Prompt-    `pygetpapers -q "terpene synthase volatile Camellia AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o CamelliaTPS -x -p -s`
 
 
-* (9/9/2021)
-* ## Dictionary Creation
-* This dictionary creation contain 635 TPS and Synthase which is not well defined.
-* After the creation of XLSX worksheet with all the TPS and Synthase from the papers(pygetpapers).
-* Convert the `XLSX Worksheet` into `.TXT`, rename it as `gene.txt` or replace the file name with `gene.txt` in command. locate the file into user directory.
-* For Dictionary Creation use the command `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
-* It will create a Dictionary in the user directory named `eo_gene`.
-* Use this link for [dictionary Creation](https://github.com/petermr/CEVOpen/wiki/crop5)
+* **9/9/2021**
+* ## Dictionary Creation:
+   * This dictionary creation contain 635 TPS and Synthase which is not well defined.
+   * After the creation of XLSX worksheet with all the TPS and Synthase from the papers(pygetpapers).
+   * Convert the `XLSX Worksheet` into `.TXT`, rename it as `gene.txt` or replace the file name with `gene.txt` in command. locate the file into user directory.
+   * For Dictionary Creation use the command `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
+   * It will create a Dictionary in the user directory named `eo_gene`.
+   * Use this link for [dictionary Creation](https://github.com/petermr/CEVOpen/wiki/crop5)
 
-* An error appeared while testing the dictionary `java.lang.NullPointerException`. Which is resolved using following codes:
-* To update your ami installation, follow these steps:
-     1. Navigate to your ami3 directory: `cd ami3`
-     2. Copy latest changes: `git pull` 
-     3. Rebuild ami3: `mvn clean install -Dmaven.test.skip=true`
-* full data table is formed in the directory.(.HTML)
+* ## Testing Dictionary:
+   * An error appeared while testing the dictionary `java.lang.NullPointerException`. Which is resolved using following codes:
+   * To update your ami installation, follow these steps:
+      1. Navigate to your ami3 directory: `cd ami3`
+      2. Copy latest changes: `git pull` 
+      3. Rebuild ami3: `mvn clean install -Dmaven.test.skip=true`
+   * full data table is formed in the directory.(.HTML)
    *Full data table is not well defined.
 * **4\10\2021**
 ![Full Data Table Error](https://github.com/petermr/crops/blob/main/assets/Full_Data_table_error(Camellia).png)
 ***
 
-* 16/9/2021
+* **16/9/2021**
 * Make a `wikipage` (Make sure you have a Github Account log in).
 * After receiving the Github repositories invitation for the specific repository
 * Go to `wiki`
@@ -76,7 +79,7 @@ __* Managed by Anam Anjum
 * Click on that and get started with your content.[Markdown Guide](https://guides.github.com/features/mastering-markdown/)
 
 ***
-* 19\09\2021
+* **19\09\2021**
 
 * ### **MetaData Analysis Script**
 * First of all install `Code Editor` which redefined and optimized for building and debugging modern web and cloud applications.
@@ -93,7 +96,7 @@ __* Managed by Anam Anjum
 * Now install **Excel Viewer**. using same Mechanism.
 
 ***
-* 21\09\2021
+* **21\09\2021**
 
 * Using VS Code in the New Extension(Ctrl+Shift+X) Install:
 * `Scispacy`
@@ -127,6 +130,7 @@ ERROR: Command errored out with exit status 1: 'C:\Users\Kash\AppData\Local\Prog
 
 * ## **SCOPING FOR _S.lycopersicum_**
 
+* **26\09\2021**
 * Download the pygetpapers for _S.lycopersicum_ using the following command: `pygetpapers -q "terpene synthase volatile Solanum lycopersicum AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o TomatoTPS -x -p -s`
 * It will show the Result showing: `Final query is terpene synthase volatile Solanum lycopersicum AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))`
 * Total hits found out to be 129.
