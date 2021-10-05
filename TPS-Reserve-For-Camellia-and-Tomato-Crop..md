@@ -62,6 +62,10 @@ __* Managed by Anam Anjum
      1. Navigate to your ami3 directory: `cd ami3`
      2. Copy latest changes: `git pull` 
      3. Rebuild ami3: `mvn clean install -Dmaven.test.skip=true`
+* full data table is formed in the directory.(.HTML)
+   *Full data table is not well defined.
+* **4\10\2021**
+![Full Data Table Error](https://github.com/petermr/crops/blob/main/assets/Full_Data_table_error(Camellia).png)
 ***
 
 * 16/9/2021
@@ -74,7 +78,7 @@ __* Managed by Anam Anjum
 ***
 * 19\09\2021
 
-* ### **Scilitanalysis Script**
+* ### **MetaData Analysis Script**
 * First of all install `Code Editor` which redefined and optimized for building and debugging modern web and cloud applications.
 * I downloaded [Code Editor](https://code.visualstudio.com/)
 * After `Installation` of `code editor`
