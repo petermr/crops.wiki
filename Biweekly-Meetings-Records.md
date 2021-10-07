@@ -254,3 +254,26 @@ Not in order:
 
 ### Welcoming of NIPGR interns
 - Project discussion for each of the NIPGR interns with @PMR and @Gita
+
+## 20211004
+**Biweekly Meeting: Monday (0900 BST = 0800 UTC = 1330 IST)**
+
+#### Attendees
+- PMR
+- Sagar
+- Ayush
+- Shweata
+- Ankit (NIPGR)
+- Anuv (NIPGR)
+- Utkarsha (NIPGR)
+- Anam (KARYA)
+- Anjali (KARYA)
+- Prachi (KARYA)
+- Rageshwari (KARYA)
+
+#### Minutes of meeting
+KARYA-enzyme wikidata id collection, scoping for additional crops, creating gene id diction, Cleaning dictionaries
+NIPGR Interns- 
+Utkarsha- Searching project
+Ankit-Natural Language processing techniques on current papers, Find commonest words: use NLTK English lang stopwords
+Pyami xml dictionary creation and testing
