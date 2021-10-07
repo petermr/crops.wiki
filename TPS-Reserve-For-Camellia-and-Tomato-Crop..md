@@ -135,7 +135,7 @@ ERROR: Command errored out with exit status 1: 'C:\Users\Kash\AppData\Local\Prog
 * It will show the Result showing: `Final query is terpene synthase volatile Solanum lycopersicum AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))`
 * Total hits found out to be 129.
 * It will create a folder "TomatoTPS" containing papers.
-* After scoping through `TomatoTPS` pygepapers and searching on `Google Search` for _Solanum lycopersicum_.
+* After scoping through `TomatoTPS` pygepapers and searching on `Google Search` for _Solanum lycopersicum_ Terpene Synthase.
 * This [S.lycopersicum_Tps](https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/S.%20lycopersicum%20TPS%20(1).xlsx) file is obtained.
 
 
