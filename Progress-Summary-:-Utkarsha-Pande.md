@@ -160,16 +160,18 @@ Date - 26/09/2021
 
 ## Project Ideas 
 1. Identifying the most common terpene synthase from each of the 5 crops(in the beginning, may require more crops) and then predicting the terpene synthase activity using machine learning algorithms.
-* identifying the most common TPS enzymes that are specific for each crop species.
-    * Making a common **pyami** dictionary containing the most common TPS enzymes from each crop species. The dictionary would contain the synonyms, typical enzymatic reactions, structure, classification, amino acid sequence in each crop, and other useful details.
-* developing machine learning algorithms for predicting the chemical structures produced by a specific class of plant terpene synthases (monoterpenes, sesquiterpenes etc)
-* If a novel terpene synthase is provided then what can be the expected chemical structure of the product. Prediction using machine learning algorithms using the common dictionary.
+* Making a common pyami dictionary containing the most common TPS enzymes from each crop species. The dictionary would contain the synonyms, typical enzymatic reactions, structure, classification, amino acid sequence in each crop, and other useful details.
+* developing machine learning algorithms for predicting the chemical sequence produced by a specific class of plant terpene synthases (monoterpenes, sesquiterpenes etc)
+* If a novel terpene synthase is provided then what can be the expected chemical sequence of the product. Prediction using machine learning algorithms using the common dictionary.
 * prediction of enzyme activity from its amino acid sequence.
     * If an amino acid sequence is provided, then it can predict if that sequence will produce any terpene synthase and what will be its enzymatic activity.
 
 
 **Objectives for project** - 
-* Pyami dictionary of TPS enzymes (chemical structures, classification, synonyms, enzymatic reactions)
-* Model plant dictionaries (Arabidopsis, Tomato - TPS name, Geneid, amino acid sequence, Chemical structure)
+* Collecting data
+* Pyami dictionary of TPS enzymes (sequence, classification, synonyms, enzymatic reactions)
+* Model plant dictionaries (Arabidopsis, Tomato - TPS name, Geneid, amino acid sequence)
 * developing machine learning algorithms for predicting the chemical structures produced by a specific class of plant terpene synthases in other crops using the model plant dictionaries.
     
+2. Phylogenetic trees using chemical phenotype (chemical products of TPS enzymes)
+* Collecting data of around 20 species 
