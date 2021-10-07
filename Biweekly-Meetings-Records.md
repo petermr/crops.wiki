@@ -272,8 +272,8 @@ Not in order:
 - Rageshwari (KARYA)
 
 #### Minutes of meeting
-KARYA-enzyme wikidata id collection, scoping for additional crops, creating gene id diction, Cleaning dictionaries
-NIPGR Interns- 
-Utkarsha- Searching project
-Ankit-Natural Language processing techniques on current papers, Find commonest words: use NLTK English lang stopwords
-Pyami xml dictionary creation and testing
+* KARYA-enzyme wikidata id collection, scoping for additional crops, creating gene id diction, Cleaning dictionaries
+* NIPGR Interns- 
+* Utkarsha- Searching project
+* Ankit-Natural Language processing techniques on current papers, Find commonest words: use NLTK English lang stopwords
+* Pyami xml dictionary creation and testing
