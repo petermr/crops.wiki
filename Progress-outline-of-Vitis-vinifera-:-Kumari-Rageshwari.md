@@ -96,7 +96,7 @@ Exemplified on this page - [crop5 - petermr](https://github.com/petermr/CEVOpen/
 
 ## Uploaded the dictionary files and the csv files in crop repository and updated the wiki page. -(25-09-2021)
 
-## Dictionary editing and reupload on crops repository - ( C:\Users\welcome\gene\eo_Gene.xml ). - (06-10-2021)
+## Dictionary editing and reupload on crops repository [eo_Gene.xml](C:\Users\welcome\gene\eo_Gene.xml) - (06-10-2021)
 ## Testing the dictionary - `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
    Error occured - `java.lang.NullPointerException`
    Go to: `cd ami3`
@@ -107,7 +107,7 @@ Now re run the command - `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
 
 ## Successfully tested the dictionary. - (07-10-2021)
 
-## Obtained full data table - [full.dataTables.html](C:\Users\welcome\TPSvolatile\full.dataTables.html)
+## Obtained full data table, [full.dataTables.html](C:\Users\welcome\TPSvolatile\full.dataTables.html) 
    - but unable to get term count. - (08-10-2021)
 
 
