@@ -48,7 +48,7 @@ Instructions in detail onto this page - [crop5 - petermr](https://github.com/pet
 
  (-06/09/21)
 
-4.Completed and refined the .xml sheet and saved it in .txt format. (- 12/09/21)  
+4.Completed and refined the [.xml sheet](https://github.com/petermr/crops/blob/main/Vitis%20vinifera/Vitis%20TPS.xlsx) and saved it in .txt format. (- 12/09/21)  
 
 
 ## *DICTIONARY CREATION*
@@ -63,7 +63,7 @@ Exemplified on this page - [crop5 - petermr](https://github.com/petermr/CEVOpen/
            
            `pygetpapers -q "terpene synthase TPS plant volatile" -o TPSvolatile -x -p -k <number of papers>`
 
-## 2.Created dictionary – (15/09/21)
+## 2.Created [eo_VVinifera](https://github.com/petermr/crops/blob/main/Vitis%20vinifera/eo_VVinifera.xml) – (15/09/21)
 
 ## 3.Now did sections by running the command –
            
@@ -92,12 +92,12 @@ Exemplified on this page - [crop5 - petermr](https://github.com/petermr/CEVOpen/
     - `python -m pip install websockets` - to solve the import error problem but it did not work. 
     Python version upgraded to 3.6.7 -(24-09-2021)
 
-## Generated the csv file for result section on Vitis vinifera. -(24-09-2021)
+## Generated the [csv file](https://github.com/petermr/crops/blob/main/Vitis%20vinifera/vitis_result_metadata_script.csv) for result section on Vitis vinifera. -(24-09-2021)
 
 ## Uploaded the dictionary files and the csv files in crop repository and updated the wiki page. -(25-09-2021)
 
 ## Dictionary editing and reupload on crops repository - (06-10-2021)
-   [eo_Gene.xml](C:\Users\welcome\gene\eo_Gene.xml)
+   [eo_VVinifera](https://github.com/petermr/crops/blob/main/Vitis%20vinifera/eo_VVinifera.xml)
 
 ### Testing the dictionary - `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
    Error occured - `java.lang.NullPointerException`
@@ -110,7 +110,7 @@ Now re run the command - `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
 ### Successfully tested the dictionary. - (07-10-2021)
 
 ### Obtained full data table but unable to get term count. - (08-10-2021)
-    [full.dataTables.html](C:\Users\welcome\TPSvolatile\full.dataTables.html) 
+    [full.dataTables.html](file:///E:/TPSvolatile/TPSvolatile/full.dataTables.html) 
 
 
 
