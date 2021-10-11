@@ -175,3 +175,16 @@ Date - 26/09/2021
     
 2. Phylogenetic trees using chemical phenotype (chemical products of TPS enzymes)
 * Collecting data of around 20 species 
+
+
+3. Genotype - phenotype studies after TPS emission.
+Integrating and interpreting -omics data from various TPS literature to find the Genotypic variation in combination with environmental variation to study the molecular phenotypes:
+* Decision support in experimentation, breeding programs, etc. (explainable AI/ML, causal inference, active learning);
+* Collecting and integrating prior (biological) knowledge (NLP, knowledge engineering);
+* Exploiting unlabeled data for prediction (embeddings, self-training, semi-supervised);
+* Enhancing understanding of underlying mechanisms (interpretable/explainable AI/ML);
+* Break down and/or aggregate complex traits into more easily interpretable/measurable components;
+* Translating models between model organisms and relevant other (crop) species (transfer learning);
+* Bridging the gap between traditional statistical approaches and advances in AI/ML;
+* Connecting bottom-up (“systems biology”) / mechanistic (“crop modeling”) models and AI/ML;
+* ML methods for incorporating and predicting genotype-by-environment interactions.
