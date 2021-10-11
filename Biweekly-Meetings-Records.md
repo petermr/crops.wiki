@@ -255,8 +255,8 @@ Not in order:
 ### Welcoming of NIPGR interns
 - Project discussion for each of the NIPGR interns with @PMR and @Gita
 
-## 20211004
-**Biweekly Meeting: Monday (0900 BST = 0800 UTC = 1330 IST)**
+## 20211007
+**Biweekly Meeting: Thursday (0900 BST = 0800 UTC = 1330 IST)**
 
 #### Attendees
 - PMR
@@ -277,3 +277,63 @@ Not in order:
 * Utkarsha- Searching project
 * Ankit-Natural Language processing techniques on current papers, Find commonest words: use NLTK English lang stopwords
 * Pyami xml dictionary creation and testing
+
+***
+
+## 20211011
+**Biweekly Meeting: Monday (0900 BST = 0800 UTC = 1330 IST)**
+
+@GY will not be present
+
+#### Agenda:
+- management
+  - attendance problems
+  - standups and any general problems
+- TDD dictionary checker. @Peter Murray-Rust to demo. I have used unit tests to write a dictionary creator/validator pyami/AMIDict . It is NOT complete. This session may include some simple coding.
+  - Test-Driven-Development overview and relevance for:
+     - code
+     - dictionary creating/editing
+     - dictionary validation
+     - corpus validation
+- TPS dictionaries @Sagar Jadhav to review
+  - @Anam Anjum
+  - @Anjali Shekhawat
+  - @Prachi Singh
+  - @Rageshwari Singh
+- non-plant dictionaries @Sagar Jadhav to review
+  - enzyme names
+  - plant prefixes
+- pygetpapers @Ayush Garg overview of plugins and issues (not coding details). Preparation for JOSS (I spoke to a reviewer yesterday at dinner).
+- docanalysis@Shweata Hegde @Ankit Lade
+  - generation of terms.
+- Outreach Asia-Pacific talk by @Peter Murray-Rust. I will highlight this project! I may want video clips
+
+#### Attendees
+- PMR
+- Sagar
+- Ayush
+- Shweata
+- Anuv (NIPGR)
+- Ankit (NIPGR)
+- Utkarsha (NIPGR)
+- Anam (KARYA)
+- Anjali (KARYA)
+- Prachi (KARYA)
+- Rageshwari (KARYA)
+
+### `pygetpapers`
+- PMR and Ayush discussed about the problems with EUPMC query responses. 
+- JOSS manuscripts updates
+
+### TDD
+- PMR continued TDD for  testing dictionary
+
+### Dictionaries 
+- Testing of dictionaries created by KARYA interns using the tests developed by PMR
+
+### Update
+- NIPGR interns shared their project updates
+
+### `ami3`
+- Patch applied that was causing the software to crash when creating a datatable
+
