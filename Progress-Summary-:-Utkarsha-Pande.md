@@ -154,7 +154,7 @@ Date- 17-09/2021 - 25/09/2021
 Problems faced :
 * ImportError cannot import name Deque - so tried solving it using `pip install websockets` but `Deque` is not available for python versions 3.6.0 and below.
 * Updated python version to 3.6.7 in Ragheshwari's system.
-* Re-ran metadata analysis script for Vitis and generated CSV file with TPS names in 'result' section.
+* Re-ran metadata analysis script for Vitis and generated CSV file with TPS names in 'result' section - <small><i><a href ='https://github.com/petermr/crops/blob/main/Vitis%20vinifera/vitis_result_metadata_script.csv'> Vitis metadata script CSV file </a></i></small>
 
 Date - 26/09/2021
 
