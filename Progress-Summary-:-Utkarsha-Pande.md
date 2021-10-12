@@ -9,6 +9,8 @@ Maintained by : Utkarsha Pande
     + [Installing `ami3`](#installing--ami3-)
     + [Usage of `ami3`](#usage-of--ami3-)
   * [Running Metadata analysis script developed by Shweata Hegde](#running-metadata-analysis-script-developed-by-shweata-hegde)
+  * [Validation Software](#Validation-Software)
+  * [Testing Dictionaries](#Testing-Dicitionaries)
   * [Project Ideas](#project-ideas-)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
@@ -155,6 +157,47 @@ Problems faced :
 * ImportError cannot import name Deque - so tried solving it using `pip install websockets` but `Deque` is not available for python versions 3.6.0 and below.
 * Updated python version to 3.6.7 in Ragheshwari's system.
 * Re-ran metadata analysis script for Vitis and generated CSV file with TPS names in 'result' section - <small><i><a href ='https://github.com/petermr/crops/blob/main/Vitis%20vinifera/vitis_result_metadata_script.csv'> Vitis metadata script CSV file </a></i></small>
+
+Date - 12/10/2021
+## Validation Software
+
+Pyami code for developing dictionary SOFTWARE `test_pyamidict_tdd.py`
+1. Clone pyami repo using `git clone https://github.com/petermr/pyami.git`
+2. Set path `open -e .bash_profile`. It opens the text editor and then paste the below path. Save and close the text editor.
+
+```
+export P2_HOME=/Users/sagar/pyami
+export PATH=$PATH:$P2_HOME/py4ami
+```
+3. Re-open terminal go to test folder in pyami by `cd utkarsha/pyami/test`.
+4. Install pytest by `pip install pytest`.
+5. Run `pytest test_pyamidict_tdd.py` in the test folder.
+6. If it shows `ImportError: cannot import name 'AMIDict' from 'py4ami.dict_lib'`, then open the `test_pyamidict_tdd.py` code in any code editor and add `..` at lines 14 and 15 before 'py4ami'. So the lines 14 and 15 should be :
+```
+from ..py4ami.xml_lib import XmlLib
+from ..py4ami.dict_lib import AMIDict, AMIDictError, Synonym, Entry
+```
+7. Run `pytest test_pyamidict_tdd.py` in the test folder. Ran 58 tests passed.
+
+Date - 12/10/2021
+
+## Testing Dictionaries
+Pyami code for testing dictionaries `pyami/test/test_cevopen_tps_dictionaries.py`.
+
+1. Go to test folder in pyami by `cd utkarsha/pyami/test`.
+2. Install pytest by `pip install pytest` if not installed.
+3. open the `pyami/test/test_cevopen_tps_dictionaries.py` code in any code editor and add `..` at line 1 before 'py4ami'. So the line 1 should be : 
+```
+from ..py4ami.dict_lib import AMIDict
+```
+4. Run `pytest test_cevopen_tps_dictionaries.py` in the test folder. Ran 4 test_dictionaries, 3 passed 1 failed.
+```
+pyami.py4ami.dict_lib.AMIDictError: Failed to read URL: https://raw.githubusercontent.com/petermr/crops/main/Vitis%20vinifera/eo_Gene.xml; reason = Not Found
+
+../py4ami/dict_lib.py:496: AMIDictError
+FAILED test_cevopen_tps_dictionaries.py::test_vitis_is_valid - pyami.py4ami.dict_lib.AMIDictError: Failed to read URL: https://raw.githubusercontent.com/petermr/crops/main/Vitis%20vinifera/eo_Gene.xml;...
+```
+
 
 Date - 26/09/2021
 
