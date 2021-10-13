@@ -55,7 +55,7 @@
    * This dictionary creation contain 80 TPS.
    * After the creation of XLSX worksheet with all the TPS from the papers(pygetpapers) and Google scoping.
 * **12\10\2021**
-   * Convert the `XLSX Worksheet`([Camellia_TPS](https://github.com/petermr/crops/blob/main/Camellia/Camellia_TPS.xlsx)) into `.TXT`([Camellia_Tps](https://github.com/petermr/crops/blob/main/Camellia/Camellia_Tps.txt)), rename it as `gene.txt` or replace the file name with `gene.txt` in command. locate the file into user directory.
+   * Convert the `XLSX Worksheet`([Camellia_TPS](https://github.com/petermr/crops/blob/main/Camellia/Camellia_Tps.xlsx)) into `.TXT`([Camellia_Tps](https://github.com/petermr/crops/blob/main/Camellia/Camellia_Tps.txt)), rename it as `gene.txt` or replace the file name with `gene.txt` in command. locate the file into user directory.
    * For Dictionary Creation use the command `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
    * It will create a Dictionary in the user directory named [eo_Gene](https://github.com/petermr/crops/blob/main/Camellia/eo_Gene.xml).
    * Use this link for [dictionary Creation](https://github.com/petermr/CEVOpen/wiki/crop5)
