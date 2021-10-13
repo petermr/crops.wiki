@@ -40,6 +40,22 @@ Installed ami3, python3.9 and maven - 02/09/2021
 
 1. I found 70 TPS after removing duplicates. 08/09/21
 
+- While creating the dictionary we have to follow some rules like:
+
+:- remove leading and trailing whitespace in attribute values:
+
+<entry term=" abc " ...
+should be edited to
+<entry term="abc"
+
+:- remove whitespace in some hyphenated values:
+<entry term="beta- ocimene"
+should be:
+<entry term="beta-ocimene"
+
+
+
+
 - I used following commands to create an dictionary
 
 `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
@@ -90,6 +106,32 @@ Navigate to your ami3 directory: `cd ami3`
 
 ****DIFFICULTIES****
 1. Not able to get term count for the dictionary terms but only for the word frequencies.
+
+# For creating pyami dictionary 
+
+**The pyamidict software will check up for these things but it’s a good idea to clean up this.**
+
+1.remove any duplicate `<entry>'s`
+`<entry term="beta-ocimene">`
+`</entry>`
+
+`<entry term="beta-ocimene">`
+`</entry>`
+ 
+should condense to:
+`<entry term="beta-ocimene">`
+`</entry> `
+
+
+but make sure you don't lose other info like synonyms.
+
+
+# Testing pyami dictionary 
+
+1. Firstly run the command `pip install py4ami`
+
+It shows an error as it shown below:-
+
 
 
 
