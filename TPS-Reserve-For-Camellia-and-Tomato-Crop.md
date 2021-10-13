@@ -54,6 +54,7 @@
 * ## Dictionary Creation:
    * This dictionary creation contain 80 TPS.
    * After the creation of XLSX worksheet with all the TPS from the papers(pygetpapers) and Google scoping.
+* **12\10\2021**
    * Convert the `XLSX Worksheet`([Camellia_TPS](https://github.com/petermr/crops/blob/main/Camellia/Camellia_TPS.xlsx)) into `.TXT`([Camellia_Tps](https://github.com/petermr/crops/blob/main/Camellia/Camellia_Tps.txt)), rename it as `gene.txt` or replace the file name with `gene.txt` in command. locate the file into user directory.
    * For Dictionary Creation use the command `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
    * It will create a Dictionary in the user directory named [eo_Gene](https://github.com/petermr/crops/blob/main/Camellia/eo_Gene.xml).
@@ -139,6 +140,15 @@ ERROR: Command errored out with exit status 1: 'C:\Users\Kash\AppData\Local\Prog
 * **7\10\2021**
 * After scoping through `TomatoTPS` pygepapers and searching on `Google Search` for _Solanum lycopersicum_ Terpene Synthase.
 * This [S.lycopersicum_Tps](https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/S.%20lycopersicum%20TPS%20(1).xlsx) file is obtained.
+
+***
+
+* **13\10\2021**
+* ## Py4ami Installation
+* [Git Clone](https://github.com/petermr/pyami)
+* `pip install py4ami`
+* Warning: you are using pip version 21.2.4; however version 21.3 is avalaible
+you should consider upgrading via the `C:\Program Files\python 3.9\python.exe pip install --upgrade pip` command.
 
 
 
