@@ -220,7 +220,7 @@ Date - 26/09/2021
 * Collecting data of around 20 species 
 
 
-3. Gene - phenotype relationship studies after TPS emission.
+3. Gene - phenotype relationship studies of TPS genes in stress conditions.
 Gene extraction (word extraction using NLP) and phenotype extraction (sentence extraction using NLP).
 
 * Collecting and integrating prior (biological) knowledge (NLP, knowledge engineering) - can be used to find gene-phenotype relations;
