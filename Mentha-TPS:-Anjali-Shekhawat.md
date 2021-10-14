@@ -32,6 +32,7 @@ TO overcome this error I followed the following commands in command prompt
 Now run the dictionary testing command `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
 one can edit the name as per their corpus and dictionary.
 * Successfully tested the dictionary without error
+![screenshot](https://github.com/petermr/crops/blob/0cfeb38fecc1b423269589f61c6bbdf8bc387c8e/assets/dicttest.PNG)
 
 
 ## CITRUS TPS 
