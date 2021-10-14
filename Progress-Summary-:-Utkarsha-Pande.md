@@ -220,9 +220,9 @@ Date - 26/09/2021
 * Collecting data of around 20 species 
 
 
-3. Genotype - phenotype studies after TPS emission.
-Integrating and interpreting -omics data from various TPS literature to find the Genotypic variation in combination with environmental variation to study the molecular phenotypes:
+3. Gene - phenotype relationship studies after TPS emission.
+Gene extraction (word extraction using NLP) and phenotype extraction (sentence extraction using NLP).
 
-* Collecting and integrating prior (biological) knowledge (NLP, knowledge engineering);
+* Collecting and integrating prior (biological) knowledge (NLP, knowledge engineering) - can be used to find gene-phenotype relations;
 * Exploiting unlabeled data for prediction (embeddings, self-training, semi-supervised);
 * Translating models between model organisms and relevant other (crop) species (transfer learning);
