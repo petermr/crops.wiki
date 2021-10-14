@@ -43,7 +43,7 @@ opted following steps for this
 *I got an error while doing this that is as follows 
 ![pyami](https://github.com/petermr/crops/blob/4c31aa9f0e1f64da24b346a578b0475e37e85749/assets/sspy.PNG)
 After this I thought this is happening because of lower version of python so I ran the command in yellow that is `c:\program files\python38-32\python.exe-m pip install --upgrade pip`
-Again I Got error that is 
+Again I Got error that is ![pyami2](https://github.com/petermr/crops/blob/4c31aa9f0e1f64da24b346a578b0475e37e85749/assets/c2.PNG)
 ## CITRUS TPS 
 Downloaded pygetpapers for citrus using the same command as of mentha, just edit the mentha with citrus.
 
