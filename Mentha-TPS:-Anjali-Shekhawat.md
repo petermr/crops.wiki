@@ -37,6 +37,9 @@ one can edit the name as per their corpus and dictionary.
 ## FULL DATA TABLE FOR MENTHA TPS
 ![FULL Data table](https://github.com/petermr/crops/blob/9c34f8ce58ee7e9ed724ec2fb3552a0df78da49f/assets/full%20data%20table.PNG)
 Not getting the fourth column with term count in my full data table.
+# resolved this issue by changing the path of the dictionary which was earlier in some other folder named 'gene' then brought back it to the folder where mentha TPS volatile corpus was present.
+# then again given the command `ami -p "menthaTPS" search --dictionary eo_menthaTPS.xml`, and successfully got the full data table which is as follows with four columns.
+
 ## TESTING PYAMI DICTIONARY
 opted following steps for this 
 1. First of all run this command `pip install py4ami` in visual code editor
