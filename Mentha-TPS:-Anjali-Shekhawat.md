@@ -37,6 +37,11 @@ one can edit the name as per their corpus and dictionary.
 ## FULL DATA TABLE FOR MENTHA TPS
 ![FULL Data table](https://github.com/petermr/crops/blob/9c34f8ce58ee7e9ed724ec2fb3552a0df78da49f/assets/full%20data%20table.PNG)
 Not getting the fourth column with term count in my full data table.
+## TESTING PYAMI DICTIONARY
+opted following steps for this 
+1. First of all run this command `pip install py4ami` in visual code editor
+*I got an error while doing this that is as follows 
+
 ## CITRUS TPS 
 Downloaded pygetpapers for citrus using the same command as of mentha, just edit the mentha with citrus.
 
