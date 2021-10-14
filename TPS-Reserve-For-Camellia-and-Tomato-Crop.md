@@ -149,6 +149,10 @@ ERROR: Command errored out with exit status 1: 'C:\Users\Kash\AppData\Local\Prog
 * `pip install py4ami`
 * Warning: you are using pip version 21.2.4; however version 21.3 is avalaible
 you should consider upgrading via the `C:\Program Files\python 3.9\python.exe pip install --upgrade pip` command.
+* Upgraded pip using `pip install --upgrade pip` 
+* ![pip upgrade](https://github.com/petermr/crops/blob/main/assets/pip_upgrade.jpg)
+* command `pip install py4ami`
+* [py4ami installation Error ](https://github.com/petermr/crops/issues/4)
 
 
 
