@@ -105,7 +105,18 @@ Navigate to your ami3 directory: `cd ami3`
 ![OTHER](https://github.com/petermr/crops/blob/main/assets/Screenshot%20(96).png)
 
 ****DIFFICULTIES****
-1. Not able to get term count for the dictionary terms but only for the word frequencies.
+- Not able to get term count for the dictionary terms but only for the word frequencies.
+
+- So we have to go through with the steps as I given below:-
+
+1. Check the title of your dictionary internally as per externally also.
+2. Then change the path for your dictionary just put it in your corpus.
+3. Then run the command `ami -p "TPSvolatile" search --dictionary eo_Gene.xml``
+(Change the corpus name and dictionary name as per your dictionary name is given)
+
+Here are the result of getting full data table as I shown below:-
+
+![Full data table ](https://github.com/petermr/crops/blob/main/assets/zea%20tps%20full%20DT.PNG)
 
 # For creating pyami dictionary 
 
@@ -128,9 +139,21 @@ but make sure you don't lose other info like synonyms.
 
 # Testing pyami dictionary 
 
-1. Firstly run the command `pip install py4ami`
+1. You have to git clone [Pyami ](https://github.com/petermr/pyami) 
 
-It shows an error as it shown below:-
+2. Pyami code for testing dictionaries 
+
+(pyami/test/test_cevopen_tps_dictionaries.py.)
+
+3. Run `cd /Users/ggs1/pyami/test` open the `test_pyamidict_tdd.py` code in any code editor (install vscode and open this .py file) and add .. at lines 14 and 15 before 'py4ami'. So the lines 14 and 15 should be :
+``from ..py4ami.xml_lib import XmlLib``
+``from ..py4ami.dict_lib import AMIDict, AMIDictError, Synonym, Entry``
+Run `cd /Users/gggs1/pyami/test` `pytest test_pyamidict_tdd.py` in the test folder. Ran 58 tests passed.
+
+4. Open the `pyami/test/test_cevopen_tps_dictionaries.py` code in any code editor and add .. at line 1 before 'py4ami'. So the line 1 should be :
+``from ..py4ami.dict_lib import AMIDict``
+5. Run ``pytest test_cevopen_tps_dictionaries.py`` in the test folder. Ran 4 test_dictionaries, 3 passed 1 failed.
+
 
 
 
