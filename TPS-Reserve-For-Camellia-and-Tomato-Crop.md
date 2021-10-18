@@ -140,7 +140,8 @@ ERROR: Command errored out with exit status 1: 'C:\Users\Kash\AppData\Local\Prog
 * **7\10\2021**
 * After scoping through `TomatoTPS` pygepapers and searching on `Google Search` for _Solanum lycopersicum_ Terpene Synthase.
 * This [S.lycopersicum_Tps](https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/S.%20lycopersicum%20TPS%20(1).xlsx) file is obtained.
-
+* **18\10\2021**
+* Created [eo_SolycGene](https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/eo_SolycGene.xml) Dictionary.
 ***
 
 * **13\10\2021**
