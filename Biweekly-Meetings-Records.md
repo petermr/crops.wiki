@@ -337,3 +337,69 @@ Not in order:
 ### `ami3`
 - Patch applied that was causing the software to crash when creating a datatable
 
+## 20211018
+**Biweekly Meeting: Monday (0900 BST = 0800 UTC = 1330 IST)**
+
+#### Agenda:
+- management
+  - attendance problems
+  - standups and any general problems
+  - KARYA reporting
+- TDD dictionary tool pyamidict. @Peter Murray-Rust to demo. This can now add wikidataIDs and descriptions.
+  - Test-Driven-Development overview and relevance for:
+    - code
+    - dictionary creating/editing
+    - dictionary validation
+    - corpus validation
+- TPS dictionaries @Sagar Jadhav to review. Also maybe add Wikidata
+  - @Anam Anjum
+  - @Anjali Shekhawat
+  - @Prachi Singh
+  - @Rageshwari Singh
+- non-plant dictionaries @Sagar Jadhav to review ; also Wikidata?
+  - enzyme names
+  - plant prefixes
+- pygetpapers @Ayush Garg 
+- docanalysis@Shweata Hegde @Ankit Lade
+  - generation of terms.
+  - TODO write list of terms to file, edit,  preserve metadata and read into pyami to create dict. Pyami is well positioned to accept
+- *** Outreach Asia-Pacific talk by @Peter Murray-Rust. I will highlight this project! I may want video clips
+- Outreach Climate Hackathon. @Simon Worthington and I are preparing this at FORCE-11 and will use our current toolset (pygetpapers, docanalysis, pyamidict, pyamisearch)
+- @Anuv report on images. @Anuv and I made great progress on Friday. @Peter Murray-Rust progress on images
+- @Ankit Lade report on NLP. Will need session?
+- @Utkarsha Pande @Sagar Jadhav terpene projects. Integration of dictionaries
+- WikidataCon
+
+#### Attendees
+- PMR
+- Gita
+- Sagar
+- Ayush
+- Shweata
+- Anuv (NIPGR)
+- Ankit (NIPGR)
+- Utkarsha (NIPGR)
+- Anam (KARYA)
+- Anjali (KARYA)
+- Prachi (KARYA)
+- Rageshwari (KARYA)
+
+### Outreach
+- WikidataCon
+  - Decided the format and proposal for WikidataCon presentation. 
+  - Mini-presentations by @Anam, @Anjali, @Prachi, @Rageshwari on their dictionary. 
+- Presentation in China
+  - Presentation by @Ayush on `pygetpapers`
+  - Presentation by @Shweata on `docanalysis` 
+- Presentation planning added to #outreach on Slack
+
+### Crop Dictionaries
+- Review of the crop tps dictionary for each Karya intern
+- Solving issues related to tps dictionaries 
+
+### NIPGR projects
+- @Utkarsha to work on her project with @Sagar
+- @Ankit put forward project proposal
+
+### `pyamniimage`
+- Update on past week's development by @PMR and @Anuv
