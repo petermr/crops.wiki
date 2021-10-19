@@ -2,20 +2,22 @@
 
 
 ## Abstract
-At CEVOpen, we've onboarded young researchers from India as a part of the KARYA program. They are involved in mining phytochemistry literature by creating ontologies with Wikidata IDs and annotating the literature using those ontologies using CEVOpen tools. <_need to talk about how we link back to Wikipedia/Wikidata_> 
+At India's National Institute for Plant Genome Research we are developing Wikidata as a central tool to mine the plant chemistry literature. As part of our regular student intern program, especially during the pandemic, students from all over India join us in short internships to do research in a collaborative Open Notebook-based project (CEVOpen). We create mini-ontologies from Wikidata as search and annotation tools, which then link back to Wikimedia resources. 
 
  Coming from a non-technical background, the interns:
 - have learnt how to use Wikidata
 - are creating dictionaries from scoping the literature
-- are using Text Data-Mining (TDM) tools to make preliminary inferences. 
+- are using Text Data-Mining (TDM) tools to make multidisciplinary inferences. 
 
-In this short presentation, you will hear each of them speak about various aspects of dictionary creation and TDM, challenges, learnings, their experience and potentially demo some CEVOpen tools. 
+In this short presentation, you will hear each of them speak about various aspects of dictionary creation and TDM, challenges, learnings, their experience and demo some CEVOpen tools. 
 
 The audience would: 
-- get a glimpse into how remote and open communal projects function and contribute to science
-- understand the role of Wikidata in helping us make sense of the scientific literature
-- realize how such short modular research projects involving open tools in Python and Java and databases like Wikidata can help young researchers foray into learning essential technical skills like coding
-- <_mention multilingualism aspect?_>
+- get a glimpse into how remote and open communal student projects function and contribute to science
+- understand the role of Wikidata as a learning object in helping us make sense of the scientific literature
+- see how students carry out research with mentorship from established scientists 
+- learn to help each other
+
+Because Wikidata supports many languages we have developed our code to support discovery and annotation in non-English languages.
 
 ## Presenters Bio
 
