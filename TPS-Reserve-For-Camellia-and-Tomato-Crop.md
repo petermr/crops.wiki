@@ -12,6 +12,16 @@
     *   System Type:     64-bit Operating System, x64-based processor
 
 ***
+
+* **16/9/2021**
+* Make a `wikipage` (Make sure you have a Github Account log in).
+* After receiving the Github repositories invitation for the specific repository
+* Go to `wiki`
+* Create `New Page` option will be seen.
+* Click on that and get started with your content.[Markdown Guide](https://guides.github.com/features/mastering-markdown/)
+
+***
+
 * **31/8/2021**
 
 * ### **INSTALLATIONS**
@@ -49,19 +59,22 @@
    * [Python and Pygetpapers Installation](https://github.com/petermr/pygetpapers)
    * Download the Pygetpapers which contains Camellia TPS by running this Command on Command Prompt-    `pygetpapers -q "terpene synthase volatile Camellia AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o CamelliaTPS -x -p -s`
 
+***
 
 * **9/9/2021**
 * ## Dictionary Creation:
    * This dictionary creation contain 80 TPS.
    * After the creation of XLSX worksheet with all the TPS from the papers(pygetpapers) and Google scoping.
 * **12\10\2021**
-   * Convert the `XLSX Worksheet`([Camellia_TPS](https://github.com/petermr/crops/blob/main/Camellia/Camellia_Tps.xlsx)) into `.TXT`([Camellia_Tps](https://github.com/petermr/crops/blob/main/Camellia/Camellia_Tps.txt)), rename it as `gene.txt` or replace the file name with `gene.txt` in command. locate the file into user directory.
+   * Convert the `XLSX Worksheet`([Camellia_TPS](https://github.com/petermr/crops/blob/main/Camellia/Camellia_Tps.xlsx)) into `.TXT`([Camellia_Tps](https://github.com/petermr/crops/blob/main/Camellia/Camellia_Tps.txt)), rename it as `gene.txt` or replace the name of the file with `gene.txt` in command line. locate the file into user directory.
    * For Dictionary Creation use the command `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
-   * It will create a Dictionary in the user directory named 
+   * It will create a Dictionary in the user directory named `eo_Gene`.
 * [eo_CAMSITps](https://github.com/petermr/crops/blob/main/Camellia/eo_CAMSITps.xml) 
 * [eo_SolycGene](https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/eo_SolycGene.xml)
 * [eo_Enzyme](https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/eo_Enzyme.xml)
-   * Use this link for [dictionary Creation](https://github.com/petermr/CEVOpen/wiki/crop5)
+   * Use this link to understand more about [dictionary Creation](https://github.com/petermr/CEVOpen/wiki/crop5)
+
+***
 
 * ## Testing Dictionary:
    * An error appeared while testing the dictionary `java.lang.NullPointerException`. Which is resolved using following codes:
@@ -69,20 +82,19 @@
       1. Navigate to your ami3 directory: `cd ami3`
       2. Copy latest changes: `git pull` 
       3. Rebuild ami3: `mvn clean install -Dmaven.test.skip=true`
+      * Simply run above commands in Command prompt.
    * full data table is formed in the directory.(.HTML)
    *Full data table is not well defined.
 * **4\10\2021**
 ![Full Data Table Error](https://github.com/petermr/crops/blob/main/assets/Full_Data_table_error(Camellia).png)
-***
-
-* **16/9/2021**
-* Make a `wikipage` (Make sure you have a Github Account log in).
-* After receiving the Github repositories invitation for the specific repository
-* Go to `wiki`
-* Create `New Page` option will be seen.
-* Click on that and get started with your content.[Markdown Guide](https://guides.github.com/features/mastering-markdown/)
+* **19\10\2021**
+* Full Data Table Correction:
+    1. Edited the Command for Testing Dictionary `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
+    2. Used this Command Instead `ami -p "CamelliaTPS" search --dictionary eo_CAMSITps.xml` where `CamelliaTPS` is corpus folder name and `eo_CAMSITps`is Dictionary name.
+* ![Correct FULL DATA TABLE ](https://github.com/petermr/crops/blob/main/assets/Full%20data%20table.png)
 
 ***
+
 * **19\09\2021**
 
 * ### **MetaData Analysis Script**
