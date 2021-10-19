@@ -1,4 +1,4 @@
-## Title - yet to be decided
+## Title - Wikidata supporting Open Student research projects in plant chemistry
 
 
 ## Abstract
