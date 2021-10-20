@@ -88,7 +88,7 @@
 * **4\10\2021**
 ![Full Data Table Error](https://github.com/petermr/crops/blob/main/assets/Full_Data_table_error(Camellia).png)
 * **19\10\2021**
-* Full Data Table Correction:
+*  ## **Full Data Table Correction:**
     1. Edited the Command for Testing Dictionary `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
     2. Used this Command Instead `ami -p "CamelliaTPS" search --dictionary eo_CAMSITps.xml` where `CamelliaTPS` is corpus folder name and `eo_CAMSITps`is Dictionary name.
     3. Make sure your testing Dictionary should be in the user directory(i.e C:\Windows\System32) and a copy of Dictionary into Corpus folder(i.e CamelliaTPS)
