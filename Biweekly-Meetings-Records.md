@@ -337,6 +337,8 @@ Not in order:
 ### `ami3`
 - Patch applied that was causing the software to crash when creating a datatable
 
+***
+
 ## 20211018
 **Biweekly Meeting: Monday (0900 BST = 0800 UTC = 1330 IST)**
 
@@ -403,3 +405,73 @@ Not in order:
 
 ### `pyamniimage`
 - Update on past week's development by @PMR and @Anuv
+
+***
+
+## 20211021
+**Biweekly Meeting: Thursday (0900 BST = 0800 UTC = 1330 IST)**
+
+> "Plants are sometimes better chemists than humans!" -PMR
+
+#### Agenda:
+- management
+  - attendance problems
+  - standups and any general problems
+  - KARYA reporting
+- WikidataCon:
+  - @Shweata Hegde has submitted a proposal and it's being reviewed. I am optimistic we'll get accepted (but I always am optimistic!). We need to create a clear simple narrative for the "why", "what", "How", of our work with each intern producing a clip taking a different aspect , in about 3 minutes , connected by @Shweata Hegde presentation
+- We should do these clips anyway even if we don't get on the programme.
+- TDD dictionary tool pyamidict. @Peter Murray-Rust to demo. This can now add wikidataIDs and descriptions.
+  - ACTION. All interns use pyamidict to validate their dictionaries and add Wikidata
+  - add EC numbers
+- TPS dictionaries @Sagar Jadhav to review. Also maybe add Wikidata
+  - @Anam Anjum
+  - @Anjali Shekhawat
+  - @Prachi Singh
+  - @Rageshwari Singh
+- non-plant dictionaries @Sagar Jadhav to review ; also Wikidata?
+  - enzyme names
+  - plant prefixes
+- pygetpapers @Ayush Garg 
+- docanalysis@Shweata Hegde @Ankit Lade
+  - generation of terms.
+  - TODO write list of terms to file, edit,  preserve metadata and read into pyami to create dict. Pyami is well positioned to accept
+  - @Ankit Lade to collate corpora flattened to text files that will be used for extracting terms and practising annotation
+- *** Outreach Asia-Pacific talk by @Peter Murray-Rust. I will highlight this project! I may want video clips . Will need clips from @Ayush Garg @Shweata Hegde @Anuv
+- Outreach Climate Hackathon. @Simon Worthington and I are preparing this at FORCE-11 and will use our current toolset (pygetpapers, docanalysis, pyamidict, pyamisearch)
+- Outreach Wikidata.
+- @Anuv report on images. @Anuv and I made great progress on Friday. @Peter Murray-Rust progress on images. Ongoing.
+- @Ankit Lade report on NLP. Will need session?
+- @Utkarsha Pande @Sagar Jadhav terpene projects. Integration of dictionaries
+
+#### Attendees
+- PMR
+- Sagar
+- Shweata
+- Anuv (NIPGR)
+- Ankit (NIPGR)
+- Utkarsha (NIPGR)
+- Anam (KARYA)
+- Anjali (KARYA)
+- Prachi (KARYA)
+- Rageshwari (KARYA)
+
+### Outreach
+- WikidataCon
+  - Review of Shweata's slides for WikidataCon
+  - Assignment of talk sections to @Anam, @Anjali, @Prachi, @Rageshwari
+  - Dry run next week - guidelines in #outreach in Slack
+
+### `py4ami`
+- Discovered a walkaround for the [py4ami installation issue](https://github.com/petermr/crops/issues/4).
+
+### Dictionaries
+- Reviewing intern tps dictionaries, spotting and fixing issues
+
+### `pyamiimages`
+- @Anuv presented the updates on analysing biosynthetic images
+- @PMR talked about refactoring graph_lib
+- @PMR demonstrated how SVG works
+
+
+
