@@ -463,7 +463,7 @@ Not in order:
   - Dry run next week - guidelines in #outreach in Slack
 
 ### `py4ami`
-- Discovered a walkaround for the [py4ami installation issue](https://github.com/petermr/crops/issues/4).
+- Discovered a workaround for the [py4ami installation issue](https://github.com/petermr/crops/issues/4).
 
 ### Dictionaries
 - Reviewing intern tps dictionaries, spotting and fixing issues
