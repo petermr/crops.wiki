@@ -112,6 +112,9 @@ Now re run the command - `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
 ### Obtained full data table but unable to get term count. - (08-10-2021)
     [full.dataTables.html](file:///E:/TPSvolatile/TPSvolatile/full.dataTables.html) 
 
+### Obtained complete data table on my system after sorting the title mismatech error. - (23-10-2021)
+
+
 
 
 
