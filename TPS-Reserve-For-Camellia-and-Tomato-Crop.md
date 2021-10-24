@@ -70,7 +70,7 @@
    * For Dictionary Creation use the command `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
    * It will create a Dictionary in the user directory named `eo_Gene`.
 * [eo_CAMSITps](https://github.com/petermr/crops/blob/main/Camellia/eo_CAMSITps.xml) 
-* [eo_SolycGene](https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/eo_SolycGene.xml)
+* [eo_tomato](https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/eo_tomato.xml)
 * [eo_Enzyme](https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/eo_Enzyme.xml)
    * Use this link to understand more about [dictionary Creation](https://github.com/petermr/CEVOpen/wiki/crop5)
 
