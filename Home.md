@@ -1,1 +1,1 @@
-### ** Welcome to the crops wiki!**
+### **Welcome to the crops wiki!**
