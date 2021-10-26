@@ -473,5 +473,33 @@ Not in order:
 - @PMR talked about refactoring graph_lib
 - @PMR demonstrated how SVG works
 
+***
 
+## 20211025
+**Biweekly Meeting: Monday (0900 BST = 0800 UTC = 1330 IST)**
 
+#### Attendees
+- PMR
+- Sagar
+- Shweata
+- Anuv (NIPGR)
+- Ankit (NIPGR)
+- Utkarsha (NIPGR)
+- Anam (KARYA)
+- Anjali (KARYA)
+- Prachi (KARYA)
+- Rageshwari (KARYA)
+
+### Outreach
+- WikidataCon
+  - Dry run of the talk
+  - Review of slides of @Shweata, @Anam, @Anjali, @Prachi and @Rageshwari
+
+### `pyamiimage`
+- @PMR updated his developments over the weekend
+
+### Dictionary
+- Review of current status of dictionaries
+
+### Analysing Captions
+- @PMR discussed with @Ankit about captions
