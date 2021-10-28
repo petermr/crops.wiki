@@ -222,9 +222,11 @@ Work done:
 4. Removed duplicates to obtain a list of the tps enzymes for camelia and tomato.
 5. Identifying common tps enzymes in both the crops `camelia_tps[camelia_tps['itemLabel'].isin(tomato_tps['itemLabel'])]`
 
-![image](https://drive.google.com/drive/u/0/folders/1HSE0a76pz2hUEVyQA2RWdm7SPA9w_Jdc)
-Caption - common tps in tomato and camelia
+<a href="https://drive.google.com/uc?export=view&id=1iLSNHfQh-fRryGAy137X1sW150fWTl8C>"><img src="https://drive.google.com/uc?export=view&id=1iLSNHfQh-fRryGAy137X1sW150fWTl8C" />  
 
-![image](https://drive.google.com/file/d/14dIV-KmTzgabLjgexnEhduATGDz7Gwy9/)
-Caption - Correlation plot for camelia and tomato tps.
+Caption - common tps in tomato and camelia"
+
+<a href="https://drive.google.com/uc?export=view&id=14dIV-KmTzgabLjgexnEhduATGDz7Gwy9>"><img src="https://drive.google.com/uc?export=view&id=14dIV-KmTzgabLjgexnEhduATGDz7Gwy9"/>
+
+Caption - Correlation plot for camelia and tomato tps
 
