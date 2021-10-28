@@ -220,9 +220,11 @@ Work done:
 2. Generated XML and csv dictionaries. <small><i><a href='https://drive.google.com/file/d/1OFqBOAHMI4diIZgtT8wf8VXqcfY-HZtL/view?usp=sharing'> camelia_wikidata.csv </a></i></small> , <small><i><a href='https://drive.google.com/file/d/1meM86mn5BbEBujYXbYWPGBvnGrzENDpG/view?usp=sharing'>tomato_wikidata.csv </a></i></small>, <small><i><a href='https://drive.google.com/file/d/19Fg1D8uQp9M9qAOJL2POBZ0UVzNzyw3-/view?usp=sharing'> camelia_sparql</a></i></small>, <small><i><a href='https://drive.google.com/file/d/15_PocXTVDT-7-yHkGIvcNWj1f8COJ_p0/view?usp=sharing'> tomato_sparql</a></i></small>
 3. Converted CSV dictionaries to pandas Dataframes. 
 4. Removed duplicates to obtain a list of the tps enzymes for camelia and tomato.
-5. Identifying common tps enzymes in both the crops `camelia_tps[camelia_tps['itemLabel'].isin(tomato_tps['itemLabel'])]`
+5. Identifying common tps enzymes in both the crops `camelia_tps[camelia_tps['itemLabel'].isin(tomato_tps['itemLabel'])]`.
+6. Plot correlation matrix between enzyme names and crop tps enzymes 
+(The attached images are generated from incomplete dictionaries)
 
-<a href="https://drive.google.com/uc?export=view&id=1iLSNHfQh-fRryGAy137X1sW150fWTl8C>"><img src="https://drive.google.com/uc?export=view&id=1iLSNHfQh-fRryGAy137X1sW150fWTl8C" />  
+<a href="https://drive.google.com/uc?export=view&id=15rI_QGFO7Pu9Of7ZNNvDa0UuE8xk0kQf>"><img src="https://drive.google.com/uc?export=view&id=15rI_QGFO7Pu9Of7ZNNvDa0UuE8xk0kQf" />  
 
 Caption - common tps in tomato and camelia"
 
