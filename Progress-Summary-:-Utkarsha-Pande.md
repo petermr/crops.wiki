@@ -199,14 +199,32 @@ FAILED test_cevopen_tps_dictionaries.py::test_vitis_is_valid - pyami.py4ami.dict
 ```
 
 
-Date - 26/09/2021
-
 ## Project Ideas 
 
-Demonstrating the working of all the intern dictionaries (including the previous interns)
+Title : Analysis of Semantic Terpene Synthase Dictionaries
+* Demonstrating the working of all the intern dictionaries (including the previous interns)
 
-1. Creating a Knowledgebase for terpene enzymes and then finding relations between enzyme and volatile compounds.
+* Integration of all the dictionaries to enzyme name dictionary to create a knowledgebase for terpene synthases.
+- Adding EC numbers to the enzyme_name dictionary and crops dictionaries (Karya interns, Sagar, me)
+- Adding wikidata id’s to all the dictionaries (Karya interns, Sagar, me)
+- Calculating co-occurrences of enzyme names in each of the crop dictionaries (TBD)
+- Comparative analysis of tps_enzymes between each of the crops (TBD)
+- Entity-relationship modeling using the full datatables to relate tps to other entities like volatile compound emission (TBD)
 
-* Collecting and integrating prior (biological) knowledge (NLP, knowledge engineering) - can be used to find gene-phenotype relations;
-* Exploiting unlabeled data for prediction (embeddings, self-training, semi-supervised);
-* Translating models between model organisms and relevant other (crop) species (transfer learning);
+
+Slides - https://docs.google.com/presentation/d/1D4EXVkYUjqQtr_56dt_ORE215fX_U5koQUpskCd45qQ/edit?usp=sharing
+
+Work done:
+
+1. Created dictionaries using wikidata ids for camelia and tomato tps 
+2. Generated XML and csv dictionaries. <small><i><a href='https://drive.google.com/file/d/1OFqBOAHMI4diIZgtT8wf8VXqcfY-HZtL/view?usp=sharing'> camelia_wikidata.csv </a></i></small> , <small><i><a href='https://drive.google.com/file/d/1meM86mn5BbEBujYXbYWPGBvnGrzENDpG/view?usp=sharing'>tomato_wikidata.csv </a></i></small>, <small><i><a href='https://drive.google.com/file/d/19Fg1D8uQp9M9qAOJL2POBZ0UVzNzyw3-/view?usp=sharing'> camelia_sparql</a></i></small>, <small><i><a href='https://drive.google.com/file/d/15_PocXTVDT-7-yHkGIvcNWj1f8COJ_p0/view?usp=sharing'> tomato_sparql</a></i></small>
+3. Converted CSV dictionaries to pandas Dataframes. 
+4. Removed duplicates to obtain a list of the tps enzymes for camelia and tomato.
+5. Identifying common tps enzymes in both the crops `camelia_tps[camelia_tps['itemLabel'].isin(tomato_tps['itemLabel'])]`
+
+![image](https://drive.google.com/drive/u/0/folders/1HSE0a76pz2hUEVyQA2RWdm7SPA9w_Jdc)
+Caption - common tps in tomato and camelia
+
+![image](https://drive.google.com/file/d/14dIV-KmTzgabLjgexnEhduATGDz7Gwy9/)
+Caption - Correlation plot for camelia and tomato tps.
+
