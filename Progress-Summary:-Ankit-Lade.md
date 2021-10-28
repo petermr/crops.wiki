@@ -141,13 +141,12 @@ Restart your terminal and check ami3 installation by typing `ami --help`. It wil
 
 
 
-# Project Title:
-To Create a list of stopwords and phrases in plant biology
+# Project Title: To Create a list of stopwords and phrases in plant biology
 
-##Project Description:
+## Project Description:
 I aim to generate a list of words and phrases for plant biology so that, one can use this list while applying NLP to papers related to plant biology. 
 
-##Project Plan:
+## Project Plan:
 * Creating a Corpus of Random papers related to plant biology. 
 * Applying Stopwords and Stemming.
 * Plot the word frequencies  & Annotate the word list generated.
