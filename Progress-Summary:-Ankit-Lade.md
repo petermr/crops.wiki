@@ -139,3 +139,21 @@ mvn install -Dmaven.test.skip=true
 
 Restart your terminal and check ami3 installation by typing `ami --help`. It will open the help message if `ami` is installed properly.
 
+
+
+# Project Title:
+To Create a list of stopwords and phrases in plant biology
+
+##Project Description:
+I aim to generate a list of words and phrases for plant biology so that, one can use this list while applying NLP to papers related to plant biology. 
+
+##Project Plan:
+* Creating a Corpus of Random papers related to plant biology. 
+* Applying Stopwords and Stemming.
+* Plot the word frequencies  & Annotate the word list generated.
+* Applying different algorithms to the corpus like WSD, word2vec and tf-idf to generate the sensible list of words and phrases.
+* Searching for more NLP tools that can help to extract this information.
+
+
+
+
