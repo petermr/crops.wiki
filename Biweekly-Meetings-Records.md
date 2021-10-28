@@ -503,3 +503,34 @@ Not in order:
 
 ### Analysing Captions
 - @PMR discussed with @Ankit about captions
+
+***
+
+## 20211028
+**Biweekly Meeting: Thursday (0900 BST = 0800 UTC = 1330 IST)**
+
+#### Attendees
+- PMR
+- Gita
+- Sagar
+- Shweata
+- Anuv (NIPGR)
+- Ankit (NIPGR)
+- Utkarsha (NIPGR)
+- Anam (KARYA)
+- Anjali (KARYA)
+- Prachi (KARYA)
+- Rageshwari (KARYA)
+
+### Progress review
+- Ankit, Utkarsha and Anuv gave a presentation on the progress of their projects to PMR and Gita
+
+### Outreach
+- WikidataCon
+  - PMR presented WikidataCon sides to Gita
+  - Revisiting older slides for ideas
+  - Dry run of the presentation by the team
+
+### `pyamiimage`
+- PMR discussed the updates to `pyamiimage`
+   
