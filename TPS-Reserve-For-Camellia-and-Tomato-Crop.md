@@ -175,7 +175,7 @@ you should consider upgrading via the `C:\Program Files\python 3.9\python.exe pi
 ***
 * **31\10\2021**
 * Attended WIKIDATA CON 2021 as a speaker in the guidance of Prof. Peter Murray Rust and Shweata hegde.
-* see it on [Youtube](https://youtu.be/wn2BrQomvFU)
+* see it on [Youtube](https://www.youtube.com/watch?v=SIp1Km_XyzM&list=WL&index=2&t=380s)
  
 ***
 
