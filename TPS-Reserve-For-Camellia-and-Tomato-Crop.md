@@ -172,6 +172,11 @@ you should consider upgrading via the `C:\Program Files\python 3.9\python.exe pi
 * command `pip install py4ami`
 * [py4ami installation Error ](https://github.com/petermr/crops/issues/4)
 
+***
+* **31\10\2021**
+* Attended WIKIDATA CON 2021 as a speaker in the guidance of Prof. Peter Murray Rust and Shweata hegde.
+* see it on [Youtube](https://youtu.be/wn2BrQomvFU)
+ 
+***
 
-
-
+ *                                                                   THANKYOU
