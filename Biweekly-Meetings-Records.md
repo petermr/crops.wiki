@@ -533,4 +533,28 @@ Not in order:
 
 ### `pyamiimage`
 - PMR discussed the updates to `pyamiimage`
+
+***
+
+## 20211101
+**Biweekly Meeting: Monday (0900 BST = 0800 UTC = 1330 IST)**
+
+#### Attendees
+- PMR
+- Sagar
+- Shweata
+- Anuv (NIPGR)
+- Ankit (NIPGR)
+- Utkarsha (NIPGR)
+- Anam (KARYA)
+- Anjali (KARYA)
+- Prachi (KARYA)
+- Rageshwari (KARYA)
+
+### Outreach
+- Debrief on WikidataCon
+- Planning for the Ontologies and Asia-Pacific meet
+
+### `pyamiimage`
+- PMR and Anuv discussed progress on `pyamiimage`
    
