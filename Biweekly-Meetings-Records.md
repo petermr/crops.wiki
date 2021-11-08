@@ -558,3 +558,24 @@ Not in order:
 ### `pyamiimage`
 - PMR and Anuv discussed progress on `pyamiimage`
    
+## 20211108
+**Biweekly Meeting: Monday (0900 BST = 0800 UTC = 1330 IST)**
+
+#### Attendees
+- PMR
+- Sagar
+- Shweata
+- Ayush
+- Anuv (NIPGR)
+- Anjali 
+
+### Outreach
+- Debrief on InCoB 2021
+
+### Goodbye to interns
+- Reflection on the experience of KARYA interns
+- How can we improve on the internship program 
+
+### Futures
+- Run pyamiimage on the images on paper
+   
