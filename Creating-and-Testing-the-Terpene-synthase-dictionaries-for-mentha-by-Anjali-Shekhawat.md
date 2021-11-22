@@ -63,8 +63,7 @@ Installation: https://github.com/petermr/pygetpapers/blob/main/README.md#6-inst
 
 Run the command pygetpapers in the command line to check the successful installation and it gives the command option used for getpapers as below:
 ![screenshot1](https://github.com/petermr/crops/blob/main/assets/screenshot1.png)
-![screenshot2](https://github.com/petermr/crops/blob/main/assets/screenshot2.png)
-![Screnshot3](https://github.com/petermr/crops/blob/main/assets/screeshot2.png)
+
 * Figure 2: Pygetpapers usage
 
 General syntax: `pygetpapers -q <"project title"> -o <output directory> -x<xml> -p<pdf> -k <number of papers required> -c <csv metadata file>`
