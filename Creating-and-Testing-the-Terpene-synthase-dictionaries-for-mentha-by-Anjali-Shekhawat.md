@@ -145,7 +145,7 @@ The format of dictionaries is straightforward and is best supported by XML or JS
 ●Header/Description: There are zero or more < desc >description elements in the header. These can include metadata about dates, maintenance, and provenance.
 ●Entry/Body: A dictionary's primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q-number), obviating the need for ongoing identifier maintenance.
 
-For C. sinensis case:
+For mentha spp. case:
 I found  TPS after removing duplicates. 
 ●While creating the dictionary we have to follow some rules like:
 :- remove leading and trailing whitespace in attribute values:
@@ -153,7 +153,7 @@ I found  TPS after removing duplicates.
 :- remove whitespace in some hyphenated values: 
 <entry term="beta- ocimene" should be: <entry term="beta-ocimene"
 ●I used following commands to create an dictionary
-amidict -v --dictionary eo_CAMSITps --directory gene --input gene.txt create --informat list --outformats xml
+amidict -v --dictionary eo_menthaTPS --directory gene --input gene.txt create --informat list --outformats xml
 ●Create corpus using this command pygetpapers 
 -q "terpene synthase TPS plant volatile" -o TPSvolatile -x -p -k <20>
 
@@ -164,8 +164,8 @@ Then lastly edit the dictionary with wikidata id. The activity dictionary provid
 ●The wikidata ID & URL is the Wikidata item's identifier. It resolves to the following address: https://wikidata.org/wiki/wikidata>. A Wikidata item has a unique identifier, and the relationships and graphs are language-independent.
 ●The Wikipedia page is referred to as Wikipedia. It is frequently used as the term (for single words). It may lack spaces and contain escaped punctuation. It resolves to the following address: https://en.wikipedia.org/wiki/wikipedia>.
 
-DICTIONARY OF Camellia sinensis:
-https://github.com/petermr/crops/blob/main/Camellia/eo_CAMSITps.xml
+DICTIONARY OF Mentha:
+[dictionary of mentha](https://github.com/petermr/crops/blob/main/Mentha/eo_menthaTPS.xml)
 
 Test the search tools with DICTIONARY against MINICORPUS
 The ami section is used to categories scientific articles into the following sections: front, body, back, floats, and groups. Sectioning downloaded files creates a tree structure for us, which aids in navigating the file's content. Sectioning is accomplished by executing the following command at the command prompt:
