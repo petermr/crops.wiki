@@ -48,7 +48,7 @@ Here the link for previous work done by Radhu Ladani wikipage
 https://github.com/petermr/CEVOpen/wiki/Mini-Project:-Phytochemical-ontologies-for-analyzing-the-literature-on-essential-oils
 
 ## CHAPTER 3: MATERIALS AND METHODS
-### 3.1TOOLS AND DATABASES
+### 3.1 TOOLS AND DATABASES
 * **3.1.1 pygetpapers**
 pygetpapers is created by Ayush Garg, . This software has been developed to interface with access to open scientific text repositories, make requests to those repositories, gather hits, and download the articles in a systematic and non-interactive manner, which is a python version of getpapers that helps text miners with their work.
 Primary URL: https://github.com/petermr/pygetpapers
