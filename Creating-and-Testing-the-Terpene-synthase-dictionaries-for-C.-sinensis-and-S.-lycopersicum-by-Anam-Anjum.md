@@ -1,7 +1,7 @@
 # OBJECTIVES:
 
 
- The present research work was conducted the remote internships during the pandemic on an online platform at the interface of NIPGR, India and the University of Cambridge, U.K. entitled “Creating and Testing the Terpene synthase dictionaries” with the following objectives:-
+ The present research work entitled “Creating and Testing the Terpene synthase dictionaries” was conducted remotely at CEVOpen, an online platform at the interface of National Institute of Plant Genome Research (NIPGR), India and the University of Cambridge, U.K. with the following objectives:-
 
 * To get the possible insights from the open scientific literature.
 * To establish a terpene synthase dictionary that can be used to search for annotated scientific literature.
