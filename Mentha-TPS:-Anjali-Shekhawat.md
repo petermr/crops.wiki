@@ -20,7 +20,7 @@ Successfully installed ami3 with the help of Anuv- 19/09/2021
 •	I used following commands to create a dictionary
 `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
 •	Create corpus using this command `pygetpapers -q "terpene synthase TPS plant volatile" -o TPSvolatile -x -p -k 27`
-2.	Creating dictionary [eo_menthaTPS](https://github.com/petermr/crops/blob/main/Mentha/eo_Gene.xml) 10/09/21
+2.	Creating dictionary [eo_menthaTPS](https://github.com/petermr/crops/blob/abb615ec8464dbf773a694541c09f5cee8882d18/Mentha/eo_menthaTPS.xml)(https://github.com/petermr/crops/blob/main/Mentha/eo_Gene.xml) 10/09/21
 ### TESTING DICTIONARY
 3.	Then did the sections by running this command `ami -p "TPSvolatile"` section and by this sectioning is done. - 19/09/21
 4.	By running this command `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
