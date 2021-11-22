@@ -165,6 +165,7 @@ The following results have been obtained from the aforementioned materials and m
 * **(ii) Results of ami search:**
 ami search returns the following results in the form of table, a histogram, and results
 for each folder.
+
 ![ami search](https://github.com/petermr/crops/blob/main/assets/ami%20search.png)
 > Figure 9: ami search
 
