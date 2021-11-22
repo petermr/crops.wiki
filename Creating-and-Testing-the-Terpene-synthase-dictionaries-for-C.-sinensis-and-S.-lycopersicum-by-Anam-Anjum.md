@@ -64,7 +64,7 @@ Installation: https://github.com/petermr/pygetpapers/blob/main/README.md#6-inst
 ![Screnshot3](https://github.com/petermr/crops/blob/main/assets/screeshot2.png)
 > Figure 2: Pygetpapers usage
 * General syntax: `pygetpapers -q <"project title"> -o <output directory> -x<xml> -p<pdf> -k <number of papers required> -c <csv metadata file>`
-**3.1.2 ami**
+* **3.1.2 ami**
  ami turns documents into knowledge. It includes features tools for downloading scientific papers, processing documents into sections and XML, analyzing components (text, tables, diagrams), creating dictionaries, and searching. Ami is a novel toolkit for querying and analyzing a small-to-medium collection of documents, usually on local storage. ami is a declarative system comprised of commands and data modules and is written in Java.
 Primary URL: https://github.com/petermr/ami3
 Installation: https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
