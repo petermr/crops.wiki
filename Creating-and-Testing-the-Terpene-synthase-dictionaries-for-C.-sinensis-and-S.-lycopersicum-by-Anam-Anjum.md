@@ -15,7 +15,7 @@ CEVOpen is a global network initiative led by a collaborative group of young sci
 Terpene synthase (TPS) enzymes from these 2 pathways play a crucial role in modifying one terpene to another. Though TPSs from some organisms have been identified and well characterized, there is a huge gap between functional annotation and actual enzymatic activity of particular TPS in plants. The evolution of plant metabolic pathways synthesizing volatile organic compounds has been beneficial because plant volatile organic compounds (VOCs) help in pollination, plant defense (herbivore attack) and abiotic stress also. Among VOCs, terpenes account for a larger proportion. Additionally, analyzing TPS gene density for monocots and dicots supports the biochemical traits of those species. These terpenes are mainly synthesized by methylerythritol phosphate (MEP) and mevalonic acid (MVA) pathways. Here, we attempt to collect and classify all TPS genes that are available from genomics studies.
 
 
-**1.1 CEVOpen:**
+### **1.1 CEVOpen:**
 CEVOpen (ContentMine, EssoilDB, and Verriclear) are the three organizations that have started this project which is an OpenNotebook to facilitate the scientific approach which contains all primary records of research projects that are stored on any type of data portal that makes them publicly accessible as they are created. CEVOpen project aims to develop coherent knowledge tools and resources for automatic conversion of the open scientific literature to a semantic atlas of plant chemistry and properties..
 * ContentMine (https://github.com/petermr/contentMine): ContentMine uses machines to automatically extract and interpret content from the literature. ContentMine works on the philosophy of creating an open resource for everyone which is also created by everyone.ContentMine was funded by the Shuttleworth Foundation (Fellowship to Peter Murray-Rust, University of Cambridge, UK). 
 * EssoilDB (http://www.nipgr.ac.in/Essoildb/): The ESSential OIL DataBase (Dr. Gitanjali Yadav, NIPGR, New Delhi, India) is a knowledge resource for plant's volatile emissions, containing experimental records of essential oil composition data, from published reports.
@@ -57,7 +57,8 @@ Installation: https://github.com/petermr/pygetpapers/blob/main/README.md#6-inst
 2.Cloned the repository using git clone command to the local computer: git clone https://github.com/petermr/pygetpapers
 3.Run the command: pip install git+git://github.com/petermr/pygetpapers
 
-Run the command pygetpapers in the command line to check the successful installation and it gives the command option used for getpapers as below:
+* Run the command pygetpapers in the command line to check the successful installation and it gives the command option used for getpapers as below:
+
 ![screenshot1](https://github.com/petermr/crops/blob/main/assets/screenshot1.png)
 ![screenshot2](https://github.com/petermr/crops/blob/main/assets/screenshot2.png)
 ![Screnshot3](https://github.com/petermr/crops/blob/main/assets/screeshot2.png)
