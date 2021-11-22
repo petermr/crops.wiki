@@ -15,29 +15,29 @@ CEVOpen is a global network initiative led by a collaborative group of young sci
 Terpene synthase (TPS) enzymes from these 2 pathways play a crucial role in modifying one terpene to another. Though TPSs from some organisms have been identified and well characterized, there is a huge gap between functional annotation and actual enzymatic activity of particular TPS in plants. The evolution of plant metabolic pathways synthesizing volatile organic compounds has been beneficial because plant volatile organic compounds (VOCs) help in pollination, plant defense (herbivore attack) and abiotic stress also. Among VOCs, terpenes account for a larger proportion. Additionally, analyzing TPS gene density for monocots and dicots supports the biochemical traits of those species. These terpenes are mainly synthesized by methylerythritol phosphate (MEP) and mevalonic acid (MVA) pathways. Here, we attempt to collect and classify all TPS genes that are available from genomics studies.
 
 
-### **1.1 CEVOpen:**
+### 1.1 CEVOpen:
 CEVOpen (ContentMine, EssoilDB, and Verriclear) are the three organizations that have started this project which is an OpenNotebook to facilitate the scientific approach which contains all primary records of research projects that are stored on any type of data portal that makes them publicly accessible as they are created. CEVOpen project aims to develop coherent knowledge tools and resources for automatic conversion of the open scientific literature to a semantic atlas of plant chemistry and properties..
 * ContentMine (https://github.com/petermr/contentMine): ContentMine uses machines to automatically extract and interpret content from the literature. ContentMine works on the philosophy of creating an open resource for everyone which is also created by everyone.ContentMine was funded by the Shuttleworth Foundation (Fellowship to Peter Murray-Rust, University of Cambridge, UK). 
 * EssoilDB (http://www.nipgr.ac.in/Essoildb/): The ESSential OIL DataBase (Dr. Gitanjali Yadav, NIPGR, New Delhi, India) is a knowledge resource for plant's volatile emissions, containing experimental records of essential oil composition data, from published reports.
 * Verriclear (https://verriclear.com/): Verriclear Natural Skin Essentials Ltd., an innovative developer of phytotherapy skincare products derived from bioactive plant extracts from around the world. Verriclear was founded by Emanuel Faria, creates 100% plant-based natural skincare formulations for skin conditions.
 
-**OPEN LITERATURE**
+### 1.2 OPEN LITERATURE
 Using EuropePMC and ContentMine's getpapers/ami up to 10,000 articles on essential oils are available. These report some/all of:
 * plant identity
 * literature survey of previously reported activities
 * oil chemical composition (by chemical name)
 * experimentals determination of activity (often against organisms)
 
-**MEDICINAL ACTIVITY**
+### 1.3 MEDICINAL ACTIVITY
 Nowadays modern medication use large scales of terpene for various treatment drugs (Franklin et al. 2001). There are commonly used plants like tea (Melaleuca alternifolia), thyme, Cannabis, citrus fruits (lemon, orange, mandarin) etc. that provide wide range of medicinal values (Perry et al. 2000). Terpene is also used to enhance skin penetration, prevent inflammatory diseases (Franklin et al. 2001). Tea tree oil is a volatile essential oil and is famous for its antimicrobial properties, and acts as the active ingredient that is used to treat cutaneous infections (Carson et al. 2006). Tea tree oil has increased in popularity in recent years when it comes to alternative medicine (Perry et al. 2000). This plant contains many medicinal properties like anticancer, antimicrobial, antifungal, antiviral, antihyperglycemic, analgesic, anti-inflammatory, and antiparasitic (Franklin et al. 2001).
 
 ## CHAPTER 2: LITERATURE REVIEW
-**Terpene volatile compound:** 
+### 2.1 Terpene volatile compound:
 Terpenoids are structurally diverse and the most abundant plant secondary metabolites, playing an important role in plant life through direct and indirect plant defenses, by attracting pollinators and through different interactions between the plants and their environment. Terpenoids play several physiological and ecological functions in plant life through direct and indirect plant defenses and also in human society because of their enormous applications in the pharmaceutical, food and cosmetics industries. Through the aid of genetic engineering its role can by magnified to broad spectrum by improving genetic ability of crop plants, enhancing the aroma quality of fruits and flowers and the production of pharmaceutical terpenoids contents in medicinal plants. Terpenoids are also significant because of their enormous applications in the pharmaceutical, food and cosmetics industries. Due to their broad distribution and functional versatility, efforts are being made to decode the biosynthetic pathways and comprehend the regulatory mechanisms of terpenoids. Moreover, we discuss the multiple functions of the terpene synthase genes (TPS), their interaction with the surrounding environment and the use of genetic engineering for terpenoid production in model plants. Here, we also provide an overview of the significance of terpenoid metabolic engineering in crop protection, plant reproduction and plant metabolic engineering approaches for pharmaceutical terpenoids production and future scenarios in agriculture, which call for sustainable production platforms by improving different plant traits. This review summarizes the recent advances in biosynthetic pathways, including the spatiotemporal, transcriptional and post-transcriptional regulatory mechanisms.
-* **Terpene synthase Nomenclature of Camellia sinensis and Solanum lycopersicum:**
+### 2.2 Terpene synthase Nomenclature of Camellia sinensis and Solanum lycopersicum:
 ![TPS](https://github.com/petermr/crops/blob/main/assets/Picture1.png)
 > Figure 1: TPS from C. synensis and S. lycopersicum
-* **Test the search tools with DICTIONARY against MINICORPUS:**
+### 2.3 Test the search tools with DICTIONARY against MINICORPUS:
 * The command below states that our purpose is to compare our corpus activity with the CEVOpen dictionaries such as activity, country, essential oil plant, and plant compound that gives insights into the phytochemistry and its relevance to medical plants and chemicals. The ami section is used to categories scientific articles into the following sections: front, body, back, floats, and groups. Sectioning downloaded files creates a tree structure for us, which aids in navigating the file's content. Sectioning is accomplished by executing the following command at the command prompt:
 ` ami -p "activity" section`
 * Ami search performs a search and analysis of the terms in the project repository, returning the term's frequency data table and the corpus's histogram. 
@@ -48,8 +48,8 @@ Here the link for previous work done by Radhu Ladani wikipage
 https://github.com/petermr/CEVOpen/wiki/Mini-Project:-Phytochemical-ontologies-for-analyzing-the-literature-on-essential-oils
 
 ## CHAPTER 3: MATERIALS AND METHODS
-**TOOLS AND DATABASES**
-* **pygetpapers**
+### 3.1TOOLS AND DATABASES
+* **3.1.1 pygetpapers**
 pygetpapers is created by Ayush Garg, . This software has been developed to interface with access to open scientific text repositories, make requests to those repositories, gather hits, and download the articles in a systematic and non-interactive manner, which is a python version of getpapers that helps text miners with their work.
 Primary URL: https://github.com/petermr/pygetpapers
 Installation: https://github.com/petermr/pygetpapers/blob/main/README.md#6-installation
@@ -64,7 +64,7 @@ Installation: https://github.com/petermr/pygetpapers/blob/main/README.md#6-inst
 ![Screnshot3](https://github.com/petermr/crops/blob/main/assets/screeshot2.png)
 > Figure 2: Pygetpapers usage
 * General syntax: `pygetpapers -q <"project title"> -o <output directory> -x<xml> -p<pdf> -k <number of papers required> -c <csv metadata file>`
-**ami**
+**3.1.2 ami**
  ami turns documents into knowledge. It includes features tools for downloading scientific papers, processing documents into sections and XML, analyzing components (text, tables, diagrams), creating dictionaries, and searching. Ami is a novel toolkit for querying and analyzing a small-to-medium collection of documents, usually on local storage. ami is a declarative system comprised of commands and data modules and is written in Java.
 Primary URL: https://github.com/petermr/ami3
 Installation: https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
@@ -72,17 +72,17 @@ Installation: https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
 2. Open the command line and git clone the repository ami3: git clone https://github.com/petermr/ami3
 3. In ami3 path, run the command: mvn install -Dmaven.test.skip=true
 
-* **ami section**
+* **(i) ami section**
 Ami section is used to divide research papers into the following sections: front, body, back, floats, and groups. Sectioning downloaded files creates a tree structure for us, which aids in navigating the file's content. Sectioning is accomplished through the use of ami's section function. Which is executed via the command prompt.
 General syntax: `ami -p <cproject> section`
 
-* **ami search**
+* **(ii) ami search**
 Ami search analyses and searches the keywords in the project repository, returning the term's frequency data table and the corpus's histogram.
 General syntax: ami –p <cproject><directory> search –dictionary <path>
 
 
 
-* **ami dict**
+* **(iii) ami dict**
 Ami dict is a set of commands for converting the output of SPARQL endpoints to the dictionary format.
 * General syntax: `amidict -vv –dictionary <name of dictionary> --directory <Path of the directory folder> --input <SPARQL endpoint output name> create --informat wikisparqlxml --sparqlmap wikidataURL = item, name = itemLabel, term = itemLabel --transformName wikidataID=EXTRACT(wikidataURL,./(.))`
 
@@ -90,23 +90,23 @@ This required the following to run ami gui: Cloned the repositories of CEVOpen,
 ![ami_dictionary](https://github.com/petermr/crops/blob/main/assets/ami%20dict.PNG)
 > Figure 3: ami dictionary
 
-* **Wikidata**
+* **3.1.3 Wikidata**
 Wikidata is a collaborative knowledge-based secondary database for structured data that is primarily used by the Wikimedia family of projects. Wikidata possesses numerous necessary characteristics for scientific knowledge, including multilingualism, human and machine editability, and a linked functionality approach. Wikidata is structured in triples and primarily consists of items, each of which has a label, a description, and an unlimited number of aliases. Items are uniquely identified by a Q followed by a number. All of this information is available in a variety of languages even if data originated in different languages. In wikidata, statements describe an item's detailed characteristics and are composed of a property and a value.
 ![wikidata search](https://github.com/petermr/crops/blob/main/assets/wikidata%20(2).png)
 > Figure 4: wikidata search
 * The popular tools for searching and examining wikidata items are the Wikidata Query Service, Geneawiki, Reasonator, and Tree of life. Additionally, we can independently retrieve all data via the wikidata API.
 
-* **Wikidata: SPARQL query service**
+* **(i) Wikidata: SPARQL query service**
 Wikidata Query Service enables the extraction of specific information from Wikidata's vast network of linked and structured data. SPARQL contains parameters such as SELECT returns values of variables or variable or expressions and results are table values, ASK to return true/false, DESCRIBE return a description of a resource, CONSTRUCT queries can build RDF triples/graphs.
 The Wikidata Query Service is powered by SPARQL which is a semantic query language to formulate queries using knowledge databases. The pilot SPARQL endpoint included a graphical user interface for query construction. SPARQL enables the extraction of semantically rich data via queries composed of logical triple combinations. SPARQL operates on a knowledge graph database, such as Wikipedia, and enables the extraction of knowledge and information through the use of filters and constraints.
 ![sparql](https://github.com/petermr/crops/blob/main/assets/Sparql%20new.png)
-> Figure 5 : Wikidata SPARQL query service
-* **Basic workflow of the tools**
+> Figure 5 : Wikidata SPARQL query service.
+### 3.2 Basic workflow of the tools
 This is the process workflow for searching open repositories using linked data dictionaries, based on wikidata, retrieving metadata, and performing machine learning analysis to produce catalogs and knowledge graphs.
 ![workflow](https://github.com/petermr/crops/blob/main/assets/workflow.PNG)
 > Figure 6: Workflow diagram.
-* **Methodology**
-* **Creation of Mini-Corpus "activity"**
+### 3.3 Methodology
+* **(i) Creation of Mini-Corpus "activity"**
 The tool named “pygetpapers”, was used to build a mini-corpus of open scientific literature on “TPS of Camellia sinensis and Solanum lycopersicum” from EuroPMC, a platform that offers free access to millions of articles in the field of biomedical science. This software is very quick to process (approximately 10 minutes), whereas downloading it individually could have taken 'n' number of hours. The command for the creation of the mini-corpus activity has been listed below:
 `-q "terpene synthase volatile Camellia sinensis  AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o camelliaTPS -x -p`
 
@@ -115,12 +115,12 @@ The tool named “pygetpapers”, was used to build a mini-corpus of open scient
 As shown in the image below, this query aids in the creation of a corpus of 100 research articles in full text and xml file format on a local machine.
 ![pygetpapers](https://github.com/petermr/crops/blob/main/assets/pygetpa%20-%20Copy.PNG)
 > Figure 7: Papers downloaded from EuroPMC using pygetpapers toolkit.
-* **Creation of Dictionary “activity”**
+* **(ii) Creation of Dictionary “activity”**
 Dictionaries are collections of terms accompanied by supporting information such as descriptions, provenance, and most importantly, links to other terminological resources, most notably Wikidata. The purpose of the project's dictionaries is:
 * To identify words and phrases ("entities") within the documents.
 * To establish connections between their meaning and context ("ontologies").
 * To assemble a subset of terms that express a high-level concept of plant chemistry and properties.
-* **Structure of dictionary**
+* **(iii) Structure of dictionary**
 The format of dictionaries is straightforward and is best supported by XML or JSON. This section defines specific elements and their associated attributes.
 * Dictionary/Title: This is the root element containing the title, and must be a single word and MUST be the filename's base.
 * Header/Description: There are zero or more < desc >description elements in the header. These can include metadata about dates, maintenance, and provenance.
@@ -148,7 +148,7 @@ Then lastly edit the dictionary with wikidata id. The activity dictionary provid
 * **DICTIONARY OF Camellia sinensis:**
 https://github.com/petermr/crops/blob/main/Camellia/eo_CAMSITps.xml
 
-* **Test the search tools with DICTIONARY against MINICORPUS**
+### 3.4 Test the search tools with DICTIONARY against MINICORPUS
 The ami section is used to categories scientific articles into the following sections: front, body, back, floats, and groups. Sectioning downloaded files creates a tree structure for us, which aids in navigating the file's content. Sectioning is accomplished by executing the following command at the command prompt:
 `ami -p "TPSVolatile" section`
 * Ami search performs a search and analysis of the terms in the project repository, returning the term's frequency data table and the corpus's histogram. The command below states that our purpose is to compare our corpus activity with the CEVOpen dictionaries such as TPS, Volatile compounds, and plant compound that gives insights into the phytochemistry and its relevance to medical plants and chemicals.
@@ -156,13 +156,13 @@ The ami section is used to categories scientific articles into the following sec
 * For valuable insights, alternative dictionaries were used such as TPS Volatile plants, plant compounds, and chemicals to get the possible insights from the open scientific literature regarding the association between the various Terpene synthase with their medicinal activity. These Alternative dictionaries are available at the following link: https://github.com/petermr/crops
 
 ## CHAPTER 4: RESULTS AND DISCUSSION
-* **Results**
+### 4.1 Results
 The following results have been obtained from the aforementioned materials and methods, which enable to address the scientific question regarding Terpene synthase, Volatile plant compound  associated with them.
 
-Results of ami section: Generally, the dataset is sectioned for greater precision. When the folder 'sections' was opened in the cProject directory after the successful completion of the ami section command, the directory's papers are divided into the following sections.
+**(i) Results of ami section**: Generally, the dataset is sectioned for greater precision. When the folder 'sections' was opened in the cProject directory after the successful completion of the ami section command, the directory's papers are divided into the following sections.
 ![ami_section](https://github.com/petermr/crops/blob/main/assets/ami%20section.png)
 > Figure 8: ami section
-* **Results of ami search:**
+* **(ii) Results of ami search:**
 ami search returns the following results in the form of table, a histogram, and results
 for each folder.
 ![ami search](https://github.com/petermr/crops/blob/main/assets/ami%20search.png)
@@ -172,10 +172,10 @@ The most fundamental output was the complete data table, which was a rectangular
 ![Full data table](https://github.com/petermr/crops/blob/main/assets/Full%20data%20table.png)
 > Figure 10: Full Data Table
 
-## Discussion
+## 4.2 Discussion
 The results were obtained through fully automated metadata extraction from a corpus of open scientific literature on terpene synthase of Camellia sinensis and Solanum lycopersicum in the supported formats of xml and pdf using the pygetpapers toolkit, which divides the articles into various sections such as front, body, back, floats, and groups, each of which contains unique insights. The open scientific literature on Terpene synthase of Camellia sinensis and Solanum lycopersicum was analyzed using the ami search engine, which reveals associations between different TPS and Volatile compounds. The interpreted results describe the TPS of various crops like Camellia sinensis and Solanum lycopersicum. Thus it is of utmost importance to know the application range of these crops.  The major countries where some of these crops occur in China, India, Turkey. However, this information is available in the open scientific literature for future studies.
 
-## CONCLUSION
+## 4.3 CONCLUSION
 CEVOpen's overall goal is to empower open-source multiplatform tools for discovering, aggregating, cleaning, and semantically enriching scholarly documents that contain significant amounts of phytochemicals. This project's objective was to create an automated system capable of reading scientific literature and extracting its structure and meaning, with a particular emphasis on essential oils, the volatile component of a plant's phytochemistry. Thousands of articles in the current scientific literature report on oils extracted from specific plants, TPS of various crops, their methodology, chemical composition, and biological and medicinal activities. These articles were retrieved to extract phytochemical data and correlate it to medicinal activity with the extension of the semantic dictionaries for compounds and plants. This was possible because a dictionary search was created to analyze scientific literature and to solve this problem, a corpus of TPSVolatile was created, and all methods were performed and appropriate results were determined with the assistance of pygetpapers. The project's major findings were based on a key element of phytochemistry open-source literature on Terpene synthase of plants and compounds with their chemical properties.The project's future direction will be towards text mining of open scientific literature for a multilingual semantic atlas of volatile phytochemistry, which will include text categorization, clustering, entity extraction, document summarization, sentiment analysis, and entity-relationship modeling using various machine learning perspectives.
 
 
