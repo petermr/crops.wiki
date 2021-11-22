@@ -153,6 +153,8 @@ I aim to generate a list of words and phrases for plant biology so that, one can
 * Applying different algorithms to the corpus like WSD, word2vec and tf-idf to generate the sensible list of words and phrases.
 * Searching for more NLP tools that can help to extract this information.
 
+## Metadata analysis 
 
+  Ran metadata analysis script, using Shweata's metadata_analysis.py and command `pygetpapers -q "terpene synthase TPS solanum lycopersicum" -o TPS -p`
 
 
