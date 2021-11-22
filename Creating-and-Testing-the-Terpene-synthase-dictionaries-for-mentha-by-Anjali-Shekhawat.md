@@ -1,6 +1,7 @@
 # Name: Anjali Shekhawat
   -Affiliation: 
   -Funding by : DST-KARYA, Rajasthan
+  - Department of Botany, New Campus, Jai Narain Vyas University, Jodhpur, Rajasthan
 
 # OBJECTIVES:
 
