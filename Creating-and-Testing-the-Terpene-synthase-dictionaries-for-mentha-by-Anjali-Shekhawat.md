@@ -92,7 +92,7 @@ Ami dict is a set of commands for converting the output of SPARQL endpoints to t
 * General syntax: `amidict -vv –dictionary <name of dictionary> --directory <Path of the directory folder> --input <SPARQL endpoint output name> create --informat wikisparqlxml --sparqlmap wikidataURL = item, name = itemLabel, term = itemLabel --transformName wikidataID=EXTRACT(wikidataURL,./(.))`
 
 This required the following to run ami gui: Cloned the repositories of CEVOpen, dictionary, and openDiagram. To modify the source code in accordance with the HOME directory of the system. The file should be saved in the same directory as the previous one and executed via the command line. After running the command python ami gui.py on path openDiagram\physchem\python the command line, the following window is displayed.
-![dictionary](https://github.com/petermr/crops/blob/2b6d4543c55fc160598273aea1b4a5e6e290924c/assets/mentha%20dictionary%20screenshot.PNG)
+![dictionary](https://github.com/petermr/crops/blob/ad5417b2eca185647ebe4cb5893f9a890f92bd3f/assets/mentha%20dict.PNG)
 Figure 3: ami dict window
 
 Wikidata
