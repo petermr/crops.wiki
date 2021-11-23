@@ -133,11 +133,11 @@ This is the process workflow for searching open repositories using linked data d
 **Figure 6: Workflow diagram**
 
 **************Methodology**************
-************Creation of Mini-Corpus "activity"************
+************Creation of Mini-Corpus************
 
 The tool named “pygetpapers”, was used to build a mini-corpus of open scientific literature on “TPS of Zea mays” from EuroPMC, a platform that offers free access to millions of articles in the field of biomedical science. This software is very quick to process (approximately 10 minutes), whereas downloading it individually could have taken 'n' number of hours. The command for the creation of the mini-corpus activity has been listed below:
-`-q "terpene synthase volatile Camellia sinensis  AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o camelliaTPS -x -p`
-* The command pygetpapers initiate the process and -q refers to the query, which is to be searched. The query is entered in inverted commas as is done in "(terpene synthase volatile Camellia sinensis )". The next element is -o which refers to the output directory and the parameter that follows it in the name of the directory, which is an CAMSITps in my case. Then, -x -p corresponds to xml and pdf files to be included in the search, was generated and is available at the following link: https://github.com/petermr/CEVOpen/tree/master/minicorpora/activity
+`-q "terpene synthase volatile Zea mays AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o ZeaTPS -x -p`
+* The command pygetpapers initiate the process and -q refers to the query, which is to be searched. The query is entered in inverted commas as is done in "(terpene synthase volatile Zea mays)". The next element is -o which refers to the output directory and the parameter that follows it in the name of the directory, which is an CAMSITps in my case. Then, -x -p corresponds to xml and pdf files to be included in the search, was generated and is available at the following link: https://github.com/petermr/CEVOpen/tree/master/minicorpora/activity
 
 As shown in the image below, this query aids in the creation of a corpus of 100 research articles in full text and xml file format on a local machine.
 ![pyget](https://github.com/petermr/crops/blob/main/assets/pygetpa%20-%20Copy.PNG)
