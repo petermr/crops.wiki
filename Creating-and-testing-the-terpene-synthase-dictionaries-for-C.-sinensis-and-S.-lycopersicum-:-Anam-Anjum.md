@@ -31,13 +31,13 @@ Using EuropePMC and ContentMine's getpapers/ami up to 10,000 articles on essen
 * oil chemical composition (by chemical name)
 * experimentals determination of activity (often against organisms)
 
-### 1.3 MEDICINAL ACTIVITY
+### 1.3 MEDICINAL VALUE
 Nowadays modern medication use large scales of terpene for various treatment drugs (Franklin et al. 2001). There are commonly used plants like tea (Melaleuca alternifolia), thyme, Cannabis, citrus fruits (lemon, orange, mandarin) etc. that provide wide range of medicinal values (Perry et al. 2000). Terpene is also used to enhance skin penetration, prevent inflammatory diseases (Franklin et al. 2001). Tea tree oil is a volatile essential oil and is famous for its antimicrobial properties, and acts as the active ingredient that is used to treat cutaneous infections (Carson et al. 2006). Tea tree oil has increased in popularity in recent years when it comes to alternative medicine (Perry et al. 2000). This plant contains many medicinal properties like anticancer, antimicrobial, antifungal, antiviral, antihyperglycemic, analgesic, anti-inflammatory, and antiparasitic (Franklin et al. 2001).
 
 ## CHAPTER 2: LITERATURE REVIEW
 
 ### 2.1 Terpene volatile compound:
-Terpenoids are structurally diverse and the most abundant plant secondary metabolites, playing an important role in plant life through direct and indirect plant defenses, by attracting pollinators and through different interactions between the plants and their environment. Terpenoids play several physiological and ecological functions in plant life through direct and indirect plant defenses and also in human society because of their enormous applications in the pharmaceutical, food and cosmetics industries. Through the aid of genetic engineering its role can be magnified to broad spectrum by improving genetic ability of crop plants, enhancing the aroma quality of fruits and flowers and the production of pharmaceutical terpenoids contents in medicinal plants. Terpenoids are also significant because of their enormous applications in the pharmaceutical, food and cosmetics industries. Due to their broad distribution and functional versatility, efforts are being made to decode the biosynthetic pathways and comprehend the regulatory mechanisms of terpenoids. 
+In molecular biology, this protein domain belongs to the terpene synthase family (TPS). Its role is to synthesize terpenes which are part of primary metabolism, such as sterols and carotene and also part of the secondary metabolism. This entry will focus on the N terminal domain of the TPS protein.Terpenoids are structurally diverse and the most abundant plant secondary metabolites, playing an important role in plant life through direct and indirect plant defenses, by attracting pollinators and through different interactions between the plants and their environment. Terpenoids play several physiological and ecological functions in plant life through direct and indirect plant defenses and also in human society because of their enormous applications in the pharmaceutical, food and cosmetics industries. Through the aid of genetic engineering its role can be magnified to broad spectrum by improving genetic ability of crop plants, enhancing the aroma quality of fruits and flowers and the production of pharmaceutical terpenoids contents in medicinal plants. Terpenoids are also significant because of their enormous applications in the pharmaceutical, food and cosmetics industries. Due to their broad distribution and functional versatility, efforts are being made to decode the biosynthetic pathways and comprehend the regulatory mechanisms of terpenoids. 
 
 ### 2.2 Terpene synthase Nomenclature of Camellia sinensis and Solanum lycopersicum:
 ![TPS](https://github.com/petermr/crops/blob/main/assets/Picture1.png)
@@ -61,6 +61,7 @@ https://github.com/petermr/CEVOpen/wiki/Mini-Project:-Phytochemical-ontologies-f
 ### 3.1 TOOLS AND DATABASES
 
 **3.1.1 Pygetpapers**
+
 pygetpapers is created by Ayush Garg, . This software has been developed to interface with access to open scientific text repositories, make requests to those repositories, gather hits, and download the articles in a systematic and non-interactive manner, which is a python version of getpapers that helps text miners with their work.
 
 Primary URL: https://github.com/petermr/pygetpapers
@@ -128,7 +129,7 @@ This is the process workflow for searching open repositories using linked data d
 
 ### 3.3 Methodology
 
-**Creation of Mini-Corpus "activity"**
+**Creation of Mini-Corpus**
 
 The named “pygetpapers”, was used to build a mini-corpus of open scientific literature on “TPS of Zea mays” from EuroPMC, a platform that offers free access to millions of articles in the field of biomedical science. This software is very quick to process (approximately 10 minutes), whereas downloading it individually could have taken 'n' number of hours. The command for the creation of the mini-corpus activity has been listed below:
 
@@ -142,19 +143,21 @@ As shown in the image below, this query aids in the creation of a corpus of 100 
 
  **Figure 7: Papers downloaded from EuroPMC using pygetpapers toolkit**
 
-**Creation of Dictionary “activity”**
+**Creation of Dictionary**
+
 Dictionaries are collections of terms accompanied by supporting information such as descriptions, provenance, and most importantly, links to other terminological resources, most notably Wikidata. The purpose of the project's dictionaries is:
 * To identify words and phrases ("entities") within the documents.
 * To establish connections between their meaning and context ("ontologies").
 * To assemble a subset of terms that express a high-level concept of plant chemistry and properties.
 
 **Structure of dictionary**
+
 The format of dictionaries is straightforward and is best supported by XML or JSON. This section defines specific elements and their associated attributes.
 * Dictionary/Title: This is the root element containing the title, and must be a single word and MUST be the filename's base.
 * Header/Description: There are zero or more < desc >description elements in the header. These can include metadata about dates, maintenance, and provenance.
 * Entry/Body: A dictionary's primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q-number), obviating the need for ongoing identifier maintenance.
 
-For C. sinensis case:
+For C. sinensis:
 I found  TPS after removing duplicates. 
 * While creating the dictionary we have to follow some rules like:
 * remove leading and trailing whitespace in attribute values:
@@ -173,8 +176,11 @@ Then lastly edit the dictionary with wikidata id. The activity dictionary provid
 * The wikidata ID & URL is the Wikidata item's identifier. It resolves to the following address: https://wikidata.org/wiki/wikidata>. A Wikidata item has a unique identifier, and the relationships and graphs are language-independent.
 * The Wikipedia page is referred to as Wikipedia. It is frequently used as the term (for single words). It may lack spaces and contain escaped punctuation. It resolves to the following address: https://en.wikipedia.org/wiki/wikipedia>.
 
-**DICTIONARY OF Camellia sinensis:**
+**DICTIONARY OF _Camellia sinensis_:**
 https://github.com/petermr/crops/blob/main/Camellia/eo_CAMSITps.xml
+
+**DICTIONARY OF _Solanum lycopersicum_:**
+[https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/eo_tomato.xml](https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/eo_tomato.xml)
 
 ### 3.4 Test the search tools with DICTIONARY against MINICORPUS
 The ami section is used to categories scientific articles into the following sections: front, body, back, floats, and groups. Sectioning downloaded files creates a tree structure for us, which aids in navigating the file's content. Sectioning is accomplished by executing the following command at the command prompt:
