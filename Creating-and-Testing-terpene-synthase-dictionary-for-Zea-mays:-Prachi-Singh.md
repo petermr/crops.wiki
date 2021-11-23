@@ -109,9 +109,6 @@ General syntax: ami –p <cproject><directory> search –dictionary <path>
 Amidict is a set of commands to create dictionary.
 General syntax: `amidict -v --dictionary eo_ZeaTPS --directory gene --input gene.txt create --informat list --outformats xml`
 
-![amidict](https://github.com/petermr/crops/blob/main/assets/prachi%20dictinary.png)
-
-**Figure 3: ami dictionary**
 ********************Wikidata********************
 
 Wikidata is a collaborative knowledge-based secondary database for structured data that is primarily used by the Wikimedia family of projects. Wikidata possesses numerous necessary characteristics for scientific knowledge, including multilingualism, human and machine editability, and a linked functionality approach.Wikidata is structured in triples and primarily consists of items, each of which has a label, a description, and an unlimited number of aliases. Items are uniquely identified by a Q followed by a number. All of this information is available in a variety of languages even if data originated in different languages. In wikidata, statements describe an item's detailed characteristics and are composed of a property and a value.
@@ -161,7 +158,7 @@ The format of dictionaries is straightforward and is best supported by XML or JS
 •	Header/Description: There are zero or more < desc >description elements in the header. These can include metadata about dates, maintenance, and provenance.
 •	Entry/Body: A dictionary's primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q-number), obviating the need for ongoing identifier maintenance.
 
-******For Zea mayscase:******
+******For Zea mays case:******
 
 I found 70 TPS after removing duplicates. 
 •	While creating the dictionary we have to follow some rules like:
@@ -204,7 +201,13 @@ The following results have been obtained from the aforementioned materials and m
 
 **Figure 8: ami section**
 
-***** **(ii) Results of ami search:******
+**(ii) Results of amidict**:  amidict creates dictionary into directory folder that is given in the command.
+
+![amidict](https://github.com/petermr/crops/blob/main/assets/prachi%20dictinary.png)
+
+**Figure 8: ami dictionary**
+
+***** **(iii) Results of ami search:******
 
 ami search returns the following results in the form of table, a histogram, and results
 for each folder.
