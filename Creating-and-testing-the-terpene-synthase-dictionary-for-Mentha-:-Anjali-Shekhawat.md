@@ -98,20 +98,20 @@ This required the following to run ami gui: Cloned the repositories of CEVOpen,
 
 ## Wikidata
 Wikidata is a collaborative knowledge-based secondary database for structured data that is primarily used by the Wikimedia family of projects. Wikidata possesses numerous necessary characteristics for scientific knowledge, including multilingualism, human and machine editability, and a linked functionality approach. Wikidata is structured in triples and primarily consists of items, each of which has a label, a description, and an unlimited number of aliases. Items are uniquely identified by a Q followed by a number. All of this information is available in a variety of languages even if data originated in different languages. In wikidata, statements describe an item's detailed characteristics and are composed of a property and a value.
-![https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/wikidata%20search.PNG](wikidata search)     
+![wikidata search](https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/wikidata%20search.PNG)  
 Figure 4: wikidata search
 
 The popular tools for searching and examining wikidata items are the Wikidata Query Service, Geneawiki, Reasonator, and Tree of life. Additionally, we can independently retrieve all data via the wikidata API.
 
 3.3 Wikidata: SPARQL query service
 The Wikidata Query Service is powered by SPARQL which is a semantic query language to formulate queries using knowledge databases. The pilot SPARQL endpoint included a graphical user interface for query construction. SPARQL enables the extraction of semantically rich data via queries composed of logical triple combinations. SPARQL operates on a knowledge graph database, such as Wikipedia, and enables the extraction of knowledge and information through the use of filters and constraints.
-![https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/Sparql%20new.png](wikidata sparql query)
+![wikidata sparql query service](https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/Sparql%20new.png)]
 **Figure 5 : Wikidata SPARQL query service**
 
 Basic workflow of the tools
 This is the process workflow for searching open repositories using linked data dictionaries, based on wikidata, retrieving metadata, and performing machine learning analysis to produce catalogs and knowledge graphs.
 
-
+![workflow](https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/workflow.PNG)
 
 **Figure 6: Workflow diagram**
 
