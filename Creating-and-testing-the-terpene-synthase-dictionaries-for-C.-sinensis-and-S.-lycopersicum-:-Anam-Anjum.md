@@ -60,7 +60,7 @@ https://github.com/petermr/CEVOpen/wiki/Mini-Project:-Phytochemical-ontologies-f
 
 ### 3.1 TOOLS AND DATABASES
 
-* **3.1.1 pygetpapers**
+**3.1.1 Pygetpapers**
 pygetpapers is created by Ayush Garg, . This software has been developed to interface with access to open scientific text repositories, make requests to those repositories, gather hits, and download the articles in a systematic and non-interactive manner, which is a python version of getpapers that helps text miners with their work.
 
 Primary URL: https://github.com/petermr/pygetpapers
@@ -80,7 +80,7 @@ Installation: https://github.com/petermr/pygetpapers/blob/main/README.md#6-inst
 
 * General syntax: `pygetpapers -q <"project title"> -o <output directory> -x<xml> -p<pdf> -k <number of papers required> -c <csv metadata file>`
 
-* **3.1.2 ami**
+**3.1.2 ami**
 
  ami turns documents into knowledge. It includes features tools for downloading scientific papers, processing documents into sections and XML, analyzing components (text, tables, diagrams), creating dictionaries, and searching. Ami is a novel toolkit for querying and analyzing a small-to-medium collection of documents, usually on local storage. ami is a declarative system comprised of commands and data modules and is written in Java.
 
@@ -90,19 +90,19 @@ Installation: https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
 2. Open the command line and git clone the repository ami3: git clone https://github.com/petermr/ami3
 3. In ami3 path, run the command: mvn install -Dmaven.test.skip=true
 
-* **(i) ami section**
+** ami section**
 Ami section is used to divide research papers into the following sections: front, body, back, floats, and groups. Sectioning downloaded files creates a tree structure for us, which aids in navigating the file's content. Sectioning is accomplished through the use of ami's section function. Which is executed via the command prompt.
 
 General syntax: `ami -p <cproject> section`
 
-* **(ii) ami search**
+** ami search**
 Ami search analyses and searches the keywords in the project repository, returning the term's frequency data table and the corpus's histogram.
 
 General syntax: ami –p <cproject><directory> search –dictionary <path>
 
 
 
-* **(iii) ami dict**
+** ami dict**
 Ami dict is a set of commands for converting the output of SPARQL endpoints to the dictionary format.
 
 * General syntax: `amidict -vv –dictionary <name of dictionary> --directory <Path of the directory folder> --input <SPARQL endpoint output name> create --informat wikisparqlxml --sparqlmap wikidataURL = item, name = itemLabel, term = itemLabel --transformName wikidataID=EXTRACT(wikidataURL,./(.))`
@@ -114,13 +114,16 @@ This required the following to run ami gui: Cloned the repositories of CEVOpen,
  **Figure 3: ami dictionary**
 
 ****Wikidata****
+
 Wikidata is a collaborative knowledge-based secondary database for structured data that is primarily used by the Wikimedia family of projects. Wikidata possesses numerous necessary characteristics for scientific knowledge, including multilingualism, human and machine editability, and a linked functionality approach. Wikidata is structured in triples and primarily consists of items, each of which has a label, a description, and an unlimited number of aliases. Items are uniquely identified by a Q followed by a number. All of this information is available in a variety of languages even if data originated in different languages. In wikidata, statements describe an item's detailed characteristics and are composed of a property and a value.
 ![wikidata search](https://github.com/petermr/crops/blob/main/assets/wikidata%20clear%20(2).png)
 
  **Figure 4: wikidata search**
+
 * The popular tools for searching and examining wikidata items are the Wikidata Query Service, Geneawiki, Reasonator, and Tree of life. Additionally, we can independently retrieve all data via the wikidata API.
 
-* **(i) Wikidata: SPARQL query service**
+**Wikidata: SPARQL query service**
+
 Wikidata Query Service enables the extraction of specific information from Wikidata's vast network of linked and structured data. SPARQL contains parameters such as SELECT returns values of variables or variable or expressions and results are table values, ASK to return true/false, DESCRIBE return a description of a resource, CONSTRUCT queries can build RDF triples/graphs.
 The Wikidata Query Service is powered by SPARQL which is a semantic query language to formulate queries using knowledge databases. The pilot SPARQL endpoint included a graphical user interface for query construction. SPARQL enables the extraction of semantically rich data via queries composed of logical triple combinations. SPARQL operates on a knowledge graph database, such as Wikipedia, and enables the extraction of knowledge and information through the use of filters and constraints.
 ![sparql](https://github.com/petermr/crops/blob/main/assets/sparql%20clear%20(2).png)
@@ -134,7 +137,7 @@ This is the process workflow for searching open repositories using linked data d
 
 ### 3.3 Methodology
 
-* **(i) Creation of Mini-Corpus "activity"**
+**Creation of Mini-Corpus "activity"**
 
 The named “pygetpapers”, was used to build a mini-corpus of open scientific literature on “TPS of Zea mays” from EuroPMC, a platform that offers free access to millions of articles in the field of biomedical science. This software is very quick to process (approximately 10 minutes), whereas downloading it individually could have taken 'n' number of hours. The command for the creation of the mini-corpus activity has been listed below:
 
@@ -148,12 +151,13 @@ As shown in the image below, this query aids in the creation of a corpus of 100 
 
  **Figure 7: Papers downloaded from EuroPMC using pygetpapers toolkit**
 
-* **(ii) Creation of Dictionary “activity”**
+**Creation of Dictionary “activity”**
 Dictionaries are collections of terms accompanied by supporting information such as descriptions, provenance, and most importantly, links to other terminological resources, most notably Wikidata. The purpose of the project's dictionaries is:
 * To identify words and phrases ("entities") within the documents.
 * To establish connections between their meaning and context ("ontologies").
 * To assemble a subset of terms that express a high-level concept of plant chemistry and properties.
-* **(iii) Structure of dictionary**
+
+**Structure of dictionary**
 The format of dictionaries is straightforward and is best supported by XML or JSON. This section defines specific elements and their associated attributes.
 * Dictionary/Title: This is the root element containing the title, and must be a single word and MUST be the filename's base.
 * Header/Description: There are zero or more < desc >description elements in the header. These can include metadata about dates, maintenance, and provenance.
@@ -178,7 +182,7 @@ Then lastly edit the dictionary with wikidata id. The activity dictionary provid
 * The wikidata ID & URL is the Wikidata item's identifier. It resolves to the following address: https://wikidata.org/wiki/wikidata>. A Wikidata item has a unique identifier, and the relationships and graphs are language-independent.
 * The Wikipedia page is referred to as Wikipedia. It is frequently used as the term (for single words). It may lack spaces and contain escaped punctuation. It resolves to the following address: https://en.wikipedia.org/wiki/wikipedia>.
 
-* **DICTIONARY OF Camellia sinensis:**
+**DICTIONARY OF Camellia sinensis:**
 https://github.com/petermr/crops/blob/main/Camellia/eo_CAMSITps.xml
 
 ### 3.4 Test the search tools with DICTIONARY against MINICORPUS
@@ -194,8 +198,9 @@ The following results have been obtained from the aforementioned materials and m
 
 **(i) Results of ami section**: Generally, the dataset is sectioned for greater precision. When the folder 'sections' was opened in the cProject directory after the successful completion of the ami section command, the directory's papers are divided into the following sections.
 ![ami_section](https://github.com/petermr/crops/blob/main/assets/ami%20section.png)
-> Figure 8: ami section
-* **(ii) Results of ami search:**
+ Figure 8: ami section
+
+**(ii) Results of ami search:**
 ami search returns the following results in the form of table, a histogram, and results
 for each folder.
 
