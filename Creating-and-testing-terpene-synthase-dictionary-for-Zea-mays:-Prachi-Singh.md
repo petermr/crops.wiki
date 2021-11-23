@@ -192,22 +192,26 @@ Ami search performs a search and analysis of the terms in the project repository
 For valuable insights, alternative dictionaries were used such as TPS Volatile plants, plant compounds, and chemicals to get the possible insights from the open scientific literature regarding the association between the various Terpene synthase with their medicinal activity. These Alternative dictionaries are available at the following link: https://github.com/petermr/crops
 
 # CHAPTER 4: RESULTS AND DISCUSSION
-#4.1 Results********
+# 4.1 Results
 
 The following results have been obtained from the aforementioned materials and methods, which enable to address the scientific question regarding Terpene synthase, Volatile plant compound  associated with them.
 
-**********Results of ami section**********: Generally, the dataset is sectioned for greater precision. When the folder 'sections' was opened in the cProject directory after the successful completion of the ami section command, the directory's papers are divided into the following sections.
+**Results of ami section**: 
+
+Generally, the dataset is sectioned for greater precision. When the folder 'sections' was opened in the cProject directory after the successful completion of the ami section command, the directory's papers are divided into the following sections.
 ![ami section](https://github.com/petermr/crops/blob/main/assets/ami%20section.png)
 
 **Figure 8: ami section**
 
-**(ii) Results of amidict**:  amidict creates dictionary into directory folder that is given in the command.
+**Results of amidict**:  
+
+amidict creates dictionary into directory folder that is given in the command.
 
 ![amidict](https://github.com/petermr/crops/blob/main/assets/prachi%20dictinary.png)
 
 **Figure 8: ami dictionary**
 
-***** **(iii) Results of ami search:******
+**Results of ami search:
 
 ami search returns the following results in the form of table, a histogram, and results
 for each folder.
