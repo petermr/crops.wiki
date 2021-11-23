@@ -98,7 +98,7 @@ This required the following to run ami gui: Cloned the repositories of CEVOpen,
 
 Wikidata
 Wikidata is a collaborative knowledge-based secondary database for structured data that is primarily used by the Wikimedia family of projects. Wikidata possesses numerous necessary characteristics for scientific knowledge, including multilingualism, human and machine editability, and a linked functionality approach. Wikidata is structured in triples and primarily consists of items, each of which has a label, a description, and an unlimited number of aliases. Items are uniquely identified by a Q followed by a number. All of this information is available in a variety of languages even if data originated in different languages. In wikidata, statements describe an item's detailed characteristics and are composed of a property and a value.
-      
+[wikidata search](https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/wikidata%20search.PNG)     
 Figure 4: wikidata search
 
 The popular tools for searching and examining wikidata items are the Wikidata Query Service, Geneawiki, Reasonator, and Tree of life. Additionally, we can independently retrieve all data via the wikidata API.
