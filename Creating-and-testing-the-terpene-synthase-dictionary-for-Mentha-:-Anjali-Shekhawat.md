@@ -108,14 +108,15 @@ The Wikidata Query Service is powered by SPARQL which is a semantic query langua
 ![wikidata sparql query service](https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/Sparql%20new.png)]
 **Figure 5 : Wikidata SPARQL query service**
 
-Basic workflow of the tools
+### Basic workflow of the tools
 This is the process workflow for searching open repositories using linked data dictionaries, based on wikidata, retrieving metadata, and performing machine learning analysis to produce catalogs and knowledge graphs.
 
 ![workflow](https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/workflow.PNG)
 
 **Figure 6: Workflow diagram**
 
-3.5 Methodology
+## 3.5 Methodology
+
 3.5.1 Creation of Mini-Corpus "menthaTPS"
 The tool named “pygetpapers”, was used to build a mini-corpus of open scientific literature on “TPS of Mentha” from EuroPMC, a platform that offers free access to millions of articles in the field of biomedical science. This software is very quick to process (approximately 10 minutes), whereas downloading it individually could have taken 'n' number of hours. The command for the creation of the mini-corpus activity has been listed below:
 `pygetpapers-q "terpene synthase volatile Mentha AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o menthaTPS -x -p`
@@ -136,6 +137,7 @@ As shown below, this query aids in the creation of a corpus of 100 research arti
 As shown in the image below, this query aids in the creation of a corpus of 100 research articles in full text and xml file format on a local machine.
 ![minicorpus](https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/minicorpus%20-%20Copy.PNG)
  Figure 6: Minicorpus
+
 3.5.2 Creation of Dictionary “eo_MenthaTPS”
 Dictionaries are collections of terms accompanied by supporting information such as descriptions, provenance, and most importantly, links to other terminological resources, most notably Wikidata. The purpose of the project's dictionaries is:
 •	To identify words and phrases ("entities") within the documents.
@@ -148,7 +150,7 @@ The format of dictionaries is straightforward and is best supported by XML or JS
 •	Header/Description: There are zero or more <desc>description elements in the header. These can include metadata about dates, maintenance, and provenance.
 •	Entry/Body: A dictionary's primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q-number), obviating the need for ongoing identifier maintenance.
 
-For Mentha case:
+****For Mentha case:
 I found 130 TPS after removing duplicates. 
 •	While creating the dictionary we have to follow some rules like:
 :- remove leading and trailing whitespace in attribute values:
