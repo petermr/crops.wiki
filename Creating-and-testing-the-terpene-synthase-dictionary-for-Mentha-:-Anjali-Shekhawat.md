@@ -118,16 +118,13 @@ This is the process workflow for searching open repositories using linked data d
 3.5 Methodology
 3.5.1 Creation of Mini-Corpus "menthaTPS"
 The tool named “pygetpapers”, was used to build a mini-corpus of open scientific literature on “TPS of Mentha” from EuroPMC, a platform that offers free access to millions of articles in the field of biomedical science. This software is very quick to process (approximately 10 minutes), whereas downloading it individually could have taken 'n' number of hours. The command for the creation of the mini-corpus activity has been listed below:
-
-The command pygetpapers initiate the process and -q refers to the query, which is to 
-
-
-be searched. The query is entered in inverted commas as is done in "(terpene synthase volatile Zea mays)". The next element is -o which refers to the output directory and the parameter that follows it in the name of the directory, which is an ZeaTPS in my case. Then, -x -p corresponds to xml and pdf files to be included in the search, was generated and is available at the following link: 
-https://github.com/petermr/crops/tree/main/Zea%20mays/ZeaTPS
-
-As shown below, this query aids in the creation of a corpus of 100 research articles in full text and xml file format on a local machine.
 `pygetpapers-q "terpene synthase volatile Mentha AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o menthaTPS -x -p`
 
+The command pygetpapers initiate the process and -q refers to the query, which is to be searched. The query is entered in inverted commas as is done in "(terpene synthase volatile mentha)". The next element is -o which refers to the output directory and the parameter that follows it in the name of the directory, which is an MenthaTPS in my case. Then, -x -p corresponds to xml and pdf files to be included in the search, was generated and is available at the following link: 
+[https://github.com/petermr/crops/blob/main/Mentha/eo_menthaTPS.xml](https://github.com/petermr/crops/blob/main/Mentha/eo_menthaTPS.xml)
+As shown below, this query aids in the creation of a corpus of 100 research articles in full text and xml file format on a local machine.
+`pygetpapers-q "terpene synthase volatile Mentha AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o menthaTPS -x -p`
+![pygetpapers](https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/pygetpa%20-%20Copy.PNG)
 
 **Figure 7: Papers downloaded from EuroPMC using pygetpapers toolkit**
 
@@ -136,36 +133,39 @@ As shown below, this query aids in the creation of a corpus of 100 research arti
 
 
 
-Creation of Dictionary “activity”
+As shown in the image below, this query aids in the creation of a corpus of 100 research articles in full text and xml file format on a local machine.
+![minicorpus](https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/minicorpus%20-%20Copy.PNG)
+ Figure 6: Minicorpus
+3.5.2 Creation of Dictionary “eo_MenthaTPS”
 Dictionaries are collections of terms accompanied by supporting information such as descriptions, provenance, and most importantly, links to other terminological resources, most notably Wikidata. The purpose of the project's dictionaries is:
-●To identify words and phrases ("entities") within the documents.
-●To establish connections between their meaning and context ("ontologies").
-●To assemble a subset of terms that express a high-level concept of plant chemistry and properties.
+•	To identify words and phrases ("entities") within the documents.
+•	To establish connections between their meaning and context ("ontologies").
+•	To assemble a subset of terms that express a high-level concept of plant chemistry and properties.
 
-Structure of dictionary
+3.5.3 Structure of dictionary
 The format of dictionaries is straightforward and is best supported by XML or JSON. This section defines specific elements and their associated attributes.
-●Dictionary/Title: This is the root element containing the title, and must be a single word and MUST be the filename's base.
-●Header/Description: There are zero or more < desc >description elements in the header. These can include metadata about dates, maintenance, and provenance.
-●Entry/Body: A dictionary's primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q-number), obviating the need for ongoing identifier maintenance.
+•	Dictionary/Title: This is the root element containing the title, and must be a single word and MUST be the filename's base.
+•	Header/Description: There are zero or more <desc>description elements in the header. These can include metadata about dates, maintenance, and provenance.
+•	Entry/Body: A dictionary's primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q-number), obviating the need for ongoing identifier maintenance.
 
-For mentha spp. case:
-I found  TPS after removing duplicates. 
-●While creating the dictionary we have to follow some rules like:
+For Mentha case:
+I found 130 TPS after removing duplicates. 
+•	While creating the dictionary we have to follow some rules like:
 :- remove leading and trailing whitespace in attribute values:
 <entry term=" abc " ... should be edited to <entry term="abc"
-:- remove whitespace in some hyphenated values: 
+:- remove whitespace in some hyphenated values:
 <entry term="beta- ocimene" should be: <entry term="beta-ocimene"
-●I used following commands to create an dictionary
+•	I used following commands to create dictionary
 amidict -v --dictionary eo_menthaTPS --directory gene --input gene.txt create --informat list --outformats xml
-●Create corpus using this command pygetpapers 
--q "terpene synthase TPS plant volatile" -o TPSvolatile -x -p -k <20>
+•	Create corpus using this command pygetpapers
+-q "terpene synthase TPS plant volatile" -o TPSvolatile -x -p -k <number of papers>
 
-Then lastly edit the dictionary with wikidata id. The activity dictionary provides the following attributes for biological activities, as well as metadata about the different entities as follows:
-●The description parameter defines a human-readable string that describes the entry. It is frequently generated directly from Wikidata and can be used for grouping or disambiguation purposes.
-●The name is the preferred name for the term. It is case-sensitive and frequently appears in the text; the name and term may or may not be synonymous.
-●The term is the entry's one-of-a-kind lexical string (word). Terms are always written in lowercase and begin with a letter. In documents, the term may or may not be the linguistic entity.
-●The wikidata ID & URL is the Wikidata item's identifier. It resolves to the following address: https://wikidata.org/wiki/wikidata>. A Wikidata item has a unique identifier, and the relationships and graphs are language-independent.
-●The Wikipedia page is referred to as Wikipedia. It is frequently used as the term (for single words). It may lack spaces and contain escaped punctuation. It resolves to the following address: https://en.wikipedia.org/wiki/wikipedia>.
+Then lastly edit the dictionary with wikidata id. The eo_menthaTPS dictionary provides the following attributes for biological activities, as well as metadata about the different entities as follows:
+•	The description parameter defines a human-readable string that describes the entry. It is frequently generated directly from Wikidata and can be used for grouping or disambiguation purposes.
+•	The name is the preferred name for the term. It is case-sensitive and frequently appears in the text; the name and term may or may not be synonymous.
+•	The term is the entry's one-of-a-kind lexical string (word). Terms are always written in lowercase and begin with a letter. In documents, the term may or may not be the linguistic entity.
+•	The wikidata ID & URL is the Wikidata item's identifier. It resolves to the following address: https://wikidata.org/wiki/wikidata>. A Wikidata item has a unique identifier, and the relationships and graphs are language-independent.
+•	The Wikipedia page is referred to as Wikipedia. It is frequently used as the term (for single words). It may lack spaces and contain escaped punctuation. It resolves to the following address: https://en.wikipedia.org/wiki/wikipedia>.
 
 DICTIONARY OF Mentha:
 [dictionary of mentha](https://github.com/petermr/crops/blob/main/Mentha/eo_menthaTPS.xml)
@@ -181,32 +181,25 @@ For valuable insights, alternative dictionaries were used such as TPS Volatile p
 
 CHAPTER 4: RESULTS AND DISCUSSION
 
-Results
-The following results have been obtained from the aforementioned materials and methods, which enable to address the scientific question regarding Terpene synthase, Volatile plant compound  associated with them.
-
-Results of ami section: Generally, the dataset is sectioned for greater precision. When the folder 'sections' was opened in the cProject directory after the successful completion of the ami section command, the directory's papers are divided into the following sections.
-
-**Figure 8: ami section.**
-
-
-
-
-
-Results of ami search: 
+4.1.3Results of ami search: 
 ami search returns the following results in the form of table, a histogram, and results
 for each folder.
 
+![ami search](https://github.com/petermr/crops/blob/cdcb70b02ffc6bbc5b3c398778e49ec1bfe3831f/assets/ami%20search.png)
 **Figure 9: ami search**
 
 The most fundamental output was the complete data table, which was a rectangular table with columns representing the searches and rows representing the papers. In a web browser, open full.dataTables.html appears as follows:
 ![https://github.com/petermr/crops/blob/main/assets/Full%20data%20table.png](Full data table)
-
 **Figure 10: Full Data Table**
 
-Discussion
-The results were obtained through fully automated metadata extraction from a corpus of open scientific literature on terpene synthase of Camellia sinensis and Solanum lycopersicum in the supported formats of xml and pdf using the pygetpapers toolkit, which divides the articles into various sections such as front, body, back, floats, and groups, each of which contains unique insights. The open scientific literature on Terpene synthase of Camellia sinensis and Solanum lycopersicum was analyzed using the ami search engine, which reveals associations between different TPS and Volatile compounds. The interpreted results describe the TPS of various crops like Camellia sinensis and Solanum lycopersicum. Thus it is of utmost importance to know the application range of these crops.  The major countries where some of these crops occur in China, India, Turkey. However, this information is available in the open scientific literature for future studies.
+4.2 Discussion
+The open scientific literature on terpene synthase of Mentha spp. was analyzedand TPS enzyme terms were extracted. For these TPS terms, wikidata ID, TPS nomenclature and synonyms were searched and added. Using the ami search engine, associations between different TPS and volatile compounds can be determined.The results were obtained through fully automated metadata extraction from a corpus of open scientific literature on terpene synthase of Mentha  in the supported formats of xml and pdf using theami toolkit, which divides the articles into various sections such as front, body, back, floats, and groups, each of which contains unique insights. With the advancement in genomics and metabolomics, number open scientific literature is getting flooded with numbers of papers mentioning terpenes, their activities and gene IDs. Therefore menthaTPS dictionary created here can be further improved with this information. 
+CHAPTER 5:CONCLUSION
+CEVOpen's overall goal is to strengthen open-source multiplatform tools for discovering, aggregating, cleaning, and semantically enriching scholarly documents that contain significant amounts of phytochemicals. This project's objective was to create an automated system capable of reading scientific literature and extracting its structure and meaning, with a particular emphasis on essential oils, the volatile component of a plant's phytochemistry. Open scientific literature is flooded with reports on oils extracted from specific plants, TPS of various crops, their methodology, chemical composition, and biological and medicinal activities. Manual and automated metadata analysis on this open scientific literature extracted TPS enzyme information and menthaTPS dictionary was created and successfully tested.
 
-CONCLUSION
-CEVOpen's overall goal is to empower open-source multiplatform tools for discovering, aggregating, cleaning, and semantically enriching scholarly documents that contain significant amounts of phytochemicals. This project's objective was to create an automated system capable of reading scientific literature and extracting its structure and meaning, with a particular emphasis on essential oils, the volatile component of a plant's phytochemistry. Thousands of articles in the current scientific literature report on oils extracted from specific plants, TPS of various crops, their methodology, chemical composition, and biological and medicinal activities. These articles were retrieved to extract phytochemical data and correlate it to medicinal activity with the extension of the semantic dictionaries for compounds and plants. This was possible because a dictionary search was created to analyze scientific literature and to solve this problem, a corpus of TPSVolatile was created, and all methods were performed and appropriate results were determined with the assistance of pygetpapers. The project's major findings were based on a key element of phytochemistry open-source literature on Terpene synthase of plants and compounds with their chemical properties.The project's future direction will be towards text mining of open scientific literature for a multilingual semantic atlas of volatile phytochemistry, which will include text categorization, clustering, entity extraction, document summarization, sentiment analysis, and entity-relationship modeling using various machine learning perspectives.
+These TPS dictionaries further can be explored tocorrelate with other important dictionaries such as eo_plant, plant_compound and plant_material_history. The project's future direction will be towards text mining of open scientific literature for a multilingual semantic atlas of volatile phytochemistry, which will include text categorization, clustering, entity extraction, document summarization, sentiment analysis and entity-relationship modelling using various machine learning perspectives.
+
+
+
 
 
