@@ -1,7 +1,6 @@
-# Name: Anjali Shekhawat
-  -Affiliation: 
-  -Funding by : DST-KARYA, Rajasthan
-  - Department of Botany, New Campus, Jai Narain Vyas University, Jodhpur, Rajasthan
+# NAME: Anjali Shekhawat
+- **Affiliation:**  Department of Botany, New Campus, Jai Narain Vyas University, Jodhpur, Rajasthan, India.    
+- **Funding by:** DST KARYA, Rajasthan.
 
 # OBJECTIVES:
 
@@ -17,10 +16,13 @@ Terpene synthase (TPS) enzymes from these 2 pathways play a crucial role in modi
 
 
 **1.1 CEVOpen:**
-CEVOpen (ContentMine, EssoilDB, and Verriclear) are the three organizations that have started this project which is an OpenNotebook to facilitate the scientific approach which contains all primary records of research projects that are stored on any type of data portal that makes them publicly accessible as they are created. CEVOpen project aims to develop coherent knowledge tools and resources for automatic conversion of the open scientific literature to a semantic atlas of plant chemistry and properties..
-* ContentMine (https://github.com/petermr/contentMine): ContentMine uses machines to automatically extract and interpret content from the literature. ContentMine works on the philosophy of creating an open resource for everyone which is also created by everyone.ContentMine was funded by the Shuttleworth Foundation (Fellowship to Peter Murray-Rust, University of Cambridge, UK). 
-* EssoilDB (http://www.nipgr.ac.in/Essoildb/): The ESSential OIL DataBase (Dr. Gitanjali Yadav, NIPGR, New Delhi, India) is a knowledge resource for plant's volatile emissions, containing experimental records of essential oil composition data, from published reports.
-* Verriclear (https://verriclear.com/): Verriclear Natural Skin Essentials Ltd., an innovative developer of phytotherapy skincare products derived from bioactive plant extracts from around the world. Verriclear was founded by Emanuel Faria, creates 100% plant-based natural skincare formulations for skin conditions.
+CEVOpen (ContentMine, EssoilDB, and Verriclear) are the three organizations that have started this project which is an OpenNotebook to facilitate the scientific approach which contains all primary records of research projects that are stored on any type of data portal that makes them publicly accessible as they are created. CEVOpen project aims to develop coherent knowledge tools and resources for automatic conversion of the open scientific literature to a semantic atlas of plant chemistry and properties.
+
+* **ContentMine** (https://github.com/petermr/contentMine): ContentMine uses machines to automatically extract and interpret content from the literature. ContentMine works on the philosophy of creating an open resource for everyone which is also created by everyone.ContentMine was funded by the Shuttleworth Foundation (Fellowship to Peter Murray-Rust, University of Cambridge, UK). 
+
+* **EssoilDB** (http://www.nipgr.ac.in/Essoildb/): The ESSential OIL DataBase (Dr. Gitanjali Yadav, NIPGR, New Delhi, India) is a knowledge resource for plant's volatile emissions, containing experimental records of essential oil composition data, from published reports.
+
+* **Verriclear** (https://verriclear.com/): Verriclear Natural Skin Essentials Ltd., an innovative developer of phytotherapy skincare products derived from bioactive plant extracts from around the world. Verriclear was founded by Emanuel Faria, creates 100% plant-based natural skincare formulations for skin conditions.
 
 **OPEN LITERATURE**
 Using EuropePMC and ContentMine's getpapers/ami up to 10,000 articles on essential oils are available. These report some/all of:
@@ -33,11 +35,13 @@ Using EuropePMC and ContentMine's getpapers/ami up to 10,000 articles on essen
 Nowadays modern medication use large scales of terpene for various treatment drugs (Franklin et al. 2001). There are commonly used plants like tea (Melaleuca alternifolia), thyme, Cannabis, citrus fruits (lemon, orange, mandarin), mint etc. that provide wide range of medicinal values (Perry et al. 2000). Terpene is also used to enhance skin penetration, prevent inflammatory diseases (Franklin et al. 2001). Tea tree oil is a volatile essential oil and is famous for its antimicrobial properties, and acts as the active ingredient that is used to treat cutaneous infections (Carson et al. 2006). Tea tree oil has increased in popularity in recent years when it comes to alternative medicine (Perry et al. 2000). This plant contains many medicinal properties like anticancer, antimicrobial, antifungal, antiviral, antihyperglycemic, analgesic, anti-inflammatory, and antiparasitic (Franklin et al. 2001).
 
 ## CHAPTER 2: LITERATURE REVIEW
+
 **Terpene volatile compound:** 
 Terpenoids are structurally diverse and the most abundant plant secondary metabolites, playing an important role in plant life through direct and indirect plant defenses, by attracting pollinators and through different interactions between the plants and their environment. Terpenoids play several physiological and ecological functions in plant life through direct and indirect plant defenses and also in human society because of their enormous applications in the pharmaceutical, food and cosmetics industries. Through the aid of genetic engineering its role can by magnified to broad spectrum by improving genetic ability of crop plants, enhancing the aroma quality of fruits and flowers and the production of pharmaceutical terpenoids contents in medicinal plants. Terpenoids are also significant because of their enormous applications in the pharmaceutical, food and cosmetics industries. Due to their broad distribution and functional versatility, efforts are being made to decode the biosynthetic pathways and comprehend the regulatory mechanisms of terpenoids. Moreover, we discuss the multiple functions of the terpene synthase genes (TPS), their interaction with the surrounding environment and the use of genetic engineering for terpenoid production in model plants. Here, we also provide an overview of the significance of terpenoid metabolic engineering in crop protection, plant reproduction and plant metabolic engineering approaches for pharmaceutical terpenoids production and future scenarios in agriculture, which call for sustainable production platforms by improving different plant traits. This review summarizes the recent advances in biosynthetic pathways, including the spatiotemporal, transcriptional and post-transcriptional regulatory mechanisms.
 Terpene synthase Nomenclature of Camellia sinensis and Solanum lycopersicum:
 * ![Mentha tps](https://github.com/petermr/crops/blob/6c08bc4abc383f6789048402e44c4eeb8dc80bc0/assets/menthatps.PNG)
-Figure 1: TPS from mentha
+
+**Figure 1: TPS from mentha**
 
 
 **Test the search tools with DICTIONARY against MINICORPUS:**
@@ -53,6 +57,7 @@ Here the link for previous work done by Radhu Ladani wikipage
 https://github.com/petermr/CEVOpen/wiki/Mini-Project:-Phytochemical-ontologies-for-analyzing-the-literature-on-essential-oils
 
 ## CHAPTER 3: MATERIALS AND METHODS
+
 **TOOLS AND DATABASES**
 * **pygetpapers**
 pygetpapers is created by Ayush Garg, . This software has been developed to interface with access to open scientific text repositories, make requests to those repositories, gather hits, and download the articles in a systematic and non-interactive manner, which is a python version of getpapers that helps text miners with their work.
@@ -65,7 +70,7 @@ Installation: https://github.com/petermr/pygetpapers/blob/main/README.md#6-inst
 Run the command pygetpapers in the command line to check the successful installation and it gives the command option used for getpapers as below:
 ![screenshot1](https://github.com/petermr/crops/blob/main/assets/screenshot1.png)
 
-* Figure 2: Pygetpapers usage
+* **Figure 2: Pygetpapers usage**
 
 General syntax: `pygetpapers -q <"project title"> -o <output directory> -x<xml> -p<pdf> -k <number of papers required> -c <csv metadata file>`
 
@@ -92,28 +97,29 @@ Ami dict is a set of commands for converting the output of SPARQL endpoints to t
 * General syntax: `amidict -vv –dictionary <name of dictionary> --directory <Path of the directory folder> --input <SPARQL endpoint output name> create --informat wikisparqlxml --sparqlmap wikidataURL = item, name = itemLabel, term = itemLabel --transformName wikidataID=EXTRACT(wikidataURL,./(.))`
 
 This required the following to run ami gui: Cloned the repositories of CEVOpen, dictionary, and openDiagram. To modify the source code in accordance with the HOME directory of the system. The file should be saved in the same directory as the previous one and executed via the command line. After running the command python ami gui.py on path openDiagram\physchem\python the command line, the following window is displayed.
-![dictionary](https://github.com/petermr/crops/blob/ad5417b2eca185647ebe4cb5893f9a890f92bd3f/assets/mentha%20dict.PNG)
-Figure 3: ami dict window
+![dictionary](https://github.com/petermr/crops/blob/ad5417b2eca185647ebe4cb5893f9a890f92bd3f/assets/mentha%20dict.PNG)\
+
+**Figure 3: ami dict window**
 
 Wikidata
 Wikidata is a collaborative knowledge-based secondary database for structured data that is primarily used by the Wikimedia family of projects. Wikidata possesses numerous necessary characteristics for scientific knowledge, including multilingualism, human and machine editability, and a linked functionality approach. Wikidata is structured in triples and primarily consists of items, each of which has a label, a description, and an unlimited number of aliases. Items are uniquely identified by a Q followed by a number. All of this information is available in a variety of languages even if data originated in different languages. In wikidata, statements describe an item's detailed characteristics and are composed of a property and a value.
       
 Figure 4: wikidata search
+
 The popular tools for searching and examining wikidata items are the Wikidata Query Service, Geneawiki, Reasonator, and Tree of life. Additionally, we can independently retrieve all data via the wikidata API.
 
 Wikidata: SPARQL query service
 Wikidata Query Service enables the extraction of specific information from Wikidata's vast network of linked and structured data. SPARQL contains parameters such as SELECT returns values of variables or variable or expressions and results are table values, ASK to return true/false, DESCRIBE return a description of a resource, CONSTRUCT queries can build RDF triples/graphs.
 The Wikidata Query Service is powered by SPARQL which is a semantic query language to formulate queries using knowledge databases. The pilot SPARQL endpoint included a graphical user interface for query construction. SPARQL enables the extraction of semantically rich data via queries composed of logical triple combinations. SPARQL operates on a knowledge graph database, such as Wikipedia, and enables the extraction of knowledge and information through the use of filters and constraints.
 
-Figure 5 : Wikidata SPARQL query service
-
+**Figure 5 : Wikidata SPARQL query service**
 
 Basic workflow of the tools
 This is the process workflow for searching open repositories using linked data dictionaries, based on wikidata, retrieving metadata, and performing machine learning analysis to produce catalogs and knowledge graphs.
 
 
 
-Figure 6: Workflow diagram.
+**Figure 6: Workflow diagram**
 
 Methodology
 Creation of Mini-Corpus "activity"
@@ -126,7 +132,7 @@ As shown in the image below, this query aids in the creation of a corpus of 100 
 
 
 
-Figure 7: Papers downloaded from EuroPMC using pygetpapers toolkit.
+**Figure 7: Papers downloaded from EuroPMC using pygetpapers toolkit**
 
 
 
@@ -177,12 +183,13 @@ ami -p "TPSvolatile" search --dictionary eo_Gene.xml
 For valuable insights, alternative dictionaries were used such as TPS Volatile plants, plant compounds, and chemicals to get the possible insights from the open scientific literature regarding the association between the various Terpene synthase with their medicinal activity. These Alternative dictionaries are available at the following link: https://github.com/petermr/crops
 
 CHAPTER 4: RESULTS AND DISCUSSION
+
 Results
 The following results have been obtained from the aforementioned materials and methods, which enable to address the scientific question regarding Terpene synthase, Volatile plant compound  associated with them.
 
 Results of ami section: Generally, the dataset is sectioned for greater precision. When the folder 'sections' was opened in the cProject directory after the successful completion of the ami section command, the directory's papers are divided into the following sections.
 
-Figure 8: ami section.
+**Figure 8: ami section.**
 
 
 
@@ -192,12 +199,12 @@ Results of ami search:
 ami search returns the following results in the form of table, a histogram, and results
 for each folder.
 
-Figure 9: ami search
+**Figure 9: ami search**
 
 The most fundamental output was the complete data table, which was a rectangular table with columns representing the searches and rows representing the papers. In a web browser, open full.dataTables.html appears as follows:
 ![https://github.com/petermr/crops/blob/main/assets/Full%20data%20table.png](Full data table)
 
-Figure 10: Full Data Table
+**Figure 10: Full Data Table**
 
 Discussion
 The results were obtained through fully automated metadata extraction from a corpus of open scientific literature on terpene synthase of Camellia sinensis and Solanum lycopersicum in the supported formats of xml and pdf using the pygetpapers toolkit, which divides the articles into various sections such as front, body, back, floats, and groups, each of which contains unique insights. The open scientific literature on Terpene synthase of Camellia sinensis and Solanum lycopersicum was analyzed using the ami search engine, which reveals associations between different TPS and Volatile compounds. The interpreted results describe the TPS of various crops like Camellia sinensis and Solanum lycopersicum. Thus it is of utmost importance to know the application range of these crops.  The major countries where some of these crops occur in China, India, Turkey. However, this information is available in the open scientific literature for future studies.
