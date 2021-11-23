@@ -47,7 +47,8 @@ Terpenoids play several physiological and ecological functions in plant life thr
 * **Terpene synthase Nomenclature of Zea mays:**
 ![TPS](https://github.com/petermr/crops/blob/main/assets/ZEA%20NOMENCLATURE.jpg)
 ![table](https://github.com/petermr/crops/blob/main/assets/table%20of%20zea.jpg)
-> Figure 1: TPS from Zea mays
+
+ **Figure 1: TPS from Zea mays**
 
 **************Test the search tools with DICTIONARY against MINICORPUS**************:
 
@@ -78,7 +79,9 @@ Run the command pygetpapers in the command line to check the successful installa
 ![screenshot 1](https://github.com/petermr/crops/blob/main/assets/screenshot1.png)
 ![screenshot2](https://github.com/petermr/crops/blob/main/assets/screenshot2.png)
 ![screenshot3](https://github.com/petermr/crops/blob/main/assets/screeshot2.png)
-> Figure 2: Pygetpapers usage
+
+ **Figure 2: Pygetpapers usage**
+
 * General syntax: `pygetpapers -q <"project title"> -o <output directory> -x<xml> -p<pdf> -k <number of papers required> -c <csv metadata file>`
 
 **********ami**********
@@ -108,24 +111,31 @@ Ami dict is a set of commands for converting the output of SPARQL endpoints to t
 
 This required the following to run ami gui: Cloned the repositories of CEVOpen, dictionary, and openDiagram. To modify the source code in accordance with the HOME directory of the system. The file should be saved in the same directory as the previous one and executed via the command line. After running the command python ami gui.py on path openDiagram\physchem\python the command line, the following window is displayed.
 ![amidict](https://github.com/petermr/crops/blob/main/assets/prachi%20dictinary.png)
-> Figure 3: ami dictionary
+
+**Figure 3: ami dictionary**
 ********************Wikidata********************
 
 Wikidata is a collaborative knowledge-based secondary database for structured data that is primarily used by the Wikimedia family of projects. Wikidata possesses numerous necessary characteristics for scientific knowledge, including multilingualism, human and machine editability, and a linked functionality approach.Wikidata is structured in triples and primarily consists of items, each of which has a label, a description, and an unlimited number of aliases. Items are uniquely identified by a Q followed by a number. All of this information is available in a variety of languages even if data originated in different languages. In wikidata, statements describe an item's detailed characteristics and are composed of a property and a value.
 ![wikidata search](https://github.com/petermr/crops/blob/main/assets/wikidata%20(2).png)
-> Figure 4: wikidata search
+ 
+**Figure 4: wikidata search**
+
 The popular tools for searching and examining wikidata items are the Wikidata Query Service, Geneawiki, Reasonator, and Tree of life. Additionally, we can independently retrieve all data via the wikidata API.
 
 **********************Wikidata: SPARQL query service**********************
 The Wikidata Query Service is powered by SPARQL which is a semantic query language to formulate queries using knowledge databases. The pilot SPARQL endpoint included a graphical user interface for query construction. SPARQL enables the extraction of semantically rich data via queries composed of logical triple combinations. SPARQL operates on a knowledge graph database, such as Wikipedia, and enables the extraction of knowledge and information through the use of filters and constraints.
 ![sparql](https://github.com/petermr/crops/blob/main/assets/Sparql%20new.png)
-> Figure 5 : Wikidata SPARQL query service
+
+**Figure 5 : Wikidata SPARQL query service**
+
 Wikidata Query Service enables the extraction of specific information from Wikidata's vast network of linked and structured data. SPARQL contains parameters such as SELECT returns values of variables or variable or expressions and results are table values, ASK to return true/false, DESCRIBE return a description of a resource, CONSTRUCT queries can build RDF triples/graphs.
 
 **************Basic workflow of the tools**************
 This is the process workflow for searching open repositories using linked data dictionaries, based on wikidata, retrieving metadata, and performing machine learning analysis to produce catalogs and knowledge graphs.
 ![workflow](https://github.com/petermr/crops/blob/main/assets/workflow.PNG)
-> Figure 6: Workflow diagram
+
+**Figure 6: Workflow diagram**
+
 **************Methodology**************
 ************Creation of Mini-Corpus "activity"************
 
@@ -135,7 +145,9 @@ The tool named “pygetpapers”, was used to build a mini-corpus of open scient
 
 As shown in the image below, this query aids in the creation of a corpus of 100 research articles in full text and xml file format on a local machine.
 ![pyget](https://github.com/petermr/crops/blob/main/assets/pygetpa%20-%20Copy.PNG)
-> Figure 7: Papers downloaded from EuroPMC using pygetpapers toolkit
+ 
+**Figure 7: Papers downloaded from EuroPMC using pygetpapers toolkit**
+
 ********Creation of Dictionary “activity”********
 
 Dictionaries are collections of terms accompanied by supporting information such as descriptions, provenance, and most importantly, links to other terminological resources, most notably Wikidata. The purpose of the project's dictionaries is:
@@ -190,17 +202,21 @@ The following results have been obtained from the aforementioned materials and m
 
 **********Results of ami section**********: Generally, the dataset is sectioned for greater precision. When the folder 'sections' was opened in the cProject directory after the successful completion of the ami section command, the directory's papers are divided into the following sections.
 ![ami section](https://github.com/petermr/crops/blob/main/assets/ami%20section.png)
-> Figure 8: ami section
+
+**Figure 8: ami section**
+
 ***** **(ii) Results of ami search:******
 
 ami search returns the following results in the form of table, a histogram, and results
 for each folder.
 ![ami search](https://github.com/petermr/crops/blob/main/assets/ami%20search.png)
-> Figure 9: ami search
+
+**Figure 9: ami search**
 
 The most fundamental output was the complete data table, which was a rectangular table with columns representing the searches and rows representing the papers. In a web browser, open full.dataTables.html appears as follows:
 ![full data table](https://github.com/petermr/crops/blob/main/assets/zea%20tps%20full%20DT.PNG)
-> Figure 10: Full Data Table
+ 
+**Figure 10: Full Data Table**
 
 The results were obtained through fully automated metadata extraction from a corpus of open scientific literature on terpene synthase of Zea mays in the supported formats of xml and pdf using the pygetpapers toolkit, which divides the articles into various sections such as front, body, back, floats, and groups, each of which contains unique insights. The open scientific literature on Terpene synthase of Zea mays was analyzed using the ami search engine, which reveals associations between different TPS and Volatile compounds.The interpreted results describe the TPS of various crops like Zea mays. Thus it is of utmost importance to know the application range of these crops.  The major countries where some of these crops occur in China, India, Turkey. However, this information is available in the open scientific literature for future studies.
 
