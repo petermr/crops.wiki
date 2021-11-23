@@ -115,15 +115,18 @@ This is the process workflow for searching open repositories using linked data d
 
 **Figure 6: Workflow diagram**
 
-Methodology
-Creation of Mini-Corpus "activity"
-The tool named “pygetpapers”, was used to build a mini-corpus of open scientific literature on “TPS of Camellia sinensis and Solanum lycopersicum” from EuroPMC, a platform that offers free access to millions of articles in the field of biomedical science. This software is very quick to process (approximately 10 minutes), whereas downloading it individually could have taken 'n' number of hours. The command for the creation of the mini-corpus activity has been listed below:
--q "terpene synthase volatile Camellia sinensis  AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o camelliaTPS -x -p
+3.5 Methodology
+3.5.1 Creation of Mini-Corpus "menthaTPS"
+The tool named “pygetpapers”, was used to build a mini-corpus of open scientific literature on “TPS of Mentha” from EuroPMC, a platform that offers free access to millions of articles in the field of biomedical science. This software is very quick to process (approximately 10 minutes), whereas downloading it individually could have taken 'n' number of hours. The command for the creation of the mini-corpus activity has been listed below:
 
-The command pygetpapers initiate the process and -q refers to the query, which is to be searched. The query is entered in inverted commas as is done in "(terpene synthase volatile Camellia sinensis )". The next element is -o which refers to the output directory and the parameter that follows it in the name of the directory, which is an CAMSITps in my case. Then, -x -p corresponds to xml and pdf files to be included in the search, was generated and is available at the following link: https://github.com/petermr/CEVOpen/tree/master/minicorpora/activity
+The command pygetpapers initiate the process and -q refers to the query, which is to 
 
-As shown in the image below, this query aids in the creation of a corpus of 100 research articles in full text and xml file format on a local machine.
 
+be searched. The query is entered in inverted commas as is done in "(terpene synthase volatile Zea mays)". The next element is -o which refers to the output directory and the parameter that follows it in the name of the directory, which is an ZeaTPS in my case. Then, -x -p corresponds to xml and pdf files to be included in the search, was generated and is available at the following link: 
+https://github.com/petermr/crops/tree/main/Zea%20mays/ZeaTPS
+
+As shown below, this query aids in the creation of a corpus of 100 research articles in full text and xml file format on a local machine.
+`pygetpapers-q "terpene synthase volatile Mentha AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o menthaTPS -x -p`
 
 
 **Figure 7: Papers downloaded from EuroPMC using pygetpapers toolkit**
