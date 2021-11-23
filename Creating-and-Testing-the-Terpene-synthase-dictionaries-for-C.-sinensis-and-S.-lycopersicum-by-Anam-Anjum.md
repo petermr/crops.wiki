@@ -89,8 +89,7 @@ Ami dict is a set of commands for converting the output of SPARQL endpoints to t
 This required the following to run ami gui: Cloned the repositories of CEVOpen, dictionary, and openDiagram. To modify the source code in accordance with the HOME directory of the system. The file should be saved in the same directory as the previous one and executed via the command line. After running the command python ami gui.py on path openDiagram\physchem\python the command line, the following window is displayed.
 ![ami_dictionary](https://github.com/petermr/crops/blob/main/assets/ami%20dict.PNG)
 > Figure 3: ami dictionary
-
-* **3.1.3 Wikidata**
+****Wikidata****
 Wikidata is a collaborative knowledge-based secondary database for structured data that is primarily used by the Wikimedia family of projects. Wikidata possesses numerous necessary characteristics for scientific knowledge, including multilingualism, human and machine editability, and a linked functionality approach. Wikidata is structured in triples and primarily consists of items, each of which has a label, a description, and an unlimited number of aliases. Items are uniquely identified by a Q followed by a number. All of this information is available in a variety of languages even if data originated in different languages. In wikidata, statements describe an item's detailed characteristics and are composed of a property and a value.
 ![wikidata search](https://github.com/petermr/crops/blob/main/assets/wikidata%20(2).png)
 > Figure 4: wikidata search
@@ -107,12 +106,15 @@ This is the process workflow for searching open repositories using linked data d
 > Figure 6: Workflow diagram.
 ### 3.3 Methodology
 * **(i) Creation of Mini-Corpus "activity"**
-The tool named “pygetpapers”, was used to build a mini-corpus of open scientific literature on “TPS of Camellia sinensis and Solanum lycopersicum” from EuroPMC, a platform that offers free access to millions of articles in the field of biomedical science. This software is very quick to process (approximately 10 minutes), whereas downloading it individually could have taken 'n' number of hours. The command for the creation of the mini-corpus activity has been listed below:
-`-q "terpene synthase volatile Camellia sinensis  AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o camelliaTPS -x -p`
 
-* The command pygetpapers initiate the process and -q refers to the query, which is to be searched. The query is entered in inverted commas as is done in "(terpene synthase volatile Camellia sinensis )". The next element is -o which refers to the output directory and the parameter that follows it in the name of the directory, which is an CAMSITps in my case. Then, -x -p corresponds to xml and pdf files to be included in the search, was generated and is available at the following link: https://github.com/petermr/CEVOpen/tree/master/minicorpora/activity
+The named “pygetpapers”, was used to build a mini-corpus of open scientific literature on “TPS of Zea mays” from EuroPMC, a platform that offers free access to millions of articles in the field of biomedical science. This software is very quick to process (approximately 10 minutes), whereas downloading it individually could have taken 'n' number of hours. The command for the creation of the mini-corpus activity has been listed below:
+
+`-q "terpene synthase volatile Zea mays AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o ZeaTPS -x -p`
+
+The command pygetpapers initiate the process and -q refers to the query, which is to be searched. The query is entered in inverted commas as is done in "(terpene synthase volatile Zea mays)". The next element is -o which refers to the output directory and the parameter that follows it in the name of the directory, which is an ZeaTPS in my case. Then, -x -p corresponds to xml and pdf files to be included in the search, was generated and is available at the following link: https://github.com/petermr/CEVOpen/tree/master/minicorpora/activity
 
 As shown in the image below, this query aids in the creation of a corpus of 100 research articles in full text and xml file format on a local machine.
+
 ![pygetpapers](https://github.com/petermr/crops/blob/main/assets/pygetpa%20-%20Copy.PNG)
 > Figure 7: Papers downloaded from EuroPMC using pygetpapers toolkit.
 * **(ii) Creation of Dictionary “activity”**
