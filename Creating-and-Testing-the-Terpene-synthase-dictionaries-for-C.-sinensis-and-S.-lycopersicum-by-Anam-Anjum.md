@@ -2,7 +2,7 @@
   - **Affiliation:**  J.D.B. Girls Govt. College, University of Kota, Kota, Rajasthan, India.    
   - **Funding by:** DST KARYA, Rajasthan.
 
-# OBJECTIVES:
+## OBJECTIVES:
 
  The present research work entitled “Creating and Testing the Terpene synthase dictionaries” was conducted remotely at CEVOpen, an online platform at the interface of National Institute of Plant Genome Research (NIPGR), India and the University of Cambridge, U.K. with the following objectives:-
 
