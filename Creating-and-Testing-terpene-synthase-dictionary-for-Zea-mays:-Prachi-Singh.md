@@ -220,7 +220,6 @@ The most fundamental output was the complete data table, which was a rectangular
  
 **Figure 10: Full Data Table**
 
-The results were obtained through fully automated metadata extraction from a corpus of open scientific literature on terpene synthase of Zea mays in the supported formats of xml and pdf using the pygetpapers toolkit, which divides the articles into various sections such as front, body, back, floats, and groups, each of which contains unique insights. The open scientific literature on Terpene synthase of Zea mays was analyzed using the ami search engine, which reveals associations between different TPS and Volatile compounds.The interpreted results describe the TPS of various crops like Zea mays. Thus it is of utmost importance to know the application range of these crops.  The major countries where some of these crops occur in China, India, Turkey. However, this information is available in the open scientific literature for future studies.
 
 # **4.2 DISCUSSION**
 
