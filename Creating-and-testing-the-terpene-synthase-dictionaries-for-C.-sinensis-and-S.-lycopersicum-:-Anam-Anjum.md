@@ -103,9 +103,6 @@ Amidict is a set of commands to create dictionary.
 
 General syntax: `amidict -v --dictionary eo_CamelliaTPS --directory gene --input gene.txt create --informat list --outformats xml`
 
-![ami_dictionary](https://github.com/petermr/crops/blob/main/assets/ami%20dict%20(2).png)
-
- **Figure 3: ami dictionary**
 
 ****Wikidata****
 
@@ -194,7 +191,13 @@ The following results have been obtained from the aforementioned materials and m
 ![ami_section](https://github.com/petermr/crops/blob/main/assets/ami%20section.png)
  Figure 8: ami section
 
-**(ii) Results of ami search:**
+**(ii) Results of amidict**:  amidict creates dictionary into directory folder that is given in the command.
+
+![ami_dictionary](https://github.com/petermr/crops/blob/main/assets/ami%20dict%20(2).png)
+
+ **Figure 3: ami dictionary**
+
+**(iii) Results of ami search:**
 ami search returns the following results in the form of table, a histogram, and results
 for each folder.
 
