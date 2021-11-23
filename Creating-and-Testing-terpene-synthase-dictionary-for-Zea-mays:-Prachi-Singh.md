@@ -46,7 +46,7 @@ Terpenoids play several physiological and ecological functions in plant life thr
 
 * **Terpene synthase Nomenclature of Zea mays:**
 ![TPS](https://github.com/petermr/crops/blob/main/assets/ZEA%20NOMENCLATURE.jpg)
-![TABLE](https://github.com/petermr/crops/blob/main/assets/TABLE%20OF%20ZEA.png)
+![TABLE](https://github.com/petermr/crops/blob/main/assets/TABLE%20OF%20ZEA%20(2).png)
 
  **Figure 1: TPS from Zea mays**
 
