@@ -144,7 +144,7 @@ As shown in the image below, this query aids in the creation of a corpus of 100 
  
 **Figure 7: Papers downloaded from EuroPMC using pygetpapers toolkit**
 
-********Creation of Dictionary “activity”********
+********Creation of Dictionary “eo_ZeaTPS”********
 
 Dictionaries are collections of terms accompanied by supporting information such as descriptions, provenance, and most importantly, links to other terminological resources, most notably Wikidata. The purpose of the project's dictionaries is:
 •	To identify words and phrases ("entities") within the documents.
