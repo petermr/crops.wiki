@@ -100,14 +100,9 @@ Ami search analyses and searches the keywords in the project repository, returni
 
 General syntax: ami –p <cproject><directory> search –dictionary <path>
 
-
-
-** amidict**
-Amidict is a set of commands for converting the output of SPARQL endpoints to the dictionary format.
-
-* General syntax: `amidict -vv –dictionary <name of dictionary> --directory <Path of the directory folder> --input <SPARQL endpoint output name> create --informat wikisparqlxml --sparqlmap wikidataURL = item, name = itemLabel, term = itemLabel --transformName wikidataID=EXTRACT(wikidataURL,./(.))`
-
-This required the following to run ami gui: Cloned the repositories of CEVOpen, dictionary, and openDiagram. To modify the source code in accordance with the HOME directory of the system. The file should be saved in the same directory as the previous one and executed via the command line. After running the command python ami gui.py on path openDiagram\physchem\python the command line, the amigui window is displayed.
+* **(iii) amidict**
+Amidict is a set of commands to create dictionary.
+General syntax: `amidict -v --dictionary eo_CamelliaTPS --directory gene --input gene.txt create --informat list --outformats xml`
 
 ![ami_dictionary](https://github.com/petermr/crops/blob/main/assets/ami%20dict%20(2).png)
 
