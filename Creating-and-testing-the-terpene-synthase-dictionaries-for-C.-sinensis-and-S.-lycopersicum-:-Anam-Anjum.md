@@ -109,13 +109,13 @@ Ami dict is a set of commands for converting the output of SPARQL endpoints to t
 
 This required the following to run ami gui: Cloned the repositories of CEVOpen, dictionary, and openDiagram. To modify the source code in accordance with the HOME directory of the system. The file should be saved in the same directory as the previous one and executed via the command line. After running the command python ami gui.py on path openDiagram\physchem\python the command line, the following window is displayed.
 
-![ami_dictionary](https://github.com/petermr/crops/blob/main/assets/ami%20dict.PNG)
+![ami_dictionary](https://github.com/petermr/crops/blob/main/assets/ami%20dict.png)
 
  **Figure 3: ami dictionary**
 
 ****Wikidata****
 Wikidata is a collaborative knowledge-based secondary database for structured data that is primarily used by the Wikimedia family of projects. Wikidata possesses numerous necessary characteristics for scientific knowledge, including multilingualism, human and machine editability, and a linked functionality approach. Wikidata is structured in triples and primarily consists of items, each of which has a label, a description, and an unlimited number of aliases. Items are uniquely identified by a Q followed by a number. All of this information is available in a variety of languages even if data originated in different languages. In wikidata, statements describe an item's detailed characteristics and are composed of a property and a value.
-![wikidata search](https://github.com/petermr/crops/blob/main/assets/wikidata%20(2).png)
+![wikidata search](https://github.com/petermr/crops/blob/main/assets/wikidata%20clear.png)
 
  **Figure 4: wikidata search**
 * The popular tools for searching and examining wikidata items are the Wikidata Query Service, Geneawiki, Reasonator, and Tree of life. Additionally, we can independently retrieve all data via the wikidata API.
@@ -123,7 +123,7 @@ Wikidata is a collaborative knowledge-based secondary database for structured da
 * **(i) Wikidata: SPARQL query service**
 Wikidata Query Service enables the extraction of specific information from Wikidata's vast network of linked and structured data. SPARQL contains parameters such as SELECT returns values of variables or variable or expressions and results are table values, ASK to return true/false, DESCRIBE return a description of a resource, CONSTRUCT queries can build RDF triples/graphs.
 The Wikidata Query Service is powered by SPARQL which is a semantic query language to formulate queries using knowledge databases. The pilot SPARQL endpoint included a graphical user interface for query construction. SPARQL enables the extraction of semantically rich data via queries composed of logical triple combinations. SPARQL operates on a knowledge graph database, such as Wikipedia, and enables the extraction of knowledge and information through the use of filters and constraints.
-![sparql](https://github.com/petermr/crops/blob/main/assets/Sparql%20new.png)
+![sparql](https://github.com/petermr/crops/blob/main/assets/sparql%20clear.png)
  **Figure 5 : Wikidata SPARQL query service**
 
 ### 3.2 Basic workflow of the tools
