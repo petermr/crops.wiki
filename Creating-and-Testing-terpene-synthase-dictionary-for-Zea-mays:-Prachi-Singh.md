@@ -1,16 +1,15 @@
 # NAME: Prachi Singh
-- **Affiliation:**- Funding by: DST KARYA, Rajasthan
-
- Bachelors in Botany, J.D.B. Girls Govt. College, Kota, Rajasthan
+- **Affiliation:**  J.D.B. Girls Govt. College, University of Kota, Kota, Rajasthan, India.    
+- **Funding by:** DST KARYA, Rajasthan.
 
 # OBJECTIVES
-The present research work entitled “Creating and Testing the Terpene synthase dictionaries” conducted the remote internships during the pandemic on an online platform at the interface of NIPGR, India and the University of Cambridge, U.K. with the following objectives:-
+The present research work entitled “Creating and Testing the terpene synthase dictionary for Zea mays” was conducted at the remote internships during the pandemic on an online platform CEVOpen, at the interface of National Institute of Plant Genome Research (NIPGR), New Delhi, India and the University of Cambridge, U.K. with the following objectives:-
 
 •	To formulate the corpus of Zea mays by utilizing the pygetpaper toolkit.
 
 •	To establish a terpene synthase dictionary that can be used to search for annotated scientific literature.
 
-•	To get the possible insights from the open scince.
+•	To get the possible insights from the open science.
 
 # CHAPTER  1: INTRODUCTION
 
