@@ -146,36 +146,56 @@ As shown in the image below, this query aids in the creation of a corpus of 100 
 
 ********Creation of Dictionary “eo_ZeaTPS”********
 
-Dictionaries are collections of terms accompanied by supporting information such as descriptions, provenance, and most importantly, links to other terminological resources, most notably Wikidata. The purpose of the project's dictionaries is:
+Dictionaries are collections of terms accompanied by supporting information such as descriptions, provenance, and most importantly, links to other terminological resources, most notably Wikidata. 
+
+The purpose of the project's dictionaries is:
+
 •	To identify words and phrases ("entities") within the documents.
+
 •	To establish connections between their meaning and context ("ontologies").
+
 •	To assemble a subset of terms that express a high-level concept of plant chemistry and properties.
 
 **********Structure of dictionary**********
 
 The format of dictionaries is straightforward and is best supported by XML or JSON. This section defines specific elements and their associated attributes.
+
 •	Dictionary/Title: This is the root element containing the title, and must be a single word and MUST be the filename's base.
+
 •	Header/Description: There are zero or more < desc >description elements in the header. These can include metadata about dates, maintenance, and provenance.
+
 •	Entry/Body: A dictionary's primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q-number), obviating the need for ongoing identifier maintenance.
 
 ******For Zea mays case:******
 
 I found 70 TPS after removing duplicates. 
+
 •	While creating the dictionary we have to follow some rules like:
+
 :- remove leading and trailing whitespace in attribute values:
+
 <entry term=" abc " ... should be edited to <entry term="abc"
+
 :- remove whitespace in some hyphenated values:
+
 <entry term="beta- ocimene" should be: <entry term="beta-ocimene"
+
 •	I used following commands to create an dictionary
+
 `amidict -v --dictionary eo_ZeaTPS --directory gene --input gene.txt create --informat list --outformats xml`
+
 •	Create corpus using this command pygetpapers 
+
 `-q "terpene synthase TPS plant volatile" -o TPSvolatile -x -p -k <number of papers>`
 
-Then lastly edit the dictionary with wikidata id. The activity dictionary provides the following attributes for biological activities, as well as metadata about the different entities as follows:
+Then lastly edit the dictionary with wikidata id. The eo_ZeaTPS dictionary provides the following attributes for biological activities, as well as metadata about the different entities as follows:
+
 •	The description parameter defines a human-readable string that describes the entry. It is frequently generated directly from Wikidata and can be used for grouping or disambiguation purposes.
-•	The name is the preferred name for the term. It is case-sensitive and frequently appears in the text; the name and term may or may not be synonymous.
+
 •	The term is the entry's one-of-a-kind lexical string (word). Terms are always written in lowercase and begin with a letter. In documents, the term may or may not be the linguistic entity.
+
 •	The wikidata ID & URL is the Wikidata item's identifier. It resolves to the following address: https://wikidata.org/wiki/wikidata>. A Wikidata item has a unique identifier, and the relationships and graphs are language-independent.
+
 •	The Wikipedia page is referred to as Wikipedia. It is frequently used as the term (for single words). It may lack spaces and contain escaped punctuation. It resolves to the following address: https://en.wikipedia.org/wiki/wikipedia>.
 
 DICTIONARY OF Zea mays TPS: https://github.com/petermr/crops/blob/main/Zea%20mays/eo_ZeaTPS.xml
